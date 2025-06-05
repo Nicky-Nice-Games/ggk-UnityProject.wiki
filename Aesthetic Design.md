@@ -1,1 +1,1 @@
-![Photo of Nick][[images/NickPhoto.pn]]
+![Photo of Nick][[images/NickPhoto.png]]
