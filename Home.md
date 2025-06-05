@@ -150,3 +150,6 @@ Personal Goals:
 #### Jayson Packer
 
 ## Change Log
+
+- 06/05/2025
+Began adding the Design Doc to the GitHub Wiki, pages worked on specifically are Home, Summary, Research, Arcade Cabinet, Production, and Aesthetic Design.
