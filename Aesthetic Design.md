@@ -1,1 +1,1 @@
-[![Photo of Nick][images/NickPhoto.png]]
+![Photo of Nick](images/NickPhoto.png)
