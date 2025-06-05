@@ -1,0 +1,19 @@
+# Marketing and PR
+
+## Brand Voice and Tone
+Lorem ipsum...
+
+## Social Media
+Lorem ipsum...
+
+### Platforms
+Lorem ipsum...
+
+### Content
+Lorem ipsum...
+
+### Engaging with our Audeince
+Lorem ipsum...
+
+## Posters and Flyers
+Lorem ipsum...
