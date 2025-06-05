@@ -33,9 +33,6 @@ Uhh where it gonna be?
 Two racing arcade cabinets will be located in the IGM student lounge area outside of the IGM main open lab.
 
 <div>
-<style>
-    div {margin: 0 auto;}
-</style>
 <img src="images/golisano1.png" height=200>
 <br>
 <img src="images/golisano2.png" height=350>
