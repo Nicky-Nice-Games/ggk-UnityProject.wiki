@@ -14,7 +14,7 @@ Example text.
 
 *Creative Director*
 
-![A photo of Nick Buonarota.](images\NickPhoto.png)
+![A photo of Nick Buonarota.](images/NickPhoto.png)
 
 Contact Info:
 * RIT Email: nabigm@rit.edu
