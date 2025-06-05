@@ -1,6 +1,7 @@
 # Golisano Go-Karts
-## An IGM E CO-OP sponsored by: Nicky Nice Games
-### *It's an IGM themed Mario Kart - TAGLINE*
+An Interactive Games & Media E CO-OP sponsored by: **Nicky Nice Games**
+
+*It's an IGM themed Mario Kart - TAGLINE*
 
 ## Executive Summary
 
@@ -8,7 +9,7 @@ Our project is an arcade-style Kart Racer game that IGME students will be able t
 
 ## Team Information
 
-### Production
+### Production Team
 
 #### Nick Buonarota
 
@@ -21,6 +22,11 @@ Contact Info:
 * Discord: nicky_da_b (preferred)
 * Phone: (201)-566-4682
 * Website: [nickbuonarota.com](http://nickbuonarota.com/)
+
+Responsibilities:
+* Guiding the creative direction of the project.
+* Keeping the project within scope
+* Assisting and guiding learning and growth of interns
 
 Things that I value and will help me succeed:
 * Giving me a 24 hours heads up for a meeting
@@ -44,5 +50,103 @@ Personal Goals:
 * Have an enjoyable summer and not have this project cause too much stress
 * Take some summer vacation time
 * Reserve some time for course development (Some tuesdays and thursdays?)
+
+#### Joshua Smith
+
+#### Andrew Lang
+
+#### Jacob Jablon
+
+### Gameplay and Systems Programming Team
+
+#### Storm Rivera
+
+#### Minh Duy Bui
+
+#### Logan Larrondo
+
+#### Phillip Brown
+
+#### Yusef Readi
+
+#### Elias Duke
+
+#### Jake Shapiro
+
+#### Joshua Chisholm
+
+#### Jaden Dancy
+
+#### Justin Huang
+
+#### Keelon Gilliam
+
+#### Gina Piccirilli
+
+### Web Team
+
+#### Zachery Wampler
+
+#### Evi Schwartz
+
+#### Aazeem Vaidya Shaikh
+
+#### Andrew S. Hernandez
+
+#### Noah Idowu
+
+#### Peter Dang
+
+#### Diego Velez
+
+### Content Development Team
+
+#### Yazmin Miller
+
+#### Machi Dimps
+
+#### Jordan Serna
+
+#### Xinjie Zhou
+
+#### Lilly Radon
+
+#### Joshua Ward
+
+#### Charlie Besgen
+
+### Level Design Team
+
+#### Alex Gayne
+
+#### Ben Nagel
+
+#### Emma Duprey
+
+#### Evan Fankhauser
+
+### Quality Assurance Team
+
+#### Jonathan Coyne
+
+#### Nathan Arlaukas
+
+#### Ronnel Dinglas
+
+#### Lydia Jin
+
+### Support Team
+
+#### Zachary Stulberg
+
+#### Giovanni Paulino
+
+#### Daniel Wright
+
+#### Bobby Pellegrino
+
+### Research and Development Team
+
+#### Jayson Packer
 
 ## Change Log
