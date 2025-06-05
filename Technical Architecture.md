@@ -1,0 +1,13 @@
+# Technical Architecture
+
+## Communication Software
+Lorem ipsum...
+
+## Version Control
+Lorem ipsum...
+
+## Game Engine
+Lorem ipsum...
+
+## Organization
+Lorem ipsum...
