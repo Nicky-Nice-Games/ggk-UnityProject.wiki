@@ -3,7 +3,7 @@
 ## Mechanics
 In this game, the player will be driving a kart around the course as fast as possible in a race.
 The kart can drift around corners, which is intended for more competitive players.
-Also, players can use throw and use items, which can be upgraded as well. These are intended to help level the playing field so anyone could hypothetically win.
+Also, players can throw and use items, which can be upgraded as well. These are intended to help level the playing field so anyone could hypothetically win.
 
 ## Game Flow
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
