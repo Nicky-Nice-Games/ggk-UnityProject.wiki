@@ -9,18 +9,18 @@ Our project is an arcade-style Kart Racer game that IGME students will be able t
 
 ## Team Information
 
-### Production Team
+### - Production Team -
 
 #### Nick Buonarota
 
 *Creative Director*
 
-![A photo of Nick Buonarota.](images/NickPhoto.png)
+![Nick Buonarota](images/NickPhoto.png)
 
 Contact Info:
 * RIT Email: nabigm@rit.edu
 * Discord: nicky_da_b (preferred)
-* Phone: (201)-566-4682
+* Phone: (201) 566-4682
 * Website: [nickbuonarota.com](http://nickbuonarota.com/)
 
 Responsibilities:
@@ -51,103 +51,709 @@ Personal Goals:
 * Take some summer vacation time
 * Reserve some time for course development (Some tuesdays and thursdays?)
 
+***
+
 #### Joshua Smith
+
+*Project Lead*
+
+Contact Info:
+* RIT Email: jes6450@rit.edu
+* Discord: flubbamo
+* Phone: (585) 727-8582
+
+Responsibilities:
+* Coordinate the success of this project
+* Meet with teams to delegate weekly tasks and gauge sprint progress
+* Ensure the workplace is a comfortable environment
+
+Things that I value and will help me succeed:
+* A comfortable workspace with friendly colleagues
+* Clear communication
+
+Things that might cause me conflict:
+* Disrespect for lab equipment
+
+Personal Goals:
+* Gain insight into how to properly run an Indie Game Studio
+* Produce a fun game to put on my portfolio
+* Make new friends
+
+***
 
 #### Andrew Lang
 
+*Production Assistant*
+
+Contact Info:
+* RIT Email: aml3976@rit.edu
+* Discord: UnrecognizableWheat
+* Phone: (410) 292-0328
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Jacob Jablon
 
-### Gameplay and Systems Programming Team
+*Production Assistant*
+
+Contact Info:
+* RIT Email: jrj8250@rit.edu
+* Discord: jacob_jablon (preferred)
+* Phone: (908) 274-7612
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
+### - Gameplay and Systems Programming Team -
 
 #### Storm Rivera
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Minh Duy Bui
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Logan Larrondo
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Phillip Brown
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Yusef Readi
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Elias Duke
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Jake Shapiro
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Joshua Chisholm
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Jaden Dancy
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Justin Huang
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Keelon Gilliam
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Gina Piccirilli
 
-### Web Team
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
+### - Web Team -
 
 #### Zachery Wampler
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Evi Schwartz
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Aazeem Vaidya Shaikh
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Andrew S. Hernandez
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Noah Idowu
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Peter Dang
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Diego Velez
 
-### Content Development Team
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
+### - Content Development Team -
 
 #### Yazmin Miller
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Machi Dimps
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Jordan Serna
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Xinjie Zhou
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Lilly Radon
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Joshua Ward
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Charlie Besgen
 
-### Level Design Team
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
+### - Level Design Team -
 
 #### Alex Gayne
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Ben Nagel
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Emma Duprey
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Evan Fankhauser
 
-### Quality Assurance Team
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
+### - Quality Assurance Team -
 
 #### Jonathan Coyne
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Nathan Arlaukas
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Ronnel Dinglas
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Lydia Jin
 
-### Support Team
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
+### - Support Team -
 
 #### Zachary Stulberg
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Giovanni Paulino
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
 
 #### Daniel Wright
 
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 #### Bobby Pellegrino
 
-### Research and Development Team
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
+### - Research and Development Team -
 
 #### Jayson Packer
+
+*Role*
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
 
 ## Change Log
 
