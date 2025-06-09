@@ -6,20 +6,12 @@ Our game is a whimsical, RIT-themed racing experience focused on the IGM departm
 ## Look and Feel
 The game captures a playful, nostalgic atmosphere through a low-poly visual style. Environments and characters are rendered in chunky, low-poly 3D models reminiscent of earlier Mario Kart titles with vibrant textures and angular proportions.The color palette is bold and saturated, with strong contrasts to emphasize gameplay elements and track hazards. The UI is clean and similarly inspired by retro racing games; and draws the player to the center, where their racer is located.
 
-Content
-1. kart - Choose a color
-2. Red
-3. Blue
-4. Yellow
-5. Green
-6. Orange
-7. Brown
-8. Black
-9. White
-10. Pink
-11. Purple
-12. Grey
-13. Cyan
+The primary (or “condensed”) color palette consists mostly of warm colors to match RIT’s overall branding and to contrast with many other kart racing games that rely on blue or cyan. Yellow and green are used as secondary or accent colors to be used sparingly. The full color palette is vibrant and saturated with most colors having a skewed hue (e.g. the base “green” leans a bit toward cyan, “blue” leans toward purple).
+
+<img src="images/color_palette">
+
+
+The UI is clean and similarly inspired by retro racing games and draws the eye toward the center (where the racer is located). Most UI elements and menus should use the condensed palette with red and orange being the main colors. UI should also use the greyscale palette as opposed to the neutral palette, which is reserved for the characters.
 
 ## Narrative 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
