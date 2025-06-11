@@ -853,17 +853,23 @@ Personal Goals:
 
 #### Jonathan Coyne
 
-*Role*
+*QA Team Lead*
 
 <img src="images/team/JonathanCoyne.jpg" alt="Jonathan Coyne" width="150">
 
 Contact Info:
+RIT email: jsc5294@rit.edu
+discord: skint777
+phone: (347) 889-0176
 
 Responsibilities:
 
 Things that I value and will help me succeed:
+Effective and clear communication with peers.
+Willingness to learn and revise established methods.
 
 Things that might cause me conflict:
+
 
 Personal Goals:
 * Want to make a good impression on my peers and build connections in the games industry
