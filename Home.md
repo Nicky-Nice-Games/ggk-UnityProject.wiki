@@ -207,6 +207,8 @@ Personal Goals:
 
 *Role*
 
+<img src="images/team/LoganLarrondo.jpg" alt="Logan Larrondo" width="150">
+
 Contact Info:
 
 Responsibilities:
@@ -513,6 +515,8 @@ Personal Goals:
 
 *Junior Web Developer*
 
+<img src="images/team/AazeemVaidyaShaikh.jpg" alt="Aazeem Vaidya Shaikh" height="150">
+
 Hello everyone, I’m Aazeem, a third-year student majoring in Game Design and Development with a minor in Software Engineering at RIT. My current focus is on full-stack web development. My area of interest are working out, rock climbing, and playing video games.
 
 Contact Info:
@@ -689,6 +693,8 @@ Personal Goals:
 #### Xinjie Zhou
 
 *Role*
+
+<img src="images/team/XinjieZhou.png" alt="Xinjie Zhou" width="150">
 
 Contact Info:
 
@@ -961,6 +967,8 @@ Personal Goals:
 #### Giovanni Paulino
 
 *Role*
+
+<img src="images/team/GiovanniPaulino.jpg" alt="Giovanni Paulino" width="150">
 
 Contact Info:
 
