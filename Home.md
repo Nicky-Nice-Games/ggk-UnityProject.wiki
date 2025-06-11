@@ -141,7 +141,7 @@ Personal Goals:
 
 *Programming Lead Overall*
 
-<img src="images/team/StormRivera.png" alt="Storm Rivera" width="150">
+<img src="images/team/StormRivera.jpg" alt="Storm Rivera" width="150">
 
 I am a student at RIT, majoring in Game Design and Development. I love to code and have a passion for learning interesting topics. I also like reading, arts n’ crafts, and games.
 
