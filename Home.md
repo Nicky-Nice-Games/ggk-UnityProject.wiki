@@ -15,7 +15,7 @@ Our project is an arcade-style Kart Racer game that IGME students will be able t
 
 *Creative Director*
 
-![Nick Buonarota](images/NickPhoto.png) 
+![Nick Buonarota](images/team/NickPhoto.png) 
 
 I am an instructor at RIT. I teach classes related to games and new media. I have interests in areas of level and mission design, hardware and alternative controllers, and production. Some of my hobbies include going to the gym, driving fast cars, and playing tabletop war games.
 
@@ -87,6 +87,8 @@ Personal Goals:
 
 *Production Assistant*
 
+<img src="images/team/AndrewLang.jpg" alt="Andrew Lang" width="150">
+
 Contact Info:
 * RIT Email: aml3976@rit.edu
 * Discord: UnrecognizableWheat
@@ -106,18 +108,30 @@ Personal Goals:
 
 *Production Assistant*
 
+<img src="images/team/JacobJablon.jpg" alt="Jacob Jablon" width="150">
+
 Contact Info:
 * RIT Email: jrj8250@rit.edu
 * Discord: jacob_jablon (preferred)
 * Phone: (908) 274-7612
 
 Responsibilities:
+* Coordinate marketing operations to ensure they stay consistent with our brand identity
+* Create advertising materials to publish across social media platforms and on RIT’s campus
+* Assist teams in meeting their goals and planning their next steps
 
 Things that I value and will help me succeed:
+* A friendly and positive workplace environment
+* Good organization and clear communication
 
 Things that might cause me conflict:
+* Disrespect aimed toward me or other team members
+* Poor communication
 
 Personal Goals:
+* Gain experience working on a large team project
+* Create a cool project that I’m proud of and can add to a resume
+* Make new friends and learn new skills from them
 
 ***
 
@@ -126,6 +140,8 @@ Personal Goals:
 #### Storm Rivera
 
 *Programming Lead Overall*
+
+<img src="images/team/StormRivera.png" alt="Storm Rivera" width="150">
 
 I am a student at RIT, majoring in Game Design and Development. I love to code and have a passion for learning interesting topics. I also like reading, arts n’ crafts, and games.
 
@@ -158,6 +174,8 @@ Personal Goals:
 #### Minh Duy Bui
 
 *Game Developer*
+
+<img src="images/team/MinhDuyBui.jpeg" alt="Minh Duy Bui" height="150">
 
 I am a student at RIT. I study Game Design and Development. I have interests in areas of Esport, playing games and designing website.
 
@@ -221,6 +239,8 @@ Personal Goals:
 
 *Gameplay Engineer*
 
+<img src="images/team/YusefReadi.jpg" alt="Yusef Readi" width="150">
+
 I am a 3rd year Game Design and Development international student at RIT. I am a proud Chilean (like Pedro Pascal!) who came to RIT to pursue game development 😀. I love all types of games and deeply enjoy a vast variety of hobbies, mainly miniature painting and playing the bass guitar.
 
 Contact Info:
@@ -264,6 +284,8 @@ Personal Goals:
 #### Jake Shapiro
 
 *Game Developer*
+
+<img src="images/team/JakeShapiro.jpg" alt="Jake Shapiro" width="150">
 
 I am a student at RIT. I study Game Design and Development. I have interests in areas of game input, sound, and AI/NPCs. Some of my hobbies include rock climbing, pickleball, and football.
 
@@ -336,6 +358,8 @@ Personal Goals:
 
 *Game Developer*
 
+<img src="images/team/JadenDancy.png" alt="Jaden Dancy" height="150">
+
 I’m a 3rd Year Game Design & Development Major at RIT. I have interests in music, playing games and coding.
 
 Contact Info:
@@ -363,6 +387,8 @@ Personal Goals:
 #### Justin Huang
 
 *Role*
+
+<img src="images/team/JustinHuang.jpg" alt="Justin Huang" width="150">
 
 Contact Info:
 
@@ -516,6 +542,8 @@ Personal Goals:
 
 *Role*
 
+<img src="images/team/AndrewSHernandez.jpg" alt="Andrew S. Hernandez" width="150">
+
 Contact Info:
 
 Responsibilities:
@@ -608,6 +636,8 @@ Personal Goals:
 
 *Role*
 
+<img src="images/team/YazminMiller.png" alt="Yazmin Miller" height="150">
+
 Contact Info:
 
 Responsibilities:
@@ -624,6 +654,8 @@ Personal Goals:
 
 *Role*
 
+<img src="images/team/MachiDimps.jpg" alt="Machi Dimps" width="150">
+
 Contact Info:
 
 Responsibilities:
@@ -639,6 +671,8 @@ Personal Goals:
 #### Jordan Serna
 
 *Role*
+
+<img src="images/team/JordanSerna.jpg" alt="Jordan Serna" width="150">
 
 Contact Info:
 
@@ -688,6 +722,8 @@ Personal Goals:
 
 *Role*
 
+<img src="images/team/JoshuaWard.png" alt="Joshua Ward" width="150">
+
 Contact Info:
 
 Responsibilities:
@@ -703,6 +739,8 @@ Personal Goals:
 #### Charlie Besgen
 
 *Role*
+
+<img src="images/team/CharlieBesgen.jpg" alt="Charlie Besgen" width="150">
 
 Contact Info:
 
@@ -721,6 +759,8 @@ Personal Goals:
 #### Alex Gayne
 
 *Role*
+
+<img src="images/team/AlexGayne.jpg" alt="Alex Gayne" width="150">
 
 Contact Info:
 
@@ -770,6 +810,8 @@ Personal Goals:
 
 *Level Designer*
 
+<img src="images/team/EvanFankhauser.jpg" alt="Evan Fankhauser" width="150">
+
 I am an undergraduate student at RIT, I just finished my third year this spring. I enjoyed taking a level design course this past fall and wanted to try doing it in a professional setting. I am also interested in areas like NPC AI and combat design. At some point in my career, I hope to work on a souls-like game.
 
 Contact Info:
@@ -807,6 +849,8 @@ Personal Goals:
 
 *Role*
 
+<img src="images/team/JonathanCoyne.jpg" alt="Jonathan Coyne" width="150">
+
 Contact Info:
 
 Responsibilities:
@@ -822,9 +866,11 @@ Personal Goals:
 
 ***
 
-#### Nathan Arlaukas
+#### Nathan Arlauckas
 
 *Role*
+
+<img src="images/team/NathanArlauckas.jpg" alt="Nathan Arlauckas" width="150">
 
 Contact Info:
 
@@ -875,6 +921,8 @@ Personal Goals:
 #### Zachary Stulberg
 
 *Support Team Lead*
+
+<img src="images/team/ZacharyStulberg.jpg" alt="Zachary Stulberg" width="150">
 
 I am a rising junior studying Game Design and Development at RIT. I have interests in areas of programming, gameplay design, and concept design. Some of my hobbies include playing the drums, travelling, and Dungeons & Dragons.
 
@@ -946,6 +994,8 @@ Personal Goals:
 
 *Game Developer*
 
+<img src="images/team/BobbyPellegrino.png" alt="Bobby Pellegrino" width="150">
+
 I am a 4th year Game Design and Development major at RIT. My main interests with making games is focused on game programming and music/sound.
 
 Contact Info:
@@ -984,6 +1034,8 @@ Personal Goals:
 
 *Junior Research and Development Engineer*
 
+<img src="images/team/JaysonPacker.jpg" alt="Jayson Packer" width="150">
+
 I am a senior NMID student at RIT. I hope to pursue a carrier in software development/ engineering. I have interests in full stack web development and arduino/hardware systems.
 
 Contact Info:
@@ -1011,6 +1063,8 @@ Personal Goals:
 
 ## Change Log
 
+- 06/11/2025
+Began adding images of team members and continued to add more team members' info as they were provided on Home page 
 - 06/10/2025
 Began adding all currently filled out team members' info to Home page 
 - 06/05/2025
