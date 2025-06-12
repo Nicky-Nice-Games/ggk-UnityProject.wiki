@@ -395,7 +395,7 @@ Personal Goals:
 
 *Game Developer*
 
-<img src="images/team/" alt="Joshua Chisholm" width="150">
+<img src="images/team/JoshuaChisholm.jpg" alt="Joshua Chisholm" width="150">
 
 I am a student going into my 3rd year at Rochester Institute of Technology studying Game Design and Development. My interests revolve around game design, programming, and narrative/writing.
 
@@ -561,7 +561,7 @@ Personal Goals:
 
 *Web Team Lead*
 
-<img src="images/team/" alt="Zachery Wampler" width="150">
+<img src="images/team/ZacheryWampler.jpg" alt="Zachery Wampler" width="150">
 
 Hello everyone! My name is Zachery Wamplerand I’m a third year game design and development major. My current focus is on web development and organization. I’m interested in Fencing, game dev/playing, and thrifting.
 
@@ -748,19 +748,31 @@ Personal Goals:
 
 #### Diego Velez
 
-*Role*
+*Junior Backend Engineer*
 
-<img src="images/team/" alt="Diego Velez" width="150">
+<img src="images/team/DiegoVelez.png" alt="Diego Velez" height="150">
+
+Hello. My name is Diego Velez, I’m a full stack developer, with specific specialties in Back end engineering and QA testing. I enjoy playing jazz, video games, martial arts, and Drawing.
 
 Contact Info:
+* RIT Email: dav6522@rit.edu
+* Phone: 516-998-8207
 
 Responsibilities:
+* Implement features for backend
+* Run unit tests for backend
+* Resolve issues for backend
 
 Things that I value and will help me succeed:
+* Active plans
+* Communication
+* Clear instructions for feature requests and issues
 
 Things that might cause me conflict:
+* Poor communication
 
 Personal Goals:
+* Add “junior backend engineer” to my resume
 
 ***
 
@@ -1127,18 +1139,28 @@ Personal Goals:
 
 <img src="images/team/JonathanCoyne.jpg" alt="Jonathan Coyne" width="150">
 
+
+
 Contact Info:
 * RIT Email: jsc5294@rit.edu
 * Discord: skint777
 * Phone: (347) 889-0176
 
 Responsibilities:
+* Find bugs and issues with the game
+* Organize playtests
+* Ensure that the game’s build meets our project goals
+* Ensure team member’s work is reasonable, while still providing learning opportunities
+* Work with the other teams to track bugs and other issues
+* Document the processes we use to resolve these issues, so we can more easily resolve similar issues in the future
 
 Things that I value and will help me succeed:
 * Effective and clear communication with peers
 * Willingness to learn and revise established methods
 
 Things that might cause me conflict:
+* Lack of Instruction/direction without a lack of expectation
+* Working with those that are not open to criticism,unnecessarily prideful, or overly defensive
 
 Personal Goals:
 * Want to make a good impression on my peers and build connections in the games industry
