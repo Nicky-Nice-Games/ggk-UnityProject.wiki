@@ -61,6 +61,8 @@ Personal Goals:
 
 <img src="images/team/" alt="Joshua Smith" width="150">
 
+I am a 4th year student at R.I.T. and an aspiring Indie Game Developer. I like animals, turn based RPGs, and writing. My favorite games are Octopath Traveler, The Legend of Zelda: Breath of the Wild, and Brawlhalla.
+
 Contact Info:
 * RIT Email: jes6450@rit.edu
 * Discord: flubbamo
