@@ -59,7 +59,7 @@ Personal Goals:
 
 *Project Lead*
 
-<img src="images/team/" alt="Joshua Smith" width="150">
+<img src="images/team/JoshSmith.jpg" alt="Joshua Smith" width="150">
 
 I am a 4th year student at R.I.T. and an aspiring Indie Game Developer. I like animals, turn based RPGs, and writing. My favorite games are Octopath Traveler, The Legend of Zelda: Breath of the Wild, and Brawlhalla.
 
@@ -93,18 +93,30 @@ Personal Goals:
 
 <img src="images/team/AndrewLang.jpg" alt="Andrew Lang" width="150">
 
+I am a student at RIT and a rising senior, majoring in Game Design and Development. My interests include but are not limited to character design, level design, gameplay design, and storytelling. In my free time, I usually go for long distance runs, draw, write, and of course play video games with my favorite being Elden Ring.
+
 Contact Info:
 * RIT Email: aml3976@rit.edu
-* Discord: UnrecognizableWheat
+* Discord: UnrecognizableWheat (preferred)
 * Phone: (410) 292-0328
 
 Responsibilities:
+* Managing the Game Design Document 
+* Meeting with multiple teams to create plans for the week
+* Helping create promotional material for our advertising 
 
 Things that I value and will help me succeed:
+* Creating a friendly and positive work environment 
+* Getting to know my co-workers
 
 Things that might cause me conflict:
+* Team members not valuing each others ideas and opinions 
+* Poor communication
 
 Personal Goals:
+* Helping teams figure out what to do 
+* Create a resume-worthy project to show employers 
+* To have fun with some fellow game design majors 
 
 ***
 
@@ -113,6 +125,8 @@ Personal Goals:
 *Production Assistant*
 
 <img src="images/team/JacobJablon.jpg" alt="Jacob Jablon" width="150">
+
+I’m a rising 4th year New Media Interactive Development student at RIT. I am interested in web and software development, digital design, and physical computing. Some of my hobbies include playing and watching soccer, traveling, baking, and digital art.
 
 Contact Info:
 * RIT Email: jrj8250@rit.edu
@@ -486,7 +500,7 @@ I’m Keelon! I love game design of all kinds, and I especially love thinking ab
 
 Contact Info:
 * RIT Email: kkg2022@rit.edu (let me know who's contacting)
-* Phone: (931)434-9055 (let me know who's contacting)
+* Phone: (931) 434-9055 (let me know who's contacting)
 
 Responsibilities:
 * Technical UI elements
@@ -676,7 +690,7 @@ Personal Goals:
 
 <img src="images/team/" alt="Noah Idowu" width="150">
 
-Hello everyone, I’m Noah Idowu, a 4th year game design major. My current focus is on frontend  development. I’m interested in cartoons, video games, and legos.
+Hello everyone, I’m Noah Idowu, a 4th year game design major. My current focus is on frontend development. I’m interested in cartoons, video games, and legos.
 
 Contact Info:
 * RIT Email: noi9260@rit.edu
@@ -999,19 +1013,36 @@ Personal Goals:
 
 #### Alex Gayne
 
-*Role*
+*Level Designer*
 
 <img src="images/team/AlexGayne.jpg" alt="Alex Gayne" width="150">
 
+Current undergrad at RIT, going into my senior year. My level design course I took last semester was very interesting to me, so I wanted to really put what I learned to the test! I also have plenty of experience with coding, such as making a physics system for a 2d platforming game. Hopefully I’ll be able to make something cool in the future!
+
 Contact Info:
+* RIT Email: atg5699@rit.edu
+* Discord: spoopyboi3 (preferred, identify yourself)
+* Phone: (315) 297-2458
 
 Responsibilities:
+* Making at least 1 track per cup for the game
+* Assisting other team members with any issues
 
 Things that I value and will help me succeed:
+* Good communication
+* Hard work ethics
+* Listening and offering good feedback
 
 Things that might cause me conflict:
+* Not doing work assigned to you
+* Lack of communication
+* Not being a good teammate
 
 Personal Goals:
+* Improve my level designing skills
+* Meaningfully contribute to the project
+* Be a good teammate
+* Practice working in the games industry
 
 ***
 
@@ -1156,9 +1187,9 @@ Personal Goals:
 
 *QA Engineer*
 
-<img src="images/team/" alt="Ronnel Dinglas" width="150">
+<img src="images/team/RonnelDinglas.jpg" alt="Ronnel Dinglas" width="150">
 
-I am a fourth year Game Design and Development student here at RIT. I have an interest in game design and programming. My hobbies include video games, fashion, dancing, reading, and raving.
+I am a fourth year Game Design and Development student here at RIT. I have an interest in game design and programming. My hobbies include video games, fashion, dancing, and reading.
 
 Contact Info:
 * RIT Email: rzd7325@rit.edu
@@ -1194,19 +1225,42 @@ Personal Goals:
 
 #### Lydia Jin
 
-*Role*
+*QA Engineer*
 
-<img src="images/team/" alt="Lydia Jin" width="150">
+<img src="images/team/LydiaJin.jpg" alt="Lydia Jin" width="150">
+
+Hi, I’m Lydia! I’m a RIT student majoring in New Media Interactive Development. I’m passionate about blending code, design, and creativity to build interactive experiences that are both meaningful and fun. My hobbies include going to concerts, watching sports or Disney shows, or exploring new food spots.
 
 Contact Info:
+* RIT Email: lj2733@rit.edu (preferred)
+* Discord: lydiajin
+* Phone: (929) 332-6308
 
 Responsibilities:
+* Ensure that no bugs or issues are allowed into the final product.
+* Consistently play and test the state of the game
+* Report bugs and issues
+* Create easily understandable bug reports
+* Give reports on the state of the project
+* Knowledge of GitHub issue tracker
 
 Things that I value and will help me succeed:
+* Clear communication
+* Understanding task context
+* Respect for time
+* Room for creativity
 
 Things that might cause me conflict:
+* Miscommunication 
+* Lack of communication
+* Coming unprepared
+* Disrespect
 
 Personal Goals:
+* Build a strong portfolio piece from this co-op experience
+* Take some time off this summer to relax 
+* Learn more about marketing and its connection to interactive media
+* Make the most of this experience for future opportunities
 
 ***
 
