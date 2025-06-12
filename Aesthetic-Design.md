@@ -22,14 +22,14 @@ We chose our cast of characters with a few factors in mind: scalability, origina
 0. Testing Default Racer
 
 12 characters
-1. Freddie Freshman
-2. Sally Sophomore
-3. Jamie Junior
-4. Sammy Senior
-5. Ritchie Tiger
-6. President Munson
-7. Dean Huenerfauth
-8. Director Schwartz
+1. Dining Worker
+2. Skater
+3. Orientation Leader
+4. Hockey Player
+5. Jamster (RGDC Mascot)
+6. Grad Super Senior
+7. Climber
+8. Shorts Dude
 9. Weez
 10. Sten
 11. Nick
