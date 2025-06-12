@@ -59,6 +59,8 @@ Personal Goals:
 
 *Project Lead*
 
+<img src="images/team/" alt="Joshua Smith" width="150">
+
 Contact Info:
 * RIT Email: jes6450@rit.edu
 * Discord: flubbamo
@@ -205,35 +207,65 @@ Personal Goals:
 
 #### Logan Larrondo
 
-*Role*
+*Lead Remote Game Developer*
 
 <img src="images/team/LoganLarrondo.jpg" alt="Logan Larrondo" width="150">
 
+I am a 3rd year Game Design and Development student at RIT. I enjoy coding, playing games, painting, hiking, badminton, and skiing.
+
 Contact Info:
+* RIT Email: lrl2777@rit.edu
+* Discord: 1ogan._. (preferred)
+* Phone: (845) 521-5915
 
 Responsibilities:
+* Game state manager
+* Connection to backend API
+* Code reviews / handling merging in GitHub
 
 Things that I value and will help me succeed:
+* Communication and support! Anyone who is in need of help and or support should feel free to reach out, I'm happy to help wherever I can!
+* Staying organized
 
 Things that might cause me conflict:
+* A lack of communication between team members
+* Non-descriptive documentation in Github and code
+* Team members not engaging in conversation
 
 Personal Goals:
+* Learn and work on soft skills in a team environment
+* Make a product that I am proud of
+* Have fun!
 
 ***
 
 #### Phillip Brown
 
-*Role*
+*Lead Local Gameplay Engineer*
+
+<img src="images/team/" alt="Phillip Brown" width="150">
+
+I am a 5th year Game Design and Development. I like to play games and make games.
 
 Contact Info:
+* RIT Email: pkb5886@rit.edu
+* Discord: kinghexagon (preferred)
+* Phone: (443) 900-6040 (preferred, say who you are)
+* Website: https://phbr1768.github.io/
 
 Responsibilities:
+* Multiplayer gameplay capabilities
 
 Things that I value and will help me succeed:
+* When people ask if they need me of something
 
 Things that might cause me conflict:
+* Not the most talkative
+* Doesn’t ask for help enough
 
 Personal Goals:
+* Having worked on a project with a team
+* Making a game I feel proud about
 
 ***
 
@@ -269,17 +301,37 @@ Personal Goals:
 
 #### Elias Duke
 
-*Role*
+*Gameplay Engineer*
+
+<img src="images/team/EliasDuke.jpg" alt="Elias Duke" width="150">
+
+I’m a rising senior in the Game Design and Development program at RIT. I’m a huge nerd, geek, dork, and whatever other word you want to use. I love movies, television, and most of all, video games. I also enjoy writing stories and coming up with many concepts for video games I would like to make in the future.
 
 Contact Info:
+* RIT Email: egd4546@rit.edu
+* Website: people.rit.edu/egd4546
 
 Responsibilities:
+* Conceptualizing and implementing items
+* Aiding others with their tasks
 
 Things that I value and will help me succeed:
+* Never giving up
+* Stepping away, then coming back to problems
+* Honest, open communication
+* Knowing what I need to accomplish
 
 Things that might cause me conflict:
+* Rude and uncooperative team members
+* Lack of direction
+* Constantly changing goals and gameplay systems
 
 Personal Goals:
+* Completing a game that I can proudly display on my portfolio
+* Gain a greater in-depth understanding of game development
+* Hone my programming skills
+* Make new friends
+* Have fun
 
 ***
 
@@ -326,6 +378,8 @@ Personal Goals:
 #### Joshua Chisholm
 
 *Game Developer*
+
+<img src="images/team/" alt="Joshua Chisholm" width="150">
 
 I am a student going into my 3rd year at Rochester Institute of Technology studying Game Design and Development. My interests revolve around game design, programming, and narrative/writing.
 
@@ -388,41 +442,74 @@ Personal Goals:
 
 #### Justin Huang
 
-*Role*
+*Remote Flex Developer*
 
 <img src="images/team/JustinHuang.jpg" alt="Justin Huang" width="150">
 
+I am a third year Game Design and Development program at RIT. I like reading, listening to music, and playing games.
+
 Contact Info:
+* RIT Email: jh3730@g.rit.edu (preferred)
+* Discord: JustinH
+* Phone: (929) 317-1265 (text message preferred)
+* Website: https://people.rit.edu/jh3730/235/
 
 Responsibilities:
+* Player Select
+* Leaderboard
+* Options
 
 Things that I value and will help me succeed:
+* Knowing what I am supposed to be doing
+* Clarifying and timely communication
 
 Things that might cause me conflict:
+* Waking up on the wrong side of bed
+* Hasitness
 
 Personal Goals:
+* Learn new programming skills and maintain existing programming skills
+* Being productive over the summer
+* Co-op credit
 
 ***
 
 #### Keelon Gilliam
 
-*Role*
+*Game Engineer*
+
+<img src="images/team/" alt="Keelon Gilliam" width="150">
+
+I’m Keelon! I love game design of all kinds, and I especially love thinking about the logic of game mechanics. I've come here from Tennessee to pursue my passion as a game developer.
 
 Contact Info:
+* RIT Email: kkg2022@rit.edu (let me know who's contacting)
+* Phone: (931)434-9055 (let me know who's contacting)
 
 Responsibilities:
+* Technical UI elements
 
 Things that I value and will help me succeed:
+* Peoples' opinions of my and others’ works
+* Communication and understanding between members
+* A coherent and fun end product 
 
 Things that might cause me conflict:
+* Disrespectful/ignorant team members
+* Overly destructive behavior without reason
 
 Personal Goals:
+* Learning something new
+* Having fun and keeping myself busy throughout the summer
+* Earning Co-op credit :)
 
 ***
 
 #### Gina Piccirilli
 
 *Gameplay Engineer*
+
+<img src="images/team/" alt="Gina Piccirilli" width="150">
 
 I am a student going into my third year at Rochester Institute of Technology as a Game Design and Development Major. My interests and hobbies include programming (especially front-end), playing games, weight lifting, and music.
 
@@ -458,6 +545,8 @@ Personal Goals:
 
 *Web Team Lead*
 
+<img src="images/team/" alt="Zachery Wampler" width="150">
+
 Hello everyone! My name is Zachery Wamplerand I’m a third year game design and development major. My current focus is on web development and organization. I’m interested in Fencing, game dev/playing, and thrifting.
 
 Contact Info:
@@ -485,6 +574,8 @@ Personal Goals:
 #### Evi Schwartz
 
 *Lead Front End Engineer*
+
+<img src="images/team/" alt="Evi Schwartz" width="150">
 
 Hello everyone! My name is Evi Schwartz and I’m a third year game design and development major. My current focus is front end web development and UI/UX design. I’m interested in art, game development, and manga.
 
@@ -544,19 +635,36 @@ Personal Goals:
 
 #### Andrew S. Hernandez
 
-*Role*
+*Junior Web Developer*
 
 <img src="images/team/AndrewSHernandez.jpg" alt="Andrew S. Hernandez" width="150">
 
+Howdy! I'm Andrew Steven Hernandez, an approaching 4th year Game Design student at RIT. I focus on front-end development and team assistance. My interests include story writing, art, video games and playing the piano.
+
 Contact Info:
+* RIT Email: ash7811@rit.edu
+* Discord: thatbottesseract (preferred)
 
 Responsibilities:
+* Creating pages on the website
+* Assisting teammates with code and fixing glitches
 
 Things that I value and will help me succeed:
+* Answering questions
+* Being organized and punctual
+* Constructive criticism
+* Teaching and being taught
 
 Things that might cause me conflict:
+* Not communicating problems
+* Not listening
+* Tardiness
 
 Personal Goals:
+* Learn more industry-standard frameworks and web development techniques
+* Learn to work long periods of time at once
+* Learn how to handle conflicts of interest in a team setting
+* Bolster my experience for future job applications
 
 ***
 
@@ -564,7 +672,9 @@ Personal Goals:
 
 *Junior Web Developer*
 
-Hello everyone, I’m Noah Idowu, a 5th year game design major. My current focus is on frontend  development. I’m interested in cartoons, video games, and legos.
+<img src="images/team/" alt="Noah Idowu" width="150">
+
+Hello everyone, I’m Noah Idowu, a 4th year game design major. My current focus is on frontend  development. I’m interested in cartoons, video games, and legos.
 
 Contact Info:
 * RIT Email: noi9260@rit.edu
@@ -591,6 +701,8 @@ Personal Goals:
 #### Peter Dang
 
 *Lead Backend Engineer*
+
+<img src="images/team/PeterDang.jpg" alt="Peter Dang" width="150">
 
 Hello everyone, I’m Peter Dang, an upcoming 3rd year majoring in Computer Science at RIT. My current focus is on backend development and also database engineering (Something working with the logic of dataflow). My area of interest is on Anime and also Japanese Culture
 
@@ -622,6 +734,8 @@ Personal Goals:
 
 *Role*
 
+<img src="images/team/" alt="Diego Velez" width="150">
+
 Contact Info:
 
 Responsibilities:
@@ -638,125 +752,244 @@ Personal Goals:
 
 #### Yazmin Miller
 
-*Role*
+*Content Team Lead*
 
 <img src="images/team/YazminMiller.png" alt="Yazmin Miller" height="150">
 
+I am a 4th year GDD student at RIT. I came to RIT with a love of the visual aspect of games and have been passionate about creating an art direction for every game I’ve helped work on since.
+
 Contact Info:
+* RIT Email: ysm1812@rit.edu
+* Discord: scubana (preferred)
+* Website: https://yazz-pubsite.csh.rit.edu/
+* Email: yazminm@proton.me (preferred)
 
 Responsibilities:
+* Assigning tasks for the content team
+* Speaking with leads of other teams to better collaborate
+* Making concept art, 2D assets and 3D models when needed (sort of filling in the gaps)
 
 Things that I value and will help me succeed:
+* Honest communication
+* Assigning tasks to who will complete them most efficiently
+* Listening!
+* Feedback and critique
 
 Things that might cause me conflict:
+* Wasting my time
 
 Personal Goals:
+* Learning leadership and organizational skills
+* Share the knowledge that I have to help guide this project to success
+* Have an enjoyable summer and not have this project cause too much stress!
+* Have a cool project to show for with the biggest dev team I have worked with to date
 
 ***
 
 #### Machi Dimps
 
-*Role*
+*2D Asset Creator*
 
 <img src="images/team/MachiDimps.jpg" alt="Machi Dimps" width="150">
 
+I am a tail-end fourth year student at RIT, studying Game Design and development. With a passion for character and environment design.
+
 Contact Info:
+* RIT Email: mrd6635@rit.edu 
+* Discord: machithefool (preferred)
+* Phone: (215) 738-2150 (text preferred)
 
 Responsibilities:
+* Creating 2D assets and textures to be used in the game
+* Creating concept art and design for future assets to ensure style and personality
+* Collaborating with the team to ensure the game has a strong visual identity
 
 Things that I value and will help me succeed:
+* Being able and willing to communicate with others to reach an agreement
+* Being respectful of each other and mindful of what individual viewpoints might have to bring to the table
+* Focused, objective-based planning
+* Casual, approachable atmosphere
 
 Things that might cause me conflict:
+* Disregarding the ideas and viewpoints of others
+* Scattered or unfocused workflow
+* People’s personal boundaries or opinions not being respected
 
 Personal Goals:
+* Becoming more acquainted with a professional workflow
+* Gaining experience with 3D modeling
+* Creating concept art for portfolio material
+* Helping the project find and maintain a strong visual identity
 
 ***
 
 #### Jordan Serna
 
-*Role*
+*Content Developer (3D Modeler)*
 
 <img src="images/team/JordanSerna.jpg" alt="Jordan Serna" width="150">
 
+I am a Game Design and Development student at RIT, and am heading into my third year. I’ve enjoyed video games my entire life, so I figured I might as well try to make them. I like making art, drawing, and occasionally coding.
+
 Contact Info:
+* RIT Email: jhs7989@rit.edu
+* Discord: yoshifanjordan (preferred)
 
 Responsibilities:
+* Creating car/character concepts
+* Creating development models that can be used during testing
+* Modeling/Rigging character models
 
 Things that I value and will help me succeed:
+* Communication between the team
+* Organization
+* Good task management
 
 Things that might cause me conflict:
+* Not communicating issues as soon as they come up
 
 Personal Goals:
+* Getting adjusted to a team environment in a job setting, and working with different teams in a project
 
 ***
 
 #### Xinjie Zhou
 
-*Role*
+*Content Developer*
 
 <img src="images/team/XinjieZhou.png" alt="Xinjie Zhou" width="150">
 
+A 3rd year Game Design student at RIT, Long Sword player, plane spotter, also world’s slowest drawer.
+
 Contact Info:
+* RIT Email: xz6596@rit.edu
+* Discord: deadfishspy (preferred)
+* Website: https://xz6596.myportfolio.com/
 
 Responsibilities:
+* Making art
+* Art-making
 
 Things that I value and will help me succeed:
+* Sleep
+* Clear instructions
+* Constructive feedback
 
 Things that might cause me conflict:
+* Lack of communication
 
 Personal Goals:
+* Having something to put in my resume and portfolio
+* Being productive over the summer
 
 ***
 
 #### Lilly Radon
 
-*Role*
+*Content Developer (3D Artist)*
+
+<img src="images/team/LillyRadon.png" alt="Lilly Radon" width="150">
+
+Hi, I am a rising fourth year game design student at RIT. Throughout my journey at RIT, my curiosity has drawn me to the 3D space. This field allows my traditional art skills to flourish while also feeding my passion for growing as a modeler and technical artist.
 
 Contact Info:
+* RIT Email: lar9538@rit.edu (preferred)
+* Discord: slippy_cup (preferred)
+* Website: https://people.rit.edu/lar9538/235/portfolio/
 
 Responsibilities:
+* Modeling characters from character reference sheets 
+* Making 3D textures for assets, characters, karts. 
+* Painting Weights, Rigging, Retoplogizing necessary 3D assets
+* Animation if needed
 
 Things that I value and will help me succeed:
+* Constructive Criticism 
+* Guidance in the right direction
+* Clear do-able goals 
+* Full night’s sleep
 
 Things that might cause me conflict:
+* Procrastination, habit of doing things all in one sitting 
+* Overbearing circumstances outside of work
+* Unclear directions
 
 Personal Goals:
+* Learn blender 
+* Learn how to model cars
+* Have models to showcase on my portfolio 
+* Becoming a better 3D modeler
 
 ***
 
 #### Joshua Ward
 
-*Role*
+*Content Developer (2D Artist)*
 
 <img src="images/team/JoshuaWard.png" alt="Joshua Ward" width="150">
 
+Howdy! I’m a 3rd year Game Design and Development student at RIT with a background in both programming and design. I’ve collaborated on many games in the past few years and I’m excited to join a new team!
+
 Contact Info:
+* RIT Email: jlw5291@rit.edu (preferred)
+* Discord: jdoubleu.dev
+* Website: https://jdoubleu.dev/
 
 Responsibilities:
+* Creating character concepts like the OL Junior, Hockey Senior, and Gizmo
+* Making 2D textures for characters and environments
+* Developing the visual design and color palette for the game and website
+* Designing the logo of the game
 
 Things that I value and will help me succeed:
+* Good organization and task management
+* Open communication with our team and departments
+* Clear and attainable goals
 
 Things that might cause me conflict:
+* General lack of communication
+* Crunch culture or overbearing workloads
+* Unclear guidelines and instructions
 
 Personal Goals:
+* Create a cohesive brand for a game from the ground up
+* Have a professional project on my résumé
+* Collaborate with other artists in a larger team setting
 
 ***
 
 #### Charlie Besgen
 
-*Role*
+*Lead Sound Designer*
 
 <img src="images/team/CharlieBesgen.jpg" alt="Charlie Besgen" width="150">
 
+As a rising third year in RIT’s Game Design and Development program, I am looking to further develop my skills and experience in both game design and my focus on creating music for video games, to reach others as other soundtracks have reached me. Otherwise, I spend too much time playing games, too much money on Legos and Pokémon Cards, and too much energy on everything else.
+
 Contact Info:
+* RIT Email: ceb9515@rit.edu (preferred for professional contact)
+* Discord: TheCometKid
+* Phone: (203) 751-2544
 
 Responsibilities:
+* Sound Design and Implementation
+* Sound Effect Development
+* Music Composition and Production
 
 Things that I value and will help me succeed:
+* Direct, concise communication and clear intentions
+* Patience and understanding despite differences and disagreements
+* Lightheartedness and casual environments
 
 Things that might cause me conflict:
+* Stepping on toes/action without prior communication and consultation
+* Not understanding or respecting limits and time restrictions
 
 Personal Goals:
+* Develop quality portfolio pieces
+* Gain valuable experience working with a large team on a project
+* Make connections and bonds with coworkers lasting beyond the project
+* Get my coop credit :D
 
 ***
 
@@ -784,6 +1017,8 @@ Personal Goals:
 
 *Role*
 
+<img src="images/team/" alt="Ben Nagel" width="150">
+
 Contact Info:
 
 Responsibilities:
@@ -799,6 +1034,8 @@ Personal Goals:
 #### Emma Duprey
 
 *Role*
+
+<img src="images/team/" alt="Emma Duprey" width="150">
 
 Contact Info:
 
@@ -858,18 +1095,17 @@ Personal Goals:
 <img src="images/team/JonathanCoyne.jpg" alt="Jonathan Coyne" width="150">
 
 Contact Info:
-RIT email: jsc5294@rit.edu
-discord: skint777
-phone: (347) 889-0176
+* RIT Email: jsc5294@rit.edu
+* Discord: skint777
+* Phone: (347) 889-0176
 
 Responsibilities:
 
 Things that I value and will help me succeed:
-Effective and clear communication with peers.
-Willingness to learn and revise established methods.
+* Effective and clear communication with peers
+* Willingness to learn and revise established methods
 
 Things that might cause me conflict:
-
 
 Personal Goals:
 * Want to make a good impression on my peers and build connections in the games industry
@@ -880,41 +1116,85 @@ Personal Goals:
 
 #### Nathan Arlauckas
 
-*Role*
+*QA Engineer*
 
 <img src="images/team/NathanArlauckas.jpg" alt="Nathan Arlauckas" width="150">
 
+I am a third-year Game Design and Development student at RIT. I have interest in general game design, using my own gaming experience to try avoiding poor design. My hobbies include playing video games and making videos.
+
 Contact Info:
+* RIT Email: nma6539@rit.edu (preferred)
+* Discord: thegeekygamer (preferred)
+* Phone: (585) 747-6727 (text preferred)
 
 Responsibilities:
+* Ensure that no bugs or issues are allowed into the final product.
+* Consistently play and test the state of the game
+* Report bugs and issues
+* Create easily understandable bug reports
+* Give reports on the state of the project
+* Knowledge of GitHub issue tracker
 
 Things that I value and will help me succeed:
+* Knowledge of what I’m working on in order to help better
+* Communication and collaboration
+* Flexibility
 
 Things that might cause me conflict:
+* Disrespect
+* Not being given necessary explanation to understand
 
 Personal Goals:
+* Helping to make something of substance
+* Getting co-op credit
 
 ***
 
 #### Ronnel Dinglas
 
-*Role*
+*QA Engineer*
+
+<img src="images/team/" alt="Ronnel Dinglas" width="150">
+
+I am a fourth year Game Design and Development student here at RIT. I have an interest in game design and programming. My hobbies include video games, fashion, dancing, reading, and raving.
 
 Contact Info:
+* RIT Email: rzd7325@rit.edu
+* Discord: dubs28
+* Phone: (516) 439-0452
 
 Responsibilities:
+* Ensure that no bugs or issues are allowed into the final product.
+* Consistently play and test the state of the game
+* Report bugs and issues
+* Create easily understandable bug reports
+* Give reports on the state of the project
+* Knowledge of GitHub issue tracker
 
 Things that I value and will help me succeed:
+* Communication
+* Organization
+* Being kind
+* Flexibility
 
 Things that might cause me conflict:
+* Disrespect
+* Miscommunication
 
 Personal Goals:
+* Getting experience working along with a large team
+* Meeting new people
+* Being apart of a finished product
+* Making a portfolio piece
+* Getting coop experience
 
 ***
 
 #### Lydia Jin
 
 *Role*
+
+<img src="images/team/" alt="Lydia Jin" width="150">
 
 Contact Info:
 
@@ -990,17 +1270,39 @@ Personal Goals:
 
 #### Daniel Wright
 
-*Role*
+*Game Developer*
+
+<img src="images/team/DanielWright.jpg" alt="Daniel Wright" width="150">
+
+I am a 3rd Year New Media Interactive Development student at RIT. I have interest in programming, design, story writing, and music production.
 
 Contact Info:
+* RIT Email: dw8695@rit.edu (preferred)
+* Discord: dsw038
+* Phone: (443) 815-9947
 
 Responsibilities:
+* To float around and help various different teams when they need it
+* To keep in touch with the various teams and keep track of what they are generally up to so that the Support Team can help them easier
 
 Things that I value and will help me succeed:
+* Having a solid routine
+* Access to help
+* Good Communication
+* Respect
 
 Things that might cause me conflict:
+* Feeling like I am not contributing to the project as much as I should
+* Poor communication
+* Having no room to express my ideas
+* Lack of respect
 
 Personal Goals:
+* Fulfill one of the Co-op requirements
+* Gain experience in making games
+* Come out of this experience with something to add to my resume
+* Learn new skills that will help in the future
+* Become more confident in skills I already have
 
 ***
 
@@ -1050,14 +1352,15 @@ Personal Goals:
 
 <img src="images/team/JaysonPacker.jpg" alt="Jayson Packer" width="150">
 
-I am a senior NMID student at RIT. I hope to pursue a carrier in software development/ engineering. I have interests in full stack web development and arduino/hardware systems.
+I am a senior NMID student at RIT. I hope to pursue a career in software development/ engineering. I have an interest in programming software and hardware/Arduino. I’m my free time, I also like to play games with friends, learn recipes, and binge Sci-fi or fantasy shows.
 
 Contact Info:
 * RIT Email: jnp1380@rit.edu (preferred)
 * Discord: Jax335
+* Phone: (716) 388-9469
 
 Responsibilities:
-* Research, design, and prototype physical aspects of the projects like the controllers and cabinet
+* Research, design, and prototype physical aspects of the projects like the controllers and the cabinet
 * Assist other teams by researching and prototyping features requested by them
 
 Things that I value and will help me succeed:
@@ -1067,8 +1370,8 @@ Things that I value and will help me succeed:
 
 Things that might cause me conflict:
 * Little communicating
-* Me needing too much clarification
-* Constantly changing plans
+* I need too much clarification constantly
+* Not respecting my time
 
 Personal Goals:
 * Contribute to a project others will partake in
@@ -1077,6 +1380,8 @@ Personal Goals:
 
 ## Change Log
 
+- 06/12/2025
+Continued to add more images and info for team members on Home page
 - 06/11/2025
 Began adding images of team members and continued to add more team members' info as they were provided on Home page 
 - 06/10/2025
