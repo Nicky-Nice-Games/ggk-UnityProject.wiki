@@ -1,6 +1,6 @@
 ## Team Information
 
-### - Production Team -
+### - Advisory Team -
 
 #### Nick Buonarota
 
@@ -45,6 +45,8 @@ Personal Goals:
 * Reserve some time for course development (Some tuesdays and thursdays?)
 
 ***
+
+### - Production Team -
 
 #### Joshua Smith
 
