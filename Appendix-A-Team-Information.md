@@ -1447,44 +1447,6 @@ Personal Goals:
 
 ***
 
-### Daniel Wright
-
-*Game Developer*
-
-<img src="media/images/team/DanielWright.jpg" alt="Daniel Wright" width="150">
-
-I am a 3rd Year New Media Interactive Development student at RIT. I have interest in programming, design, story writing, and music production.
-
-Contact Info:
-* RIT Email: dw8695@rit.edu (preferred)
-* Discord: dsw038
-* Phone: (443) 815-9947
-
-Responsibilities:
-* To float around and help various different teams when they need it
-* To keep in touch with the various teams and keep track of what they are generally up to so that the Support Team can help them easier
-
-Things that I value and will help me succeed:
-* Having a solid routine
-* Access to help
-* Good Communication
-* Respect
-
-Things that might cause me conflict:
-* Feeling like I am not contributing to the project as much as I should
-* Poor communication
-* Having no room to express my ideas
-* Lack of respect
-
-Personal Goals:
-* Fulfill one of the Co-op requirements
-* Gain experience in making games
-* Come out of this experience with something to add to my resume
-* Learn new skills that will help in the future
-* Become more confident in skills I already have
-
-***
-
 ### Bobby Pellegrino
 
 *Game Developer*
@@ -1520,6 +1482,44 @@ Personal Goals:
 * Have a cool game that I can put on my portfolio and/or resume
 * Have some fun!
 * Maybe meet some people
+
+***
+
+### Daniel Wright
+
+*Game Developer*
+
+<img src="media/images/team/DanielWright.jpg" alt="Daniel Wright" width="150">
+
+I am a 3rd Year New Media Interactive Development student at RIT. I have interest in programming, design, story writing, and music production.
+
+Contact Info:
+* RIT Email: dw8695@rit.edu (preferred)
+* Discord: dsw038
+* Phone: (443) 815-9947
+
+Responsibilities:
+* To float around and help various different teams when they need it
+* To keep in touch with the various teams and keep track of what they are generally up to so that the Support Team can help them easier
+
+Things that I value and will help me succeed:
+* Having a solid routine
+* Access to help
+* Good Communication
+* Respect
+
+Things that might cause me conflict:
+* Feeling like I am not contributing to the project as much as I should
+* Poor communication
+* Having no room to express my ideas
+* Lack of respect
+
+Personal Goals:
+* Fulfill one of the Co-op requirements
+* Gain experience in making games
+* Come out of this experience with something to add to my resume
+* Learn new skills that will help in the future
+* Become more confident in skills I already have
 
 ***
 
