@@ -252,7 +252,7 @@ Personal Goals:
 
 *Lead Local Gameplay Engineer*
 
-<img src="media/images/team/" alt="Phillip Brown" width="150">
+<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Phillip Brown" width="150">
 
 I am a 5th year Game Design and Development. I like to play games and make games.
 
@@ -487,7 +487,7 @@ Personal Goals:
 
 *Game Engineer*
 
-<img src="media/images/team/" alt="Keelon Gilliam" width="150">
+<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Keelon Gilliam" width="150">
 
 I’m Keelon! I love game design of all kinds, and I especially love thinking about the logic of game mechanics. I've come here from Tennessee to pursue my passion as a game developer.
 
@@ -518,7 +518,7 @@ Personal Goals:
 
 *Gameplay Engineer*
 
-<img src="media/images/team/" alt="Gina Piccirilli" width="150">
+<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Gina Piccirilli" width="150">
 
 I am a student going into my third year at Rochester Institute of Technology as a Game Design and Development Major. My interests and hobbies include programming (especially front-end), playing games, weight lifting, and music.
 
@@ -584,7 +584,7 @@ Personal Goals:
 
 *Lead Front End Engineer*
 
-<img src="media/images/team/" alt="Evi Schwartz" width="150">
+<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Evi Schwartz" width="150">
 
 Hello everyone! My name is Evi Schwartz and I’m a third year game design and development major. My current focus is front end web development and UI/UX design. I’m interested in art, game development, and manga.
 
@@ -681,7 +681,7 @@ Personal Goals:
 
 *Junior Web Developer*
 
-<img src="media/images/team/" alt="Noah Idowu" width="150">
+<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Noah Idowu" width="150">
 
 Hello everyone, I’m Noah Idowu, a 4th year game design major. My current focus is on frontend development. I’m interested in cartoons, video games, and legos.
 
@@ -1055,7 +1055,7 @@ Personal Goals:
 
 *Role*
 
-<img src="media/images/team/" alt="Ben Nagel" width="150">
+<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Ben Nagel" width="150">
 
 Contact Info:
 
@@ -1073,7 +1073,7 @@ Personal Goals:
 
 *Role*
 
-<img src="media/images/team/" alt="Emma Duprey" width="150">
+<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Emma Duprey" width="150">
 
 Contact Info:
 
