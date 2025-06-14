@@ -11,6 +11,14 @@ Our project is an arcade-style Kart Racer game that IGME students will be able t
 
 A lot of hard work was done by our team on this project. Need to contact someone? Get to know the team here: [Appendix A: Team Information](https://github.com/Nicky-Nice-Games/UnityProject/wiki/Appendix-A-Team-Information)
 
+## New to the project? Get Started!
+
+Are you knew to the project? Is this your first day? Wondering how to get started? Check out our onboarding page here: [Onboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/onboarding)
+
+## Leaving the project?
+
+Are you leaving the project? While we are sad to see you go, please make sure you leave the project and our team in a good place before you leave. Check out our deboarding page here: [Deboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/deboarding)
+
 ## Change Log
 
 - 06/12/2025
