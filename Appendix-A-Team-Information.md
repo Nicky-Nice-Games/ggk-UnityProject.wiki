@@ -1380,6 +1380,17 @@ Personal Goals:
 
 ## Support Team
 
+The Support Team is here to [XYZ]. 
+
+The Support Team consists of:
+
+| Team Member                           | Title             |
+| --------------------------------------| ------------------|
+| [Zachary Stulberg](#zachary-stulberg) | Support Team Lead |
+| [Giovanni Paulino](#giovanni-paulino) | Build Engineer    |
+| [Bobby Pellegrino](#bobby-pellegrino) | Game Developer    |
+| [Daniel Wright](#daniel-wright)       | Game Developer    |
+
 ### Zachary Stulberg
 
 *Support Team Lead*
