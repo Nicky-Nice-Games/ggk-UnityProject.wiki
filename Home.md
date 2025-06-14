@@ -7,6 +7,10 @@ An Interactive Games & Media E CO-OP sponsored by: **Nicky Nice Games**
 
 Our project is an arcade-style Kart Racer game that IGME students will be able to play in between their classes. This game will be iconic; that is to say students will be able to identify with the sort of vibe our game gives off. It will be reminiscent of R.I.T. themes, but will put a unique gamified twist on them to really capture the chaos and excitement of a Kart Racing game. This project, if successful, will lay the groundwork for future co-ops to be done in this same style.
 
+## About the Team
+
+A lot of hard work was done by our team on this project. Need to contact someone? Get to know the team here: [Appendix A: Team Information](https://github.com/Nicky-Nice-Games/UnityProject/wiki/Appendix-A-Team-Information)
+
 ## Change Log
 
 - 06/12/2025
