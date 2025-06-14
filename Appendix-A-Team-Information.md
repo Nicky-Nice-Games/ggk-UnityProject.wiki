@@ -834,6 +834,20 @@ Personal Goals:
 
 ## Content Development Team
 
+The Content Development Team is here to [XYZ]. 
+
+The Content Development Team consists of:
+
+| Team Member                       | Title                          |
+| ----------------------------------| ------------------------------ |
+| [Yazmin Miller](#yazmin-miller)   | Content Team Lead              |
+| [Charlie Besgen](#charlie-besgen) | Lead Sound Designer            |
+| [Jordan Serna](#jordan-serna)     | Content Developer (3D Modeler) |
+| [Joshua Ward](#joshua-ward)       | Content Developer (2D Artist)  |
+| [Lilly Radon](#lilly-radon)       | Content Developer (3D Artist)  |
+| [Machi Dimps](#machi-dimps)       | 2D Asset Creator               |
+| [Xinjie Zhou](#xinjie-zhou)       | Content Developer              |
+
 ### Yazmin Miller
 
 *Content Team Lead*
