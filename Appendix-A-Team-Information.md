@@ -17,7 +17,10 @@
 The advisory team is here to [XYZ]. 
 
 The advisory team consists of:
-- [Nick Buonarota - Creative Director](#nick-buonarota)
+- 
+| Team Member | Title |
+| ----------- | ----------- |
+| [Nick Buonarota](#nick-buonarota) | Creative Director |
 
 ### Nick Buonarota
 
