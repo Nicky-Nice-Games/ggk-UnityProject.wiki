@@ -674,6 +674,38 @@ Personal Goals:
 
 ***
 
+### Peter Dang
+
+*Lead Backend Engineer*
+
+<img src="media/images/team/PeterDang.jpg" alt="Peter Dang" width="150">
+
+Hello everyone, I’m Peter Dang, an upcoming 3rd year majoring in Computer Science at RIT. My current focus is on backend development and also database engineering (Something working with the logic of dataflow). My area of interest is on Anime and also Japanese Culture
+
+Contact Info:
+* RIT Email: ptd7904@rit.edu
+* Discord: pstormqt (preferred)
+
+Responsibilities:
+* Develop an API service as a middleman to format, transfer, and analyze data between the gameplay system, database, and the front-end
+* Engineer a database system to store all of the race information
+
+Things that I value and will help me succeed:
+* Communication between teammates
+* Constructive Criticism
+* New idea (I love the stupid one also, give me those)
+
+Things that might cause me conflict:
+* No communication
+
+Personal Goals:
+* Have fun!!!
+* Learn something new
+* Make new friends
+* Explore industry technology and learn more from hands-on work
+
+***
+
 ### Aazeem Vaidya Shaikh
 
 *Junior Web Developer*
@@ -767,38 +799,6 @@ Things that might cause me conflict:
 Personal Goals:
 * Have something to put on my resume
 * Learn something new
-
-***
-
-### Peter Dang
-
-*Lead Backend Engineer*
-
-<img src="media/images/team/PeterDang.jpg" alt="Peter Dang" width="150">
-
-Hello everyone, I’m Peter Dang, an upcoming 3rd year majoring in Computer Science at RIT. My current focus is on backend development and also database engineering (Something working with the logic of dataflow). My area of interest is on Anime and also Japanese Culture
-
-Contact Info:
-* RIT Email: ptd7904@rit.edu
-* Discord: pstormqt (preferred)
-
-Responsibilities:
-* Develop an API service as a middleman to format, transfer, and analyze data between the gameplay system, database, and the front-end
-* Engineer a database system to store all of the race information
-
-Things that I value and will help me succeed:
-* Communication between teammates
-* Constructive Criticism
-* New idea (I love the stupid one also, give me those)
-
-Things that might cause me conflict:
-* No communication
-
-Personal Goals:
-* Have fun!!!
-* Learn something new
-* Make new friends
-* Explore industry technology and learn more from hands-on work
 
 ***
 
