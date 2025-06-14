@@ -6,7 +6,7 @@
 
 *Creative Director*
 
-![Nick Buonarota](images/team/NickPhoto.png) 
+![Nick Buonarota](media/images/team/NickPhoto.png) 
 
 I am an instructor at RIT. I teach classes related to games and new media. I have interests in areas of level and mission design, hardware and alternative controllers, and production. Some of my hobbies include going to the gym, driving fast cars, and playing tabletop war games.
 
@@ -52,7 +52,7 @@ Personal Goals:
 
 *Project Lead*
 
-<img src="images/team/JoshSmith.jpg" alt="Joshua Smith" width="150">
+<img src="media/images/team/JoshSmith.jpg" alt="Joshua Smith" width="150">
 
 I am a 4th year student at R.I.T. and an aspiring Indie Game Developer. I like animals, turn based RPGs, and writing. My favorite games are Octopath Traveler, The Legend of Zelda: Breath of the Wild, and Brawlhalla.
 
@@ -84,7 +84,7 @@ Personal Goals:
 
 *Production Assistant*
 
-<img src="images/team/AndrewLang.jpg" alt="Andrew Lang" width="150">
+<img src="media/images/team/AndrewLang.jpg" alt="Andrew Lang" width="150">
 
 I am a student at RIT and a rising senior, majoring in Game Design and Development. My interests include but are not limited to character design, level design, gameplay design, and storytelling. In my free time, I usually go for long distance runs, draw, write, and of course play video games with my favorite being Elden Ring.
 
@@ -117,7 +117,7 @@ Personal Goals:
 
 *Production Assistant*
 
-<img src="images/team/JacobJablon.jpg" alt="Jacob Jablon" width="150">
+<img src="media/images/team/JacobJablon.jpg" alt="Jacob Jablon" width="150">
 
 I’m a rising 4th year New Media Interactive Development student at RIT. I am interested in web and software development, digital design, and physical computing. Some of my hobbies include playing and watching soccer, traveling, baking, and digital art.
 
@@ -152,7 +152,7 @@ Personal Goals:
 
 *Programming Lead Overall*
 
-<img src="images/team/StormRivera.jpg" alt="Storm Rivera" width="150">
+<img src="media/images/team/StormRivera.jpg" alt="Storm Rivera" width="150">
 
 I am a student at RIT, majoring in Game Design and Development. I love to code and have a passion for learning interesting topics. I also like reading, arts n’ crafts, and games.
 
@@ -186,7 +186,7 @@ Personal Goals:
 
 *Game Developer*
 
-<img src="images/team/MinhDuyBui.jpeg" alt="Minh Duy Bui" height="150">
+<img src="media/images/team/MinhDuyBui.jpeg" alt="Minh Duy Bui" height="150">
 
 I am a student at RIT. I study Game Design and Development. I have interests in areas of Esport, playing games and designing website.
 
@@ -218,7 +218,7 @@ Personal Goals:
 
 *Lead Remote Game Developer*
 
-<img src="images/team/LoganLarrondo.jpg" alt="Logan Larrondo" width="150">
+<img src="media/images/team/LoganLarrondo.jpg" alt="Logan Larrondo" width="150">
 
 I am a 3rd year Game Design and Development student at RIT. I enjoy coding, playing games, painting, hiking, badminton, and skiing.
 
@@ -252,7 +252,7 @@ Personal Goals:
 
 *Lead Local Gameplay Engineer*
 
-<img src="images/team/" alt="Phillip Brown" width="150">
+<img src="media/images/team/" alt="Phillip Brown" width="150">
 
 I am a 5th year Game Design and Development. I like to play games and make games.
 
@@ -282,7 +282,7 @@ Personal Goals:
 
 *Gameplay Engineer*
 
-<img src="images/team/YusefReadi.jpg" alt="Yusef Readi" width="150">
+<img src="media/images/team/YusefReadi.jpg" alt="Yusef Readi" width="150">
 
 I am a 3rd year Game Design and Development international student at RIT. I am a proud Chilean (like Pedro Pascal!) who came to RIT to pursue game development 😀. I love all types of games and deeply enjoy a vast variety of hobbies, mainly miniature painting and playing the bass guitar.
 
@@ -312,7 +312,7 @@ Personal Goals:
 
 *Gameplay Engineer*
 
-<img src="images/team/EliasDuke.jpg" alt="Elias Duke" width="150">
+<img src="media/images/team/EliasDuke.jpg" alt="Elias Duke" width="150">
 
 I’m a rising senior in the Game Design and Development program at RIT. I’m a huge nerd, geek, dork, and whatever other word you want to use. I love movies, television, and most of all, video games. I also enjoy writing stories and coming up with many concepts for video games I would like to make in the future.
 
@@ -348,7 +348,7 @@ Personal Goals:
 
 *Game Developer*
 
-<img src="images/team/JakeShapiro.jpg" alt="Jake Shapiro" width="150">
+<img src="media/images/team/JakeShapiro.jpg" alt="Jake Shapiro" width="150">
 
 I am a student at RIT. I study Game Design and Development. I have interests in areas of game input, sound, and AI/NPCs. Some of my hobbies include rock climbing, pickleball, and football.
 
@@ -388,7 +388,7 @@ Personal Goals:
 
 *Game Developer*
 
-<img src="images/team/JoshuaChisholm.jpg" alt="Joshua Chisholm" width="150">
+<img src="media/images/team/JoshuaChisholm.jpg" alt="Joshua Chisholm" width="150">
 
 I am a student going into my 3rd year at Rochester Institute of Technology studying Game Design and Development. My interests revolve around game design, programming, and narrative/writing.
 
@@ -423,7 +423,7 @@ Personal Goals:
 
 *Game Developer*
 
-<img src="images/team/JadenDancy.png" alt="Jaden Dancy" height="150">
+<img src="media/images/team/JadenDancy.png" alt="Jaden Dancy" height="150">
 
 I’m a 3rd Year Game Design & Development Major at RIT. I have interests in music, playing games and coding.
 
@@ -453,7 +453,7 @@ Personal Goals:
 
 *Remote Flex Developer*
 
-<img src="images/team/JustinHuang.jpg" alt="Justin Huang" width="150">
+<img src="media/images/team/JustinHuang.jpg" alt="Justin Huang" width="150">
 
 I am a third year Game Design and Development program at RIT. I like reading, listening to music, and playing games.
 
@@ -487,7 +487,7 @@ Personal Goals:
 
 *Game Engineer*
 
-<img src="images/team/" alt="Keelon Gilliam" width="150">
+<img src="media/images/team/" alt="Keelon Gilliam" width="150">
 
 I’m Keelon! I love game design of all kinds, and I especially love thinking about the logic of game mechanics. I've come here from Tennessee to pursue my passion as a game developer.
 
@@ -518,7 +518,7 @@ Personal Goals:
 
 *Gameplay Engineer*
 
-<img src="images/team/" alt="Gina Piccirilli" width="150">
+<img src="media/images/team/" alt="Gina Piccirilli" width="150">
 
 I am a student going into my third year at Rochester Institute of Technology as a Game Design and Development Major. My interests and hobbies include programming (especially front-end), playing games, weight lifting, and music.
 
@@ -554,7 +554,7 @@ Personal Goals:
 
 *Web Team Lead*
 
-<img src="images/team/ZacheryWampler.jpg" alt="Zachery Wampler" width="150">
+<img src="media/images/team/ZacheryWampler.jpg" alt="Zachery Wampler" width="150">
 
 Hello everyone! My name is Zachery Wamplerand I’m a third year game design and development major. My current focus is on web development and organization. I’m interested in Fencing, game dev/playing, and thrifting.
 
@@ -584,7 +584,7 @@ Personal Goals:
 
 *Lead Front End Engineer*
 
-<img src="images/team/" alt="Evi Schwartz" width="150">
+<img src="media/images/team/" alt="Evi Schwartz" width="150">
 
 Hello everyone! My name is Evi Schwartz and I’m a third year game design and development major. My current focus is front end web development and UI/UX design. I’m interested in art, game development, and manga.
 
@@ -615,7 +615,7 @@ Personal Goals:
 
 *Junior Web Developer*
 
-<img src="images/team/AazeemVaidyaShaikh.jpg" alt="Aazeem Vaidya Shaikh" height="150">
+<img src="media/images/team/AazeemVaidyaShaikh.jpg" alt="Aazeem Vaidya Shaikh" height="150">
 
 Hello everyone, I’m Aazeem, a third-year student majoring in Game Design and Development with a minor in Software Engineering at RIT. My current focus is on full-stack web development. My area of interest are working out, rock climbing, and playing video games.
 
@@ -646,7 +646,7 @@ Personal Goals:
 
 *Junior Web Developer*
 
-<img src="images/team/AndrewSHernandez.jpg" alt="Andrew S. Hernandez" width="150">
+<img src="media/images/team/AndrewSHernandez.jpg" alt="Andrew S. Hernandez" width="150">
 
 Howdy! I'm Andrew Steven Hernandez, an approaching 4th year Game Design student at RIT. I focus on front-end development and team assistance. My interests include story writing, art, video games and playing the piano.
 
@@ -681,7 +681,7 @@ Personal Goals:
 
 *Junior Web Developer*
 
-<img src="images/team/" alt="Noah Idowu" width="150">
+<img src="media/images/team/" alt="Noah Idowu" width="150">
 
 Hello everyone, I’m Noah Idowu, a 4th year game design major. My current focus is on frontend development. I’m interested in cartoons, video games, and legos.
 
@@ -711,7 +711,7 @@ Personal Goals:
 
 *Lead Backend Engineer*
 
-<img src="images/team/PeterDang.jpg" alt="Peter Dang" width="150">
+<img src="media/images/team/PeterDang.jpg" alt="Peter Dang" width="150">
 
 Hello everyone, I’m Peter Dang, an upcoming 3rd year majoring in Computer Science at RIT. My current focus is on backend development and also database engineering (Something working with the logic of dataflow). My area of interest is on Anime and also Japanese Culture
 
@@ -743,7 +743,7 @@ Personal Goals:
 
 *Junior Backend Engineer*
 
-<img src="images/team/DiegoVelez.png" alt="Diego Velez" height="150">
+<img src="media/images/team/DiegoVelez.png" alt="Diego Velez" height="150">
 
 Hello. My name is Diego Velez, I’m a full stack developer, with specific specialties in Back end engineering and QA testing. I enjoy playing jazz, video games, martial arts, and Drawing.
 
@@ -775,7 +775,7 @@ Personal Goals:
 
 *Content Team Lead*
 
-<img src="images/team/YazminMiller.png" alt="Yazmin Miller" height="150">
+<img src="media/images/team/YazminMiller.png" alt="Yazmin Miller" height="150">
 
 I am a 4th year GDD student at RIT. I came to RIT with a love of the visual aspect of games and have been passionate about creating an art direction for every game I’ve helped work on since.
 
@@ -811,7 +811,7 @@ Personal Goals:
 
 *2D Asset Creator*
 
-<img src="images/team/MachiDimps.jpg" alt="Machi Dimps" width="150">
+<img src="media/images/team/MachiDimps.jpg" alt="Machi Dimps" width="150">
 
 I am a tail-end fourth year student at RIT, studying Game Design and development. With a passion for character and environment design.
 
@@ -848,7 +848,7 @@ Personal Goals:
 
 *Content Developer (3D Modeler)*
 
-<img src="images/team/JordanSerna.jpg" alt="Jordan Serna" width="150">
+<img src="media/images/team/JordanSerna.jpg" alt="Jordan Serna" width="150">
 
 I am a Game Design and Development student at RIT, and am heading into my third year. I’ve enjoyed video games my entire life, so I figured I might as well try to make them. I like making art, drawing, and occasionally coding.
 
@@ -878,7 +878,7 @@ Personal Goals:
 
 *Content Developer*
 
-<img src="images/team/XinjieZhou.png" alt="Xinjie Zhou" width="150">
+<img src="media/images/team/XinjieZhou.png" alt="Xinjie Zhou" width="150">
 
 A 3rd year Game Design student at RIT, Long Sword player, plane spotter, also world’s slowest drawer.
 
@@ -909,7 +909,7 @@ Personal Goals:
 
 *Content Developer (3D Artist)*
 
-<img src="images/team/LillyRadon.png" alt="Lilly Radon" width="150">
+<img src="media/images/team/LillyRadon.png" alt="Lilly Radon" width="150">
 
 Hi, I am a rising fourth year game design student at RIT. Throughout my journey at RIT, my curiosity has drawn me to the 3D space. This field allows my traditional art skills to flourish while also feeding my passion for growing as a modeler and technical artist.
 
@@ -947,7 +947,7 @@ Personal Goals:
 
 *Content Developer (2D Artist)*
 
-<img src="images/team/JoshuaWard.png" alt="Joshua Ward" width="150">
+<img src="media/images/team/JoshuaWard.png" alt="Joshua Ward" width="150">
 
 Howdy! I’m a 3rd year Game Design and Development student at RIT with a background in both programming and design. I’ve collaborated on many games in the past few years and I’m excited to join a new team!
 
@@ -983,7 +983,7 @@ Personal Goals:
 
 *Lead Sound Designer*
 
-<img src="images/team/CharlieBesgen.jpg" alt="Charlie Besgen" width="150">
+<img src="media/images/team/CharlieBesgen.jpg" alt="Charlie Besgen" width="150">
 
 As a rising third year in RIT’s Game Design and Development program, I am looking to further develop my skills and experience in both game design and my focus on creating music for video games, to reach others as other soundtracks have reached me. Otherwise, I spend too much time playing games, too much money on Legos and Pokémon Cards, and too much energy on everything else.
 
@@ -1020,7 +1020,7 @@ Personal Goals:
 
 *Level Designer*
 
-<img src="images/team/AlexGayne.jpg" alt="Alex Gayne" width="150">
+<img src="media/images/team/AlexGayne.jpg" alt="Alex Gayne" width="150">
 
 Current undergrad at RIT, going into my senior year. My level design course I took last semester was very interesting to me, so I wanted to really put what I learned to the test! I also have plenty of experience with coding, such as making a physics system for a 2d platforming game. Hopefully I’ll be able to make something cool in the future!
 
@@ -1055,7 +1055,7 @@ Personal Goals:
 
 *Role*
 
-<img src="images/team/" alt="Ben Nagel" width="150">
+<img src="media/images/team/" alt="Ben Nagel" width="150">
 
 Contact Info:
 
@@ -1073,7 +1073,7 @@ Personal Goals:
 
 *Role*
 
-<img src="images/team/" alt="Emma Duprey" width="150">
+<img src="media/images/team/" alt="Emma Duprey" width="150">
 
 Contact Info:
 
@@ -1091,7 +1091,7 @@ Personal Goals:
 
 *Level Designer*
 
-<img src="images/team/EvanFankhauser.jpg" alt="Evan Fankhauser" width="150">
+<img src="media/images/team/EvanFankhauser.jpg" alt="Evan Fankhauser" width="150">
 
 I am an undergraduate student at RIT, I just finished my third year this spring. I enjoyed taking a level design course this past fall and wanted to try doing it in a professional setting. I am also interested in areas like NPC AI and combat design. At some point in my career, I hope to work on a souls-like game.
 
@@ -1130,7 +1130,7 @@ Personal Goals:
 
 *QA Team Lead*
 
-<img src="images/team/JonathanCoyne.jpg" alt="Jonathan Coyne" width="150">
+<img src="media/images/team/JonathanCoyne.jpg" alt="Jonathan Coyne" width="150">
 
 
 
@@ -1166,7 +1166,7 @@ Personal Goals:
 
 *QA Engineer*
 
-<img src="images/team/NathanArlauckas.jpg" alt="Nathan Arlauckas" width="150">
+<img src="media/images/team/NathanArlauckas.jpg" alt="Nathan Arlauckas" width="150">
 
 I am a third-year Game Design and Development student at RIT. I have interest in general game design, using my own gaming experience to try avoiding poor design. My hobbies include playing video games and making videos.
 
@@ -1202,7 +1202,7 @@ Personal Goals:
 
 *QA Engineer*
 
-<img src="images/team/RonnelDinglas.jpg" alt="Ronnel Dinglas" width="150">
+<img src="media/images/team/RonnelDinglas.jpg" alt="Ronnel Dinglas" width="150">
 
 I am a fourth year Game Design and Development student here at RIT. I have an interest in game design and programming. My hobbies include video games, fashion, dancing, and reading.
 
@@ -1242,7 +1242,7 @@ Personal Goals:
 
 *QA Engineer*
 
-<img src="images/team/LydiaJin.jpg" alt="Lydia Jin" width="150">
+<img src="media/images/team/LydiaJin.jpg" alt="Lydia Jin" width="150">
 
 Hi, I’m Lydia! I’m a RIT student majoring in New Media Interactive Development. I’m passionate about blending code, design, and creativity to build interactive experiences that are both meaningful and fun. My hobbies include going to concerts, watching sports or Disney shows, or exploring new food spots.
 
@@ -1285,7 +1285,7 @@ Personal Goals:
 
 *Support Team Lead*
 
-<img src="images/team/ZacharyStulberg.jpg" alt="Zachary Stulberg" width="150">
+<img src="media/images/team/ZacharyStulberg.jpg" alt="Zachary Stulberg" width="150">
 
 I am a rising junior studying Game Design and Development at RIT. I have interests in areas of programming, gameplay design, and concept design. Some of my hobbies include playing the drums, travelling, and Dungeons & Dragons.
 
@@ -1325,7 +1325,7 @@ Personal Goals:
 
 *Role*
 
-<img src="images/team/GiovanniPaulino.jpg" alt="Giovanni Paulino" width="150">
+<img src="media/images/team/GiovanniPaulino.jpg" alt="Giovanni Paulino" width="150">
 
 Contact Info:
 
@@ -1343,7 +1343,7 @@ Personal Goals:
 
 *Game Developer*
 
-<img src="images/team/DanielWright.jpg" alt="Daniel Wright" width="150">
+<img src="media/images/team/DanielWright.jpg" alt="Daniel Wright" width="150">
 
 I am a 3rd Year New Media Interactive Development student at RIT. I have interest in programming, design, story writing, and music production.
 
@@ -1381,7 +1381,7 @@ Personal Goals:
 
 *Game Developer*
 
-<img src="images/team/BobbyPellegrino.png" alt="Bobby Pellegrino" width="150">
+<img src="media/images/team/BobbyPellegrino.png" alt="Bobby Pellegrino" width="150">
 
 I am a 4th year Game Design and Development major at RIT. My main interests with making games is focused on game programming and music/sound.
 
@@ -1421,7 +1421,7 @@ Personal Goals:
 
 *Junior Research and Development Engineer*
 
-<img src="images/team/JaysonPacker.jpg" alt="Jayson Packer" width="150">
+<img src="media/images/team/JaysonPacker.jpg" alt="Jayson Packer" width="150">
 
 I am a senior NMID student at RIT. I hope to pursue a career in software development/ engineering. I have an interest in programming software and hardware/Arduino. I’m my free time, I also like to play games with friends, learn recipes, and binge Sci-fi or fantasy shows.
 
