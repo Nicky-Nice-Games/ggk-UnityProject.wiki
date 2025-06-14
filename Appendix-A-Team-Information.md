@@ -18,8 +18,8 @@ The advisory team is here to [XYZ].
 
 The advisory team consists of:
 - 
-| Team Member | Title |
-| ----------- | ----------- |
+| Team Member                       | Title             |
+| --------------------------------- | ----------------- |
 | [Nick Buonarota](#nick-buonarota) | Creative Director |
 
 ### Nick Buonarota
