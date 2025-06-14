@@ -72,8 +72,8 @@ The production team is here to [XYZ].
 
 The production team consists of:
 
-| Team Member | Title |
-| ----------- | ----------- |
+| Team Member                   | Title                |
+| ----------------------------- | -------------------- |
 | [Joshua Smith](#joshua-smith) | Project Lead         |
 | [Andrew Lang](#andrew-lang)   | Production Assistant |
 | [Jacob Jablon](#jacob-jablon) | Production Assistant |
