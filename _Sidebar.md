@@ -10,3 +10,6 @@
 - [Production](https://github.com/Nicky-Nice-Games/UnityProject/wiki/Production)
 - [Appendix A: Team Information](https://github.com/Nicky-Nice-Games/UnityProject/wiki/Appendix-A-Team-Information)
 - [Appendix B: Brainstorm Notes](https://github.com/Nicky-Nice-Games/UnityProject/wiki/Appendix-B-Brainstorm-Notes)
+- [Appendix C: Onboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-c-onboarding)
+- [Appendix D: Deboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-d-deboarding)
+- [Appendix E: Wiki Guidelines](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-e-wiki-guidelines)

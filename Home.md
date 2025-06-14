@@ -13,11 +13,11 @@ A lot of hard work was done by our team on this project. Need to contact someone
 
 ## New to the project? Get Started!
 
-Are you knew to the project? Is this your first day? Wondering how to get started? Check out our onboarding page here: [Onboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/onboarding)
+Are you knew to the project? Is this your first day? Wondering how to get started? Check out our onboarding page here: [Onboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-c-onboarding)
 
 ## Leaving the project?
 
-Are you leaving the project? While we are sad to see you go, please make sure you leave the project and our team in a good place before you leave. Check out our deboarding page here: [Deboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/deboarding)
+Are you leaving the project? While we are sad to see you go, please make sure you leave the project and our team in a good place before you leave. Check out our deboarding page here: [Deboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-d-deboarding)
 
 ## Change Log
 
