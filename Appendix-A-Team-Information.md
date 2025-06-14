@@ -1231,8 +1231,6 @@ The Quality Assurance Team consists of:
 
 <img src="media/images/team/JonathanCoyne.jpg" alt="Jonathan Coyne" width="150">
 
-
-
 Contact Info:
 * RIT Email: jsc5294@rit.edu
 * Discord: skint777
@@ -1258,6 +1256,47 @@ Personal Goals:
 * Want to make a good impression on my peers and build connections in the games industry
 * To help make a cool game that I can be proud of
 * Get experience working on a large team with many different parts
+
+***
+
+### Lydia Jin
+
+*QA Engineer*
+
+<img src="media/images/team/LydiaJin.jpg" alt="Lydia Jin" width="150">
+
+Hi, I’m Lydia! I’m a RIT student majoring in New Media Interactive Development. I’m passionate about blending code, design, and creativity to build interactive experiences that are both meaningful and fun. My hobbies include going to concerts, watching sports or Disney shows, or exploring new food spots.
+
+Contact Info:
+* RIT Email: lj2733@rit.edu (preferred)
+* Discord: lydiajin
+* Phone: (929) 332-6308
+
+Responsibilities:
+* Ensure that no bugs or issues are allowed into the final product.
+* Consistently play and test the state of the game
+* Report bugs and issues
+* Create easily understandable bug reports
+* Give reports on the state of the project
+* Knowledge of GitHub issue tracker
+
+Things that I value and will help me succeed:
+* Clear communication
+* Understanding task context
+* Respect for time
+* Room for creativity
+
+Things that might cause me conflict:
+* Miscommunication 
+* Lack of communication
+* Coming unprepared
+* Disrespect
+
+Personal Goals:
+* Build a strong portfolio piece from this co-op experience
+* Take some time off this summer to relax 
+* Learn more about marketing and its connection to interactive media
+* Make the most of this experience for future opportunities
 
 ***
 
@@ -1334,47 +1373,6 @@ Personal Goals:
 * Being apart of a finished product
 * Making a portfolio piece
 * Getting coop experience
-
-***
-
-### Lydia Jin
-
-*QA Engineer*
-
-<img src="media/images/team/LydiaJin.jpg" alt="Lydia Jin" width="150">
-
-Hi, I’m Lydia! I’m a RIT student majoring in New Media Interactive Development. I’m passionate about blending code, design, and creativity to build interactive experiences that are both meaningful and fun. My hobbies include going to concerts, watching sports or Disney shows, or exploring new food spots.
-
-Contact Info:
-* RIT Email: lj2733@rit.edu (preferred)
-* Discord: lydiajin
-* Phone: (929) 332-6308
-
-Responsibilities:
-* Ensure that no bugs or issues are allowed into the final product.
-* Consistently play and test the state of the game
-* Report bugs and issues
-* Create easily understandable bug reports
-* Give reports on the state of the project
-* Knowledge of GitHub issue tracker
-
-Things that I value and will help me succeed:
-* Clear communication
-* Understanding task context
-* Respect for time
-* Room for creativity
-
-Things that might cause me conflict:
-* Miscommunication 
-* Lack of communication
-* Coming unprepared
-* Disrespect
-
-Personal Goals:
-* Build a strong portfolio piece from this co-op experience
-* Take some time off this summer to relax 
-* Learn more about marketing and its connection to interactive media
-* Make the most of this experience for future opportunities
 
 ***
 
