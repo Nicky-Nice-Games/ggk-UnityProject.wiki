@@ -1527,6 +1527,14 @@ Personal Goals:
 
 ## Research and Development Team
 
+The Research and Development Team is here to [XYZ]. 
+
+The Research and Development Team consists of:
+
+| Team Member                     | Title                                    |
+| --------------------------------| -----------------------------------------|
+| [Jayson Packer](#jayson-packer) | Junior Research and Development Engineer |
+
 ### Jayson Packer
 
 *Junior Research and Development Engineer*
