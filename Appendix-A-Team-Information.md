@@ -884,40 +884,38 @@ Personal Goals:
 
 ***
 
-### Machi Dimps
+### Charlie Besgen
 
-*2D Asset Creator*
+*Lead Sound Designer*
 
-<img src="media/images/team/MachiDimps.jpg" alt="Machi Dimps" width="150">
+<img src="media/images/team/CharlieBesgen.jpg" alt="Charlie Besgen" width="150">
 
-I am a tail-end fourth year student at RIT, studying Game Design and development. With a passion for character and environment design.
+As a rising third year in RIT’s Game Design and Development program, I am looking to further develop my skills and experience in both game design and my focus on creating music for video games, to reach others as other soundtracks have reached me. Otherwise, I spend too much time playing games, too much money on Legos and Pokémon Cards, and too much energy on everything else.
 
 Contact Info:
-* RIT Email: mrd6635@rit.edu 
-* Discord: machithefool (preferred)
-* Phone: (215) 738-2150 (text preferred)
+* RIT Email: ceb9515@rit.edu (preferred for professional contact)
+* Discord: TheCometKid
+* Phone: (203) 751-2544
 
 Responsibilities:
-* Creating 2D assets and textures to be used in the game
-* Creating concept art and design for future assets to ensure style and personality
-* Collaborating with the team to ensure the game has a strong visual identity
+* Sound Design and Implementation
+* Sound Effect Development
+* Music Composition and Production
 
 Things that I value and will help me succeed:
-* Being able and willing to communicate with others to reach an agreement
-* Being respectful of each other and mindful of what individual viewpoints might have to bring to the table
-* Focused, objective-based planning
-* Casual, approachable atmosphere
+* Direct, concise communication and clear intentions
+* Patience and understanding despite differences and disagreements
+* Lightheartedness and casual environments
 
 Things that might cause me conflict:
-* Disregarding the ideas and viewpoints of others
-* Scattered or unfocused workflow
-* People’s personal boundaries or opinions not being respected
+* Stepping on toes/action without prior communication and consultation
+* Not understanding or respecting limits and time restrictions
 
 Personal Goals:
-* Becoming more acquainted with a professional workflow
-* Gaining experience with 3D modeling
-* Creating concept art for portfolio material
-* Helping the project find and maintain a strong visual identity
+* Develop quality portfolio pieces
+* Gain valuable experience working with a large team on a project
+* Make connections and bonds with coworkers lasting beyond the project
+* Get my coop credit :D
 
 ***
 
@@ -951,34 +949,39 @@ Personal Goals:
 
 ***
 
-### Xinjie Zhou
+### Joshua Ward
 
-*Content Developer*
+*Content Developer (2D Artist)*
 
-<img src="media/images/team/XinjieZhou.png" alt="Xinjie Zhou" width="150">
+<img src="media/images/team/JoshuaWard.png" alt="Joshua Ward" width="150">
 
-A 3rd year Game Design student at RIT, Long Sword player, plane spotter, also world’s slowest drawer.
+Howdy! I’m a 3rd year Game Design and Development student at RIT with a background in both programming and design. I’ve collaborated on many games in the past few years and I’m excited to join a new team!
 
 Contact Info:
-* RIT Email: xz6596@rit.edu
-* Discord: deadfishspy (preferred)
-* Website: https://xz6596.myportfolio.com/
+* RIT Email: jlw5291@rit.edu (preferred)
+* Discord: jdoubleu.dev
+* Website: https://jdoubleu.dev/
 
 Responsibilities:
-* Making art
-* Art-making
+* Creating character concepts like the OL Junior, Hockey Senior, and Gizmo
+* Making 2D textures for characters and environments
+* Developing the visual design and color palette for the game and website
+* Designing the logo of the game
 
 Things that I value and will help me succeed:
-* Sleep
-* Clear instructions
-* Constructive feedback
+* Good organization and task management
+* Open communication with our team and departments
+* Clear and attainable goals
 
 Things that might cause me conflict:
-* Lack of communication
+* General lack of communication
+* Crunch culture or overbearing workloads
+* Unclear guidelines and instructions
 
 Personal Goals:
-* Having something to put in my resume and portfolio
-* Being productive over the summer
+* Create a cohesive brand for a game from the ground up
+* Have a professional project on my résumé
+* Collaborate with other artists in a larger team setting
 
 ***
 
@@ -1020,74 +1023,71 @@ Personal Goals:
 
 ***
 
-### Joshua Ward
+### Machi Dimps
 
-*Content Developer (2D Artist)*
+*2D Asset Creator*
 
-<img src="media/images/team/JoshuaWard.png" alt="Joshua Ward" width="150">
+<img src="media/images/team/MachiDimps.jpg" alt="Machi Dimps" width="150">
 
-Howdy! I’m a 3rd year Game Design and Development student at RIT with a background in both programming and design. I’ve collaborated on many games in the past few years and I’m excited to join a new team!
+I am a tail-end fourth year student at RIT, studying Game Design and development. With a passion for character and environment design.
 
 Contact Info:
-* RIT Email: jlw5291@rit.edu (preferred)
-* Discord: jdoubleu.dev
-* Website: https://jdoubleu.dev/
+* RIT Email: mrd6635@rit.edu 
+* Discord: machithefool (preferred)
+* Phone: (215) 738-2150 (text preferred)
 
 Responsibilities:
-* Creating character concepts like the OL Junior, Hockey Senior, and Gizmo
-* Making 2D textures for characters and environments
-* Developing the visual design and color palette for the game and website
-* Designing the logo of the game
+* Creating 2D assets and textures to be used in the game
+* Creating concept art and design for future assets to ensure style and personality
+* Collaborating with the team to ensure the game has a strong visual identity
 
 Things that I value and will help me succeed:
-* Good organization and task management
-* Open communication with our team and departments
-* Clear and attainable goals
+* Being able and willing to communicate with others to reach an agreement
+* Being respectful of each other and mindful of what individual viewpoints might have to bring to the table
+* Focused, objective-based planning
+* Casual, approachable atmosphere
 
 Things that might cause me conflict:
-* General lack of communication
-* Crunch culture or overbearing workloads
-* Unclear guidelines and instructions
+* Disregarding the ideas and viewpoints of others
+* Scattered or unfocused workflow
+* People’s personal boundaries or opinions not being respected
 
 Personal Goals:
-* Create a cohesive brand for a game from the ground up
-* Have a professional project on my résumé
-* Collaborate with other artists in a larger team setting
+* Becoming more acquainted with a professional workflow
+* Gaining experience with 3D modeling
+* Creating concept art for portfolio material
+* Helping the project find and maintain a strong visual identity
 
 ***
 
-### Charlie Besgen
+### Xinjie Zhou
 
-*Lead Sound Designer*
+*Content Developer*
 
-<img src="media/images/team/CharlieBesgen.jpg" alt="Charlie Besgen" width="150">
+<img src="media/images/team/XinjieZhou.png" alt="Xinjie Zhou" width="150">
 
-As a rising third year in RIT’s Game Design and Development program, I am looking to further develop my skills and experience in both game design and my focus on creating music for video games, to reach others as other soundtracks have reached me. Otherwise, I spend too much time playing games, too much money on Legos and Pokémon Cards, and too much energy on everything else.
+A 3rd year Game Design student at RIT, Long Sword player, plane spotter, also world’s slowest drawer.
 
 Contact Info:
-* RIT Email: ceb9515@rit.edu (preferred for professional contact)
-* Discord: TheCometKid
-* Phone: (203) 751-2544
+* RIT Email: xz6596@rit.edu
+* Discord: deadfishspy (preferred)
+* Website: https://xz6596.myportfolio.com/
 
 Responsibilities:
-* Sound Design and Implementation
-* Sound Effect Development
-* Music Composition and Production
+* Making art
+* Art-making
 
 Things that I value and will help me succeed:
-* Direct, concise communication and clear intentions
-* Patience and understanding despite differences and disagreements
-* Lightheartedness and casual environments
+* Sleep
+* Clear instructions
+* Constructive feedback
 
 Things that might cause me conflict:
-* Stepping on toes/action without prior communication and consultation
-* Not understanding or respecting limits and time restrictions
+* Lack of communication
 
 Personal Goals:
-* Develop quality portfolio pieces
-* Gain valuable experience working with a large team on a project
-* Make connections and bonds with coworkers lasting beyond the project
-* Get my coop credit :D
+* Having something to put in my resume and portfolio
+* Being productive over the summer
 
 ***
 
