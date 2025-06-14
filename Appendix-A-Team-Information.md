@@ -65,6 +65,14 @@ Personal Goals:
 
 ## Production Team
 
+The production team is here to [XYZ]. 
+
+| Team Member | Title |
+| ----------- | ----------- |
+| [Joshua Smith](#joshua-smith) | Project Lead         |
+| [Andrew Lang](#andrew-lang)   | Production Assistant |
+| [Jacob Jablon](#jacob-jablon) | Production Assistant |
+
 ### Joshua Smith
 
 *Project Lead*
