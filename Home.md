@@ -19,6 +19,10 @@ Are you knew to the project? Is this your first day? Wondering how to get starte
 
 Are you leaving the project? While we are sad to see you go, please make sure you leave the project and our team in a good place before you leave. Check out our deboarding page here: [Deboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-d-deboarding)
 
+## Need to edit this wiki? Be sure to follow the guidelines!
+
+Need to edit this wiki? Be sure to follow the guidelines. Check out our Wiki Guidelines page here: [Wiki Guidelines](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-e-wiki-guidelines)
+
 ## Change Log
 
 - 06/12/2025
