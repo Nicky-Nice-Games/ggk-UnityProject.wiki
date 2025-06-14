@@ -357,39 +357,33 @@ Personal Goals:
 
 ***
 
-### Elias Duke
+### Jaden Dancy
 
-*Gameplay Engineer*
+*Game Developer*
 
-<img src="media/images/team/EliasDuke.jpg" alt="Elias Duke" width="150">
+<img src="media/images/team/JadenDancy.png" alt="Jaden Dancy" height="150">
 
-I’m a rising senior in the Game Design and Development program at RIT. I’m a huge nerd, geek, dork, and whatever other word you want to use. I love movies, television, and most of all, video games. I also enjoy writing stories and coming up with many concepts for video games I would like to make in the future.
+I’m a 3rd Year Game Design & Development Major at RIT. I have interests in music, playing games and coding.
 
 Contact Info:
-* RIT Email: egd4546@rit.edu
-* Website: people.rit.edu/egd4546
+* RIT Email: jd6030@rit.edu
+* Discord: jdthemortal (preferred)
 
 Responsibilities:
-* Conceptualizing and implementing items
-* Aiding others with their tasks
+* Items & their interactions with the karts
+* HUD
 
 Things that I value and will help me succeed:
-* Never giving up
-* Stepping away, then coming back to problems
-* Honest, open communication
-* Knowing what I need to accomplish
+* Communication for what’s done and what needs to be done
 
 Things that might cause me conflict:
-* Rude and uncooperative team members
-* Lack of direction
-* Constantly changing goals and gameplay systems
+* Lack of communication
+* Being disrespectful
 
 Personal Goals:
-* Completing a game that I can proudly display on my portfolio
-* Gain a greater in-depth understanding of game development
-* Hone my programming skills
-* Make new friends
-* Have fun
+* Meeting people
+* Have a fulfilling project I can put on my portfolio
+* Continue to learn more about developing a game and working on a team
 
 ***
 
@@ -468,67 +462,39 @@ Personal Goals:
 
 ***
 
-### Jaden Dancy
+### Elias Duke
 
-*Game Developer*
+*Gameplay Engineer*
 
-<img src="media/images/team/JadenDancy.png" alt="Jaden Dancy" height="150">
+<img src="media/images/team/EliasDuke.jpg" alt="Elias Duke" width="150">
 
-I’m a 3rd Year Game Design & Development Major at RIT. I have interests in music, playing games and coding.
-
-Contact Info:
-* RIT Email: jd6030@rit.edu
-* Discord: jdthemortal (preferred)
-
-Responsibilities:
-* Items & their interactions with the karts
-* HUD
-
-Things that I value and will help me succeed:
-* Communication for what’s done and what needs to be done
-
-Things that might cause me conflict:
-* Lack of communication
-* Being disrespectful
-
-Personal Goals:
-* Meeting people
-* Have a fulfilling project I can put on my portfolio
-* Continue to learn more about developing a game and working on a team
-
-***
-
-### Justin Huang
-
-*Remote Flex Developer*
-
-<img src="media/images/team/JustinHuang.jpg" alt="Justin Huang" width="150">
-
-I am a third year Game Design and Development program at RIT. I like reading, listening to music, and playing games.
+I’m a rising senior in the Game Design and Development program at RIT. I’m a huge nerd, geek, dork, and whatever other word you want to use. I love movies, television, and most of all, video games. I also enjoy writing stories and coming up with many concepts for video games I would like to make in the future.
 
 Contact Info:
-* RIT Email: jh3730@g.rit.edu (preferred)
-* Discord: JustinH
-* Phone: (929) 317-1265 (text message preferred)
-* Website: https://people.rit.edu/jh3730/235/
+* RIT Email: egd4546@rit.edu
+* Website: people.rit.edu/egd4546
 
 Responsibilities:
-* Player Select
-* Leaderboard
-* Options
+* Conceptualizing and implementing items
+* Aiding others with their tasks
 
 Things that I value and will help me succeed:
-* Knowing what I am supposed to be doing
-* Clarifying and timely communication
+* Never giving up
+* Stepping away, then coming back to problems
+* Honest, open communication
+* Knowing what I need to accomplish
 
 Things that might cause me conflict:
-* Waking up on the wrong side of bed
-* Hasitness
+* Rude and uncooperative team members
+* Lack of direction
+* Constantly changing goals and gameplay systems
 
 Personal Goals:
-* Learn new programming skills and maintain existing programming skills
-* Being productive over the summer
-* Co-op credit
+* Completing a game that I can proudly display on my portfolio
+* Gain a greater in-depth understanding of game development
+* Hone my programming skills
+* Make new friends
+* Have fun
 
 ***
 
@@ -594,6 +560,40 @@ Things that might cause me conflict:
 Personal Goals:
 * Gain experience and confidence working on a large team
 * Make a game with contributions that I am proud of
+
+***
+
+### Justin Huang
+
+*Remote Flex Developer*
+
+<img src="media/images/team/JustinHuang.jpg" alt="Justin Huang" width="150">
+
+I am a third year Game Design and Development program at RIT. I like reading, listening to music, and playing games.
+
+Contact Info:
+* RIT Email: jh3730@g.rit.edu (preferred)
+* Discord: JustinH
+* Phone: (929) 317-1265 (text message preferred)
+* Website: https://people.rit.edu/jh3730/235/
+
+Responsibilities:
+* Player Select
+* Leaderboard
+* Options
+
+Things that I value and will help me succeed:
+* Knowing what I am supposed to be doing
+* Clarifying and timely communication
+
+Things that might cause me conflict:
+* Waking up on the wrong side of bed
+* Hasitness
+
+Personal Goals:
+* Learn new programming skills and maintain existing programming skills
+* Being productive over the summer
+* Co-op credit
 
 ***
 
