@@ -1,6 +1,6 @@
 # Team Information
 
-## - Advisory Team -
+## Advisory Team
 
 ### Nick Buonarota
 
@@ -46,7 +46,7 @@ Personal Goals:
 
 ***
 
-## - Production Team -
+## Production Team
 
 ### Joshua Smith
 
@@ -146,7 +146,7 @@ Personal Goals:
 
 ***
 
-## - Gameplay and Systems Programming Team -
+## Gameplay and Systems Programming Team
 
 ### Storm Rivera
 
@@ -548,7 +548,7 @@ Personal Goals:
 
 ***
 
-## - Web Team -
+## Web Team
 
 ### Zachery Wampler
 
@@ -769,7 +769,7 @@ Personal Goals:
 
 ***
 
-## - Content Development Team -
+## Content Development Team
 
 ### Yazmin Miller
 
@@ -1014,7 +1014,7 @@ Personal Goals:
 
 ***
 
-## - Level Design Team -
+## Level Design Team
 
 ### Alex Gayne
 
@@ -1124,7 +1124,7 @@ Personal Goals:
 
 ***
 
-## - Quality Assurance Team -
+## Quality Assurance Team
 
 ### Jonathan Coyne
 
@@ -1279,7 +1279,7 @@ Personal Goals:
 
 ***
 
-## - Support Team -
+## Support Team
 
 ### Zachary Stulberg
 
@@ -1415,7 +1415,7 @@ Personal Goals:
 
 ***
 
-## - Research and Development Team -
+## Research and Development Team
 
 ### Jayson Packer
 
