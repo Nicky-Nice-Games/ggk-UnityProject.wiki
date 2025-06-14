@@ -599,6 +599,20 @@ Personal Goals:
 
 ## Web Team
 
+The Web Team is here to [XYZ]. 
+
+The Web Team consists of:
+
+| Team Member                                   | Title                   |
+| ----------------------------------------------| ----------------------- |
+| [Zachery Wampler](#zachery-wampler)           | Web Team Lead           |
+| [Evi Schwartz](#evi-schwartz)                 | Lead Front End Engineer |
+| [Peter Dang](#peter-dang)                     | Lead Backend Engineer   |
+| [Aazeem Vaidya Shaikh](#aazeem-vaidya-shaikh) | Junior Web Developer    |
+| [Andrew S. Hernandez](#andrew-s-hernandez)    | Junior Web Developer    |
+| [Noah Idowu](#noah-idowu)                     | Junior Web Developer    |
+| [Diego Velez](#diego-velez)                   | Junior Backend Engineer |
+
 ### Zachery Wampler
 
 *Web Team Lead*
