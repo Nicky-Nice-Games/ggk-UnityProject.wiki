@@ -1093,6 +1093,17 @@ Personal Goals:
 
 ## Level Design Team
 
+The Level Design Team is here to [XYZ]. 
+
+The Level Design Team consists of:
+
+| Team Member                         | Title          |
+| ------------------------------------| ---------------|
+| [Alex Gayne](#alex-gayne)           | Level Designer |
+| [Ben Nagel](#ben-nagel)             | Level Designer |
+| [Emma Duprey](#emma-duprey)         | Level Designer |
+| [Evan Fankhauser](#evan-fankhauser) | Level Designer |
+
 ### Alex Gayne
 
 *Level Designer*
