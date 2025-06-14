@@ -1,8 +1,8 @@
-## Team Information
+# Team Information
 
-### - Advisory Team -
+## - Advisory Team -
 
-#### Nick Buonarota
+### Nick Buonarota
 
 *Creative Director*
 
@@ -46,9 +46,9 @@ Personal Goals:
 
 ***
 
-### - Production Team -
+## - Production Team -
 
-#### Joshua Smith
+### Joshua Smith
 
 *Project Lead*
 
@@ -80,7 +80,7 @@ Personal Goals:
 
 ***
 
-#### Andrew Lang
+### Andrew Lang
 
 *Production Assistant*
 
@@ -113,7 +113,7 @@ Personal Goals:
 
 ***
 
-#### Jacob Jablon
+### Jacob Jablon
 
 *Production Assistant*
 
@@ -146,9 +146,9 @@ Personal Goals:
 
 ***
 
-### - Gameplay and Systems Programming Team -
+## - Gameplay and Systems Programming Team -
 
-#### Storm Rivera
+### Storm Rivera
 
 *Programming Lead Overall*
 
@@ -182,7 +182,7 @@ Personal Goals:
 
 ***
 
-#### Minh Duy Bui
+### Minh Duy Bui
 
 *Game Developer*
 
@@ -214,7 +214,7 @@ Personal Goals:
 
 ***
 
-#### Logan Larrondo
+### Logan Larrondo
 
 *Lead Remote Game Developer*
 
@@ -248,7 +248,7 @@ Personal Goals:
 
 ***
 
-#### Phillip Brown
+### Phillip Brown
 
 *Lead Local Gameplay Engineer*
 
@@ -278,7 +278,7 @@ Personal Goals:
 
 ***
 
-#### Yusef Readi
+### Yusef Readi
 
 *Gameplay Engineer*
 
@@ -308,7 +308,7 @@ Personal Goals:
 
 ***
 
-#### Elias Duke
+### Elias Duke
 
 *Gameplay Engineer*
 
@@ -344,7 +344,7 @@ Personal Goals:
 
 ***
 
-#### Jake Shapiro
+### Jake Shapiro
 
 *Game Developer*
 
@@ -384,7 +384,7 @@ Personal Goals:
 
 ***
 
-#### Joshua Chisholm
+### Joshua Chisholm
 
 *Game Developer*
 
@@ -419,7 +419,7 @@ Personal Goals:
 
 ***
 
-#### Jaden Dancy
+### Jaden Dancy
 
 *Game Developer*
 
@@ -449,7 +449,7 @@ Personal Goals:
 
 ***
 
-#### Justin Huang
+### Justin Huang
 
 *Remote Flex Developer*
 
@@ -483,7 +483,7 @@ Personal Goals:
 
 ***
 
-#### Keelon Gilliam
+### Keelon Gilliam
 
 *Game Engineer*
 
@@ -514,7 +514,7 @@ Personal Goals:
 
 ***
 
-#### Gina Piccirilli
+### Gina Piccirilli
 
 *Gameplay Engineer*
 
@@ -548,9 +548,9 @@ Personal Goals:
 
 ***
 
-### - Web Team -
+## - Web Team -
 
-#### Zachery Wampler
+### Zachery Wampler
 
 *Web Team Lead*
 
@@ -580,7 +580,7 @@ Personal Goals:
 
 ***
 
-#### Evi Schwartz
+### Evi Schwartz
 
 *Lead Front End Engineer*
 
@@ -611,7 +611,7 @@ Personal Goals:
 
 ***
 
-#### Aazeem Vaidya Shaikh
+### Aazeem Vaidya Shaikh
 
 *Junior Web Developer*
 
@@ -642,7 +642,7 @@ Personal Goals:
 
 ***
 
-#### Andrew S. Hernandez
+### Andrew S. Hernandez
 
 *Junior Web Developer*
 
@@ -677,7 +677,7 @@ Personal Goals:
 
 ***
 
-#### Noah Idowu
+### Noah Idowu
 
 *Junior Web Developer*
 
@@ -707,7 +707,7 @@ Personal Goals:
 
 ***
 
-#### Peter Dang
+### Peter Dang
 
 *Lead Backend Engineer*
 
@@ -739,7 +739,7 @@ Personal Goals:
 
 ***
 
-#### Diego Velez
+### Diego Velez
 
 *Junior Backend Engineer*
 
@@ -769,9 +769,9 @@ Personal Goals:
 
 ***
 
-### - Content Development Team -
+## - Content Development Team -
 
-#### Yazmin Miller
+### Yazmin Miller
 
 *Content Team Lead*
 
@@ -807,7 +807,7 @@ Personal Goals:
 
 ***
 
-#### Machi Dimps
+### Machi Dimps
 
 *2D Asset Creator*
 
@@ -844,7 +844,7 @@ Personal Goals:
 
 ***
 
-#### Jordan Serna
+### Jordan Serna
 
 *Content Developer (3D Modeler)*
 
@@ -874,7 +874,7 @@ Personal Goals:
 
 ***
 
-#### Xinjie Zhou
+### Xinjie Zhou
 
 *Content Developer*
 
@@ -905,7 +905,7 @@ Personal Goals:
 
 ***
 
-#### Lilly Radon
+### Lilly Radon
 
 *Content Developer (3D Artist)*
 
@@ -943,7 +943,7 @@ Personal Goals:
 
 ***
 
-#### Joshua Ward
+### Joshua Ward
 
 *Content Developer (2D Artist)*
 
@@ -979,7 +979,7 @@ Personal Goals:
 
 ***
 
-#### Charlie Besgen
+### Charlie Besgen
 
 *Lead Sound Designer*
 
@@ -1014,9 +1014,9 @@ Personal Goals:
 
 ***
 
-### - Level Design Team -
+## - Level Design Team -
 
-#### Alex Gayne
+### Alex Gayne
 
 *Level Designer*
 
@@ -1051,7 +1051,7 @@ Personal Goals:
 
 ***
 
-#### Ben Nagel
+### Ben Nagel
 
 *Role*
 
@@ -1069,7 +1069,7 @@ Personal Goals:
 
 ***
 
-#### Emma Duprey
+### Emma Duprey
 
 *Role*
 
@@ -1087,7 +1087,7 @@ Personal Goals:
 
 ***
 
-#### Evan Fankhauser
+### Evan Fankhauser
 
 *Level Designer*
 
@@ -1124,9 +1124,9 @@ Personal Goals:
 
 ***
 
-### - Quality Assurance Team -
+## - Quality Assurance Team -
 
-#### Jonathan Coyne
+### Jonathan Coyne
 
 *QA Team Lead*
 
@@ -1162,7 +1162,7 @@ Personal Goals:
 
 ***
 
-#### Nathan Arlauckas
+### Nathan Arlauckas
 
 *QA Engineer*
 
@@ -1198,7 +1198,7 @@ Personal Goals:
 
 ***
 
-#### Ronnel Dinglas
+### Ronnel Dinglas
 
 *QA Engineer*
 
@@ -1238,7 +1238,7 @@ Personal Goals:
 
 ***
 
-#### Lydia Jin
+### Lydia Jin
 
 *QA Engineer*
 
@@ -1279,9 +1279,9 @@ Personal Goals:
 
 ***
 
-### - Support Team -
+## - Support Team -
 
-#### Zachary Stulberg
+### Zachary Stulberg
 
 *Support Team Lead*
 
@@ -1321,7 +1321,7 @@ Personal Goals:
 
 ***
 
-#### Giovanni Paulino
+### Giovanni Paulino
 
 *Role*
 
@@ -1339,7 +1339,7 @@ Personal Goals:
 
 ***
 
-#### Daniel Wright
+### Daniel Wright
 
 *Game Developer*
 
@@ -1377,7 +1377,7 @@ Personal Goals:
 
 ***
 
-#### Bobby Pellegrino
+### Bobby Pellegrino
 
 *Game Developer*
 
@@ -1415,9 +1415,9 @@ Personal Goals:
 
 ***
 
-### - Research and Development Team -
+## - Research and Development Team -
 
-#### Jayson Packer
+### Jayson Packer
 
 *Junior Research and Development Engineer*
 
