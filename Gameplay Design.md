@@ -72,10 +72,10 @@ Items have 4 categories:
 
 | Item Category | Color Name | Color Code | Color |
 | :------------ | :--------- | :----------| :-----|
-| Offense       | Red        |            | ![red](/media/images/red_16x16.png) |
-| Defense       | Blue       |            | ![blue](/media/images/blue_16x16.png)|
-| Trap          | Yellow     |            | ![yellow](/media/images/yellow_16x16.png)|
-| Speed         | Green      |            | ![green](/media/images/green_16x16.png)|
+| Offense       | Red        |            | ![red](media/images/red_16x16.png) |
+| Defense       | Blue       |            | ![blue](media/images/blue_16x16.png)|
+| Trap          | Yellow     |            | ![yellow](media/images/yellow_16x16.png)|
+| Speed         | Green      |            | ![green](media/images/green_16x16.png)|
 
 ### Design Thinking behind color choices:
 - Overall template follows the standard game template of red, blue, yellow, green for 1,2,3,4 ordering.
