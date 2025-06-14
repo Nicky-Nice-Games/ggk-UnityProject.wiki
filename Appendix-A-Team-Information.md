@@ -67,6 +67,8 @@ Personal Goals:
 
 The production team is here to [XYZ]. 
 
+The production team consists of:
+
 | Team Member | Title |
 | ----------- | ----------- |
 | [Joshua Smith](#joshua-smith) | Project Lead         |
