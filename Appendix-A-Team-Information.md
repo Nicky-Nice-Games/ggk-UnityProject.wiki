@@ -178,9 +178,28 @@ Personal Goals:
 
 ## Gameplay and Systems Programming Team
 
+The Gameplay and Systems Programming Team is here to [XYZ]. 
+
+The Gameplay and Systems Programming Team consists of:
+
+| Team Member                         | Title                         |
+| ------------------------------------| ----------------------------- |
+| [Storm Rivera](#storm-rivera)       | Programming Lead              |
+| [Minh Duy Bui](#minh-duy-bui)       | Lead Local Game Developer     |
+| [Logan Larrondo](#logan-larrondo)   | Lead Remote Game Developer    |
+| [Phillip Brown](#phillip-brown)     | Lead Local Gameplay Engineer  |
+| [Yusef Readi](#yusef-readi)         | Lead Remote Gameplay Engineer |
+| [Jaden Dancy](#jaden-dancy)         | Game Developer                |
+| [Jake Shapiro](#jake-shapiro)       | Game Developer                |
+| [Joshua Chisholm](#joshua-chisholm) | Game Developer                |
+| [Elias Duke](#elias-duke)           | Gameplay Engineer             |
+| [Keelon Gilliam](#keelon-gilliam)   | Gameplay Engineer             |
+| [Gina Piccirilli](#gina-piccirilli) | Gameplay Engineer             |
+| [Justin Huang](#justin-huang)       | Remote Flex Developer         |
+
 ### Storm Rivera
 
-*Programming Lead Overall*
+*Programming Lead*
 
 <img src="media/images/team/StormRivera.jpg" alt="Storm Rivera" width="150">
 
