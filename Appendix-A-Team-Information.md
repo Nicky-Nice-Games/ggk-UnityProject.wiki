@@ -1214,6 +1214,17 @@ Personal Goals:
 
 ## Quality Assurance Team
 
+The Quality Assurance Team is here to [XYZ]. 
+
+The Quality Assurance Team consists of:
+
+| Team Member                           | Title        |
+| --------------------------------------| -------------|
+| [Jonathan Coyne](#jonathan-coyne)     | QA Team Lead |
+| [Lydia Jin](#lydia-jin)               | QA Engineer  |
+| [Nathan Arlauckas](#nathan-arlauckas) | QA Engineer  |
+| [Ronnel Dinglas](#ronnel-dinglas)     | QA Engineer  |
+
 ### Jonathan Coyne
 
 *QA Team Lead*
