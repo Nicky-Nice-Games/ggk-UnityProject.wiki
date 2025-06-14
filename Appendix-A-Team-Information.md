@@ -6,7 +6,7 @@
 
 *Creative Director*
 
-![Nick Buonarota](media/images/team/advisory-team/NickPhoto.png) 
+![Nick Buonarota](media/images/team/advisory-team/nick_buonarota.png)
 
 I am an instructor at RIT. I teach classes related to games and new media. I have interests in areas of level and mission design, hardware and alternative controllers, and production. Some of my hobbies include going to the gym, driving fast cars, and playing tabletop war games.
 
