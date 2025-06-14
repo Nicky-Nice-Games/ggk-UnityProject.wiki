@@ -60,5 +60,35 @@ Boost
 3. Flying rocket boost
 4. Warp boost
 
+### Item Categories
+
+Items have 4 categories:
+1. Offense
+2. Defense
+3. Trap
+4. Speed
+
+### Item Category Color Guide
+
+| Item Category | Color Name | Color Code | Color |
+| :------------ | :--------- | :----------| :-----|
+| Offense       | Red        |            | ![red](/media/images/red_16x16.png) |
+| Defense       | Blue       |            | ![blue](/media/images/blue_16x16.png)|
+| Trap          | Yellow     |            | ![yellow](/media/images/yellow_16x16.png)|
+| Speed         | Green      |            | ![green](/media/images/green_16x16.png)|
+
+### Design Thinking behind color choices:
+- Overall template follows the standard game template of red, blue, yellow, green for 1,2,3,4 ordering.
+- Offense: Red
+  - Red is aggressive
+- Defense: Blue
+  - Blue is calming
+- Trap: Yellow
+  - Yellow is often associated with caution and hazard
+  - yield signs
+- Speed: Green
+  - green means go
+  - green has life and energy. things with energy go fast? 
+
 ## Secrets
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
