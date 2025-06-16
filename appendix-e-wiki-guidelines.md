@@ -1,7 +1,7 @@
 # Wiki Guidelines Contents
 
 - [General](#general)
-- [Page Standards](#general)
+- [Page Standards](#page-standards)
 - [Making and naming folders](#making-and-naming-folders)
 - [Making and naming pages](#making-and-naming-pages)
 - [Making and naming files](#making-and-naming-files)
