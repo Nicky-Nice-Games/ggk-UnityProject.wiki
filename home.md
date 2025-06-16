@@ -25,7 +25,7 @@ Our project is an arcade-style Kart Racer game that IGME students will be able t
 
 To download a release of the game, go to the homepage for the GitHub repository. Beneath the project title "Unity Project", you should see a branch icon followed by the word "main." Click on this to open a drop-down menu. Click on the "Tags" section and click on a version that you want to play (such as v0.1.0). This will bring you to a specific version of the repository called a release. Click on the green checkmark to display a menu of checks. Click on "Details" next to "Test & Build / Build the project (push)." This will take you to a series of steps performed by the build job. Open the step "Run actions/upload-artifact@v4" and download the generated artifact. This will download a zip file with a Windows build of the game. Extract the contents of this file and run the appliaction called "StandaloneWindows." This will start the game.
 
-[Click here to go to the GitHub page for the repository](https://github.com/Nicky-Nice-Games/UnityProject)
+[Click here to go to the GitHub page for the repository](https://github.com/Nicky-Nice-Games/UnityProject)<br>
 [Click here to see the current releases and the release notes](https://github.com/Nicky-Nice-Games/UnityProject/releases)
 
 ## About the Team
