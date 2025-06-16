@@ -301,7 +301,7 @@ Personal Goals:
 
 *Lead Local Gameplay Engineer*
 
-<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Phillip Brown" width="150">
+<img src="media/images/team/PhillipBrown.png" alt="Phillip Brown" width="150">
 
 I am a 5th year Game Design and Development. I like to play games and make games.
 
@@ -647,7 +647,7 @@ Personal Goals:
 
 *Lead Front End Engineer*
 
-<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Evi Schwartz" width="150">
+<img src="media/images/team/EviSchwartz.jpg" alt="Evi Schwartz" width="150">
 
 Hello everyone! My name is Evi Schwartz and I’m a third year game design and development major. My current focus is front end web development and UI/UX design. I’m interested in art, game development, and manga.
 
