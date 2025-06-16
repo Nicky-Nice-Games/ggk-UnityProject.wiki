@@ -1451,19 +1451,36 @@ Personal Goals:
 
 ### Giovanni Paulino
 
-*Role*
+*Build Engineer*
 
 <img src="media/images/team/GiovanniPaulino.jpg" alt="Giovanni Paulino" width="150">
 
+I’m a Software Engineering sophomore at RIT. I also take classes in Physics and Calculus. Sometimes I try my hand at game development (either making mods or participating in game jams). I’m a pianist and saxophonist in the RIT GSO. I compete locally and sometimes out of region in several platform fighting games, primarily Rivals of Aether. My other hobbies include occasionally reading novels, occasionally going on walks, and recently, occasionally drawing.
+
 Contact Info:
+* RIT Email: gdp1388@rit.edu
+* Discord: giovanni_paulino
+* Phone: (845) 248-2728 (text preferred)
 
 Responsibilities:
+* Managing the GitHub repositories for our project
+* Testing and releasing new builds of the game
+* Coordinating with QA to draft branching & merging procedures
 
 Things that I value and will help me succeed:
+* Communicating with each other
+* Trying to help others learn
+* A willingness to be patient
 
 Things that might cause me conflict:
+* Being unclear about expectations
+* An unwillingness to learn or to teach
 
 Personal Goals:
+* Grow my knowledge on GitHub and Unity
+* Understand more about what each team does
+* Network with a few people
+* Create a cool portfolio piece
 
 ***
 
