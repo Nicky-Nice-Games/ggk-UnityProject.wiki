@@ -1143,7 +1143,7 @@ Personal Goals:
 
 *Role*
 
-<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Ben Nagel" width="150">
+<img src="media/images/team/BenNagel.jpg" alt="Ben Nagel" width="150">
 
 Contact Info:
 
