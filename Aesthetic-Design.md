@@ -8,7 +8,7 @@ The game captures a playful, nostalgic atmosphere through a low-poly visual styl
 
 The primary (or “condensed”) color palette consists mostly of warm colors to match RIT’s overall branding and to contrast with many other kart racing games that rely on blue or cyan. Yellow and green are used as secondary or accent colors to be used sparingly. The full color palette is vibrant and saturated with most colors having a skewed hue (e.g. the base “green” leans a bit toward cyan, “blue” leans toward purple). Brightness variations of the full color palette for highlights and shading are allowed as long as the hue is kept consistent with the base color; this is up to the artist’s discretion.
 
-<img src="images/color_palette.png">
+<img src="media/images/color_palette.png">
 
 
 The UI is clean and similarly inspired by retro racing games and draws the eye toward the center (where the racer is located). Most UI elements and menus should use the condensed palette with red and orange being the main colors. UI should also use the greyscale palette as opposed to the neutral palette, which is reserved for the characters.

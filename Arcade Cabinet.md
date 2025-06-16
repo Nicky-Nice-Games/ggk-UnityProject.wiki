@@ -16,7 +16,7 @@ Other things to build
 - Seat
 - Cabinet 
 
-<img src="images/mariokartgpdx.gif" height=400>
+<img src="media/images/mariokartgpdx.gif" height=400>
 
 ### Wheel
 Can the center button be used to use the current item?
@@ -25,7 +25,7 @@ Can the center button be used to use the current item?
     - Change color?
     - Clockwise ring? 
 
-<img src="images/teamsonicracinghorn.png" height=200>
+<img src="media/images/teamsonicracinghorn.png" height=200>
 
 ## Location
 Uhh where it gonna be?
@@ -33,12 +33,12 @@ Uhh where it gonna be?
 Two racing arcade cabinets will be located in the IGM student lounge area outside of the IGM main open lab.
 
 <div>
-<img src="images/golisano1.png" height=200>
+<img src="media/images/golisano1.png" height=200>
 <br>
-<img src="images/golisano2.png" height=350>
+<img src="media/images/golisano2.png" height=350>
 <br>
-<img src="images/golisano3.png" height=250>
-<img src="images/golisano4.png" height=250>
+<img src="media/images/golisano3.png" height=250>
+<img src="media/images/golisano4.png" height=250>
 </div>
 
 Looks like space for the power and the internet connection.

@@ -5,8 +5,8 @@
 Obviously, at its core. This game is an RIT IGM-themed Mario Kart. The Mario Kart series is a large inspiration. While each game in the series and the series as a whole provides inspiration,  specifically, we will look at Mario Kart 64 for the following reasons.
 
 <p align="center">
-  <img src="images/mariokart64.png" alt="Mario Kart 64 Box Art" height="200"/>
-  <img src="images/mariokart64gameplay.png" alt="Mario Kart 64 Gameplay" height="200"/>
+  <img src="media/images/mariokart64.png" alt="Mario Kart 64 Box Art" height="200"/>
+  <img src="media/images/mariokart64gameplay.png" alt="Mario Kart 64 Gameplay" height="200"/>
 </p>
 
 Mario Kart 64
@@ -21,15 +21,15 @@ Mario Kart 64
 We are here to goof around and have fun. While things might get competitive, being serious is secondary. So we lean into the Go-Karting and Bumper Cars sort of vibe. Rather than the Formula 1 and Simulation Racing vibe. 
 
 <p align="center">
-  <img src="images/gokarts.png" alt="Go Kart Racing" height="200">
-  <img src="images/bumpercars.png" alt="Bumper Cars" height="200">
+  <img src="media/images/gokarts.png" alt="Go Kart Racing" height="200">
+  <img src="media/images/bumpercars.png" alt="Bumper Cars" height="200">
 </p>
 
 ### Physical Arcade Games
 
 <p align="center">
-  <img src="images/defender.png" alt="People playing Defender Arcade Cabinet" height="200">
-  <img src="images/mariokartarcade.png" alt="People playing Mario Kart Arcade Cabinet" height="200">
+  <img src="media/images/defender.png" alt="People playing Defender Arcade Cabinet" height="200">
+  <img src="media/images/mariokartarcade.png" alt="People playing Mario Kart Arcade Cabinet" height="200">
 </p>
 
 Some big things here are the physical and social aspects of our product space. Our end product will most likely be a desktop computer hidden behind some wooden walls to make it look like an arcade cabinet, but that doesn’t mean we can’t look at existing arcade cabinets for aesthetic, ergonomic, and functional design. 
@@ -47,35 +47,35 @@ I like this art style vibe of low fidelity. It also helps that *in theory*, anyo
 <table align="center">
     <tr>
         <td align="center">
-            <img src="images/miis.png" alt="Male and Female Miis" height="150">
-            <img src="images/toadmii.png" alt="Mii in Mario Kart wearing Toad Outfit" height="150">
+            <img src="media/images/miis.png" alt="Male and Female Miis" height="150">
+            <img src="media/images/toadmii.png" alt="Mii in Mario Kart wearing Toad Outfit" height="150">
         </td>
         <td align="center">
-            <img src="images/mariokart8_selectingmii.png" alt="Mii on Mario Kart 8 Character Selection" height="150">
-        </td>
-    </tr>
-    <tr>
-        <td align="center">
-            <img src="images/gokartmii.png" alt="Mii Posing in Go Kart" height="150">
-        </td>
-        <td align="center">
-            <img src="images/mariokarttour_miis.png" alt="Miis in Mario Kart Tour" height="150">
+            <img src="media/images/mariokart8_selectingmii.png" alt="Mii on Mario Kart 8 Character Selection" height="150">
         </td>
     </tr>
     <tr>
         <td align="center">
-            <img src="images/mariokart_miis_racing.png" alt="Miis racing in Mario Kart" height="150">
+            <img src="media/images/gokartmii.png" alt="Mii Posing in Go Kart" height="150">
         </td>
         <td align="center">
-            <img src="images/mariokart_mii_motorcycle.png" alt="Mii on Motorcycle in Mario Kart" height="150">
+            <img src="media/images/mariokarttour_miis.png" alt="Miis in Mario Kart Tour" height="150">
+        </td>
+    </tr>
+    <tr>
+        <td align="center">
+            <img src="media/images/mariokart_miis_racing.png" alt="Miis racing in Mario Kart" height="150">
+        </td>
+        <td align="center">
+            <img src="media/images/mariokart_mii_motorcycle.png" alt="Mii on Motorcycle in Mario Kart" height="150">
         </td>
     </tr>
 </table>
 
 ### Lego Racers
 <p align="center">
-  <img src="images/legoracers_boxart.png" alt="Lego Racers Box Art" height="200">
-  <img src="images/legoracers_gameplay.png" alt="Lego Racers Gameplay" height="200">
+  <img src="media/images/legoracers_boxart.png" alt="Lego Racers Box Art" height="200">
+  <img src="media/images/legoracers_gameplay.png" alt="Lego Racers Gameplay" height="200">
 </p>
 
 Another Kart Racer, but more so here for its power-up and item system as inspiration. 
