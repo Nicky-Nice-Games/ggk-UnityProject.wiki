@@ -1,6 +1,21 @@
-# Production 
+# Production Contents
+
+- [Development Schedule](#development-schedule)
+  - [Week 0](#week-0)
+  - [Intern Goals for Day 1](#intern-goals-for-day-1)
+  - [Weeks](#weeks)
+  - [Aug](#aug)
+- [Future Work](#future-work)
+  - [Complete Package](#complete-package)
+  - [Minimum Viable Product](#minimum-viable-product)
+  - [Director's Cut](#directors-cut)
+  - [After Publish](#after-publish)
+
+# Production
 
 ## Expected Development Cost
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
 
 ## Development Schedule
 
@@ -17,6 +32,7 @@ Growth and learning:
 - Presentations
 
 ### Week 0
+
 - Temp discord
 - Google drive copy
 
@@ -35,6 +51,7 @@ Growth and learning:
 IDK, real rough draft of a schedule. Will become clearer via talk of teams
 
 ### Weeks
+
 1. Networking, Learning, research, rnd, brainstorming, pitches, notes, filling in design docs, goals
     - By wed each team a presentation pitch Research. What is a kart racer? 
     - 5pm Wednesday- josh draft presentation
@@ -51,19 +68,24 @@ IDK, real rough draft of a schedule. Will become clearer via talk of teams
 8. Final QA, Testing, Fixes, Gold Build
 
 ### Aug
+
 1. Retrospectives, post documentation
 2. Party and showcase
 
 ## Future Work
 
 ### Complete Package
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
 
 ### Minimum Viable Product 
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
 
 ### Director's Cut
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
 
 ### After Publish
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.

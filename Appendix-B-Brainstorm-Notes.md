@@ -1,3 +1,5 @@
+# Appendix B: Brainstorm Notes Content
+
 # Appendix B: Brainstorm Notes
 
 - Ha. It would be funny if instead of “The Grand Prix” we called it “The Grand Prixel”.

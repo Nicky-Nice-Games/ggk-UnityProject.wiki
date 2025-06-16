@@ -1,4 +1,17 @@
-# Golisano Go-Karts
+# Home Contents
+
+- [Golisano Go-Karts](#golisano-go-karts)
+- [Executive Summary](#executive-summary)
+- [About the Team](#about-the-team)
+- [New to the project? Get Started!](#new-to-the-project-get-started)
+- [Leaving the project?](#leaving-the-project)
+- [Need to edit this wiki? Be sure to follow the guidelines!](#need-to-edit-this-wiki-be-sure-to-follow-the-guidelines)
+- [Change Log](#change-log)
+
+# Home
+
+## Golisano Go-Karts
+
 An Interactive Games & Media E CO-OP sponsored by: **Nicky Nice Games**
 
 *It's an IGM themed Mario Kart - TAGLINE*

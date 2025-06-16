@@ -1,20 +1,36 @@
+# Gameplay Design Contents
+
+- [Mechanics](#mechanics)
+- [Game Flow](#game-flow)
+- [Game Modes](#game-modes)
+- [Level and Track Design](#level-and-track-design)
+- [Items and Power-Ups](#items-and-power-ups)
+  - [Item Categories](#item-categories)
+  - [Item Category Color Guide](#item-category-color-guide)
+    - [Design Thinking Behind Color Choices](#design-thinking-behind-color-choices)
+- [Secrets](#secrets)
+
 # Gameplay Design
 
 ## Mechanics
+
 In this game, the player will be driving a kart around the course as fast as possible in a race.
 The kart can drift around corners, which is intended for more competitive players.
 Also, players can throw and use items, which can be upgraded as well. These are intended to help level the playing field so anyone could hypothetically win.
 
 ## Game Flow
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
 
 ## Game Modes
+
 - Quick race
   - The MVP
 - Grand prix
 - Time trial
 
 ## Level and Track Design
+
 4 tracks
 - Quarter Mile Corridor
 - Outer Campus Loop
@@ -32,6 +48,7 @@ Have the level design team pitch ideas
 - Tunnels under the dorms
 
 ## Items and Power-Ups
+
 4 categories leveled up by bricks
 
 *Golden brick* instant level 4 
@@ -77,7 +94,8 @@ Items have 4 categories:
 | Trap          | Yellow     |            | ![yellow](media/images/yellow_16x16.png)|
 | Speed         | Green      |            | ![green](media/images/green_16x16.png)|
 
-### Design Thinking behind color choices:
+#### Design Thinking behind Color Choices:
+
 - Overall template follows the standard game template of red, blue, yellow, green for 1,2,3,4 ordering.
 - Offense: Red
   - Red is aggressive
@@ -91,4 +109,5 @@ Items have 4 categories:
   - green has life and energy. things with energy go fast? 
 
 ## Secrets
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.

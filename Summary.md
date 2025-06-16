@@ -1,9 +1,28 @@
+# Summary Contents
+
+- [Genre](#genre)
+- [Setting](#setting)
+- [Game Objective](#game-objective)
+- [Tagline](#tagline)
+- [Special and Unique](#special-and-unique)
+- [Deliverable Goals](#deliverable-goals)
+  - [Game Goals](#game-goals)
+  - [Team Goals](#team-goals)
+  - [Personal Goals](#personal-goals)
+- [Target Audience](#target-audience)
+  - [Primary](#primary)
+  - [Secondary](#secondary)
+- [Executive Summary](#executive-summary)
+- [Moodboard and Vibes](#moodboard-and-vibes)
+
 # Summary
 
 ## Theme 
+
 The general vibe and theme of Golisano Go-Karts is that of the IGM student experience. Where would IGM be if it was magically transformed into a kart-racing world? All questions of design should somehow relate to and ask ourselves of, does this thing (mechanic, narrative, aesthetic, technology, etc etc) somehow link to an aspect of the experience of being a student in IGM at RIT.
 
 ## Genre
+
 1. (Primary) Casual Arcady Kart Racer
     * Here, we are trying to be specific about where we fall in the subcategories of the genre. 
     * ***Casual*** - here we are trying to pick up on the laid back crowd, I can pick up this game here and there, I don’t need to play it every day, probably fun and social, instead of hardcore. 
@@ -17,38 +36,54 @@ The general vibe and theme of Golisano Go-Karts is that of the IGM student exper
     * Everyone here who has taken Game Design 1 with Nick knows how much he dislikes the *“SpecificGame-like”* genre title. But since we are “copying” Mario Kart as a learning experience, Nick will make an exception not to get frustrated with this genre term in this case. 😛
 
 ## Setting
+
 * A fictional kart world inspired by RIT, Golisano College, and IGM.
 * Tracks will have “imaginated” versions based on iconic RIT and IGM student locations.
     * For example, “The Quarter Mile” can become an inspiration for a location for a cool race track. As students walk up and down it every day.
     * Another example, a famous “Mario Kart” track is “Rainbow Road” Golisano Go-Karts version of Rainbow Road could be called “Mobius Brick Strip” etc etc.
 
 ## Game Objective
+
 * Primary: Be the player/kart in first place at the end of each race.
 * Secondary: Have fun racing with friends.
 
 ## Tagline
+
 *TAGLINE - It's just IGM themed Mario Kart - TAGLINE*
 
 ## Special and Unique
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
 
 ## Deliverable Goals
+
 Throughout this project, we hope to accomplish these goals. This is basically our mission statement. What you work on each day should always push us closer to our goals.
+
 ### Game Goals
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+
 ### Team Goals
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+
 ### Personal Goals
+
 Individual personal goals for each member can be found in their personal bios in Appendix A. 
 ***[Link to Appendix A.]***
 
 ## Target Audience
+
 ### Primary
+
 IGM students hanging out in the 2nd floor lobby outside of the 2000 main IGM lab.
+
 ### Secondary
+
 Students, faculty, and staff who have relations and are associated with IGM, Golisano College, and RIT. (In that order).
 
 ## Executive Summary
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
 
 ## Moodboard and Vibes
