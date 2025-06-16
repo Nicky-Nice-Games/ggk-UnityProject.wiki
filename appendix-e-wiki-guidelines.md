@@ -1,6 +1,11 @@
 # Wiki Guidelines Contents
 
-- [Wiki Guidelines](#wiki-guidelines)
+- [General](#general)
+- [Page Standards](#general)
+- [Making and naming folders](#making-and-naming-folders)
+- [Making and naming pages](#making-and-naming-pages)
+- [Making and naming files](#making-and-naming-files)
+- [Media](#media)
 
 # Wiki Guidelines
 
@@ -17,6 +22,18 @@ But for quick reference us the [Markdown Cheat Sheet](https://www.markdownguide.
 - it has preview
 - use good commit practices
 - Don't edit the wiki via the browser. (only in emergency)
+
+## Page Standards
+
+- Each page should have 2 H1s
+  - a "[Page Title] Contents"
+  - a "[Page Title]"
+- "[Page Title] Contents" is the first thing on each page
+- after "[Page Title] Contents", then place the "[Page Title]", then list out the content of the page
+- Specific page subsections start with H2s to divide up the page into sections
+  - use next level headings as needed
+- the "[Page Title] Contents" should contain and link to all the headings on the page (excluding the H1s)
+  - Use this page as an example. 
 
 ## Making and naming folders
 
