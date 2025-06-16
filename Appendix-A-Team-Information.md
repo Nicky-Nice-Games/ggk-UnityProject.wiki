@@ -502,7 +502,7 @@ Personal Goals:
 
 *Game Engineer*
 
-<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Keelon Gilliam" width="150">
+<img src="media/images/team/KeelonGilliam.jpg" alt="Keelon Gilliam" width="150">
 
 I’m Keelon! I love game design of all kinds, and I especially love thinking about the logic of game mechanics. I've come here from Tennessee to pursue my passion as a game developer.
 
@@ -533,7 +533,7 @@ Personal Goals:
 
 *Gameplay Engineer*
 
-<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Gina Piccirilli" width="150">
+<img src="media/images/team/GinaPiccirilli.jpg" alt="Gina Piccirilli" width="150">
 
 I am a student going into my third year at Rochester Institute of Technology as a Game Design and Development Major. My interests and hobbies include programming (especially front-end), playing games, weight lifting, and music.
 
@@ -776,7 +776,7 @@ Personal Goals:
 
 *Junior Web Developer*
 
-<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Noah Idowu" width="150">
+<img src="media/images/team/NoahIdowu.jpg" alt="Noah Idowu" width="150">
 
 Hello everyone, I’m Noah Idowu, a 4th year game design major. My current focus is on frontend development. I’m interested in cartoons, video games, and legos.
 
@@ -1159,19 +1159,37 @@ Personal Goals:
 
 ### Emma Duprey
 
-*Role*
+*Level Designer*
 
 <img src="media/images/team/characters/dev/sassy_green_man.png" alt="Emma Duprey" width="150">
 
+Current undergrad at RIT, going into my third year.
+
 Contact Info:
+* RIT Email: ead8357@rit.edu
+* Discord: madgames.99 (preferred)
+* Phone: (585) 615-3229
 
 Responsibilities:
+* Making at least 1 track per cup for the game
+* Assisting other team members with any issues
 
 Things that I value and will help me succeed:
+* Good communication
+* Hard work ethics
+* Listening and offering good feedback
 
 Things that might cause me conflict:
+* Not doing work assigned to you
+* Lack of communication
+* Not being a good teammate
 
 Personal Goals:
+* Improve my level designing skills
+* Meaningfully contribute to the project
+* Be a good teammate
+* Portfolio content
+* Professional experience
 
 ***
 
@@ -1230,6 +1248,8 @@ The Quality Assurance Team consists of:
 *QA Team Lead*
 
 <img src="media/images/team/JonathanCoyne.jpg" alt="Jonathan Coyne" width="150">
+
+I am a senior Game Design and Development student at RIT. I enjoy working with other people and ensuring clear communication between my peers. I like programming, making 2d assets, sound design, and level design. My hobbies include archery, tabletop roleplaying games, and drawing.
 
 Contact Info:
 * RIT Email: jsc5294@rit.edu
