@@ -1161,7 +1161,7 @@ Personal Goals:
 
 *Level Designer*
 
-<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Emma Duprey" width="150">
+<img src="media/images/team/EmmaDuprey.jpg" alt="Emma Duprey" width="150">
 
 Current undergrad at RIT, going into my third year.
 
