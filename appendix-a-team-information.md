@@ -1096,19 +1096,31 @@ Personal Goals:
 
 *Sound Designer*
 
-<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Ethan Harris" width="150">
+<img src="media/images/team/EthanHarris.jpg" alt="Ethan Harris" width="150">
 
-
+I am a Game Design & Development major at RIT with a background in music and audio production.
 
 Contact Info:
+* RIT Email: n/a
+* Discord: vanwheels (preferred)
+* Phone: (617) 510-2586 (text preferred)
 
 Responsibilities:
+* SFX, and music composition
+* Implementation of audio
 
 Things that I value and will help me succeed:
+* Communication
+* Effective documentation
+* Feedback
 
 Things that might cause me conflict:
+* Lack of communication
+* Bland critiques that lack explanation
 
 Personal Goals:
+* Honing my skills in Audio Production
+* Contributing to a portfolio piece that I can be proud of
 
 ***
 
