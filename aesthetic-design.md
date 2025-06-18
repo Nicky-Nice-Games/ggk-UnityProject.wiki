@@ -72,55 +72,55 @@ These are potential characters for GGK.
 
 | Character                                                 | Status |
 | --------------------------------------------------------- | -------|
-| [SPECIAL - Testing Default Racer](#testing-default-racer) | Green  |
-| Academic Weapon                                           | Red    |
-| Baby Freshman                                             | Red    |
-| Bandy                                                     | Red    |
-| Biker                                                     | Red    |
-| Bricky                                                    | Yellow |
-| Business                                                  | Red    |
-| Chad the Rad Grad Student                                 | Red    |
-| Climber                                                   | Yellow |
-| Comp Sci                                                  | Red    |
-| Custom Webcam                                             | Yellow |
-| Dean Matt                                                 | Yellow |
-| Director Dave                                             | Yellow |
-| Engineer                                                  | Red    |
-| Forgotten Cut Freshie                                     | Red    |
-| Freddie Freshman                                          | Red    |
-| Freshman Skater                                           | Green  |
-| Freshie Jones                                             | Red    |
-| Frozen Freshman                                           | Red    |
-| Glitchie                                                  | Green  |
-| Graduation Gary                                           | Yellow |
-| Hockey Senior                                             | Green  |
-| H.W.                                                      | Yellow |
-| IGM Ambassador                                            | Yellow |
-| IGM Friend                                                | Green  |
-| Jamster (RGDC Mascot)                                     | Green  |
-| Jumbled Junior                                            | Red    |
-| Junior Orientaion Leader                                  | Green  |
-| Nick                                                      | Yellow |
-| Physics                                                   | Red    |
-| President Sanders                                         | Yellow |
-| Ritchie                                                   | Yellow |
-| Retron                                                    | Red    |
-| Shorts Dude                                               | Red    |
-| Senior Senior                                             | Red    |
-| Sleepy Senior                                             | Red    |
-| [Sophmore Dining Worker](#sophmore-dining-worker)         | Green  |
-| Sten                                                      | Yellow |
-| Studio Art                                                | Red    |
-| Stylish Sophie                                            | Red    |
-| Super Senior                                              | Yellow |
-| Weez                                                      | Yellow |
-| WiC Member                                                | Yellow |
+| [SPECIAL - Testing Default Racer](#testing-default-racer) | ![green](media/images/green_16x16.png) Green    |
+| Academic Weapon                                           | ![red](media/images/red_16x16.png) Red          |
+| Baby Freshman                                             | ![red](media/images/red_16x16.png) Red          |
+| Bandy                                                     | ![red](media/images/red_16x16.png) Red          |
+| Biker                                                     | ![red](media/images/red_16x16.png) Red          |
+| Bricky                                                    | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Business                                                  | ![red](media/images/red_16x16.png) Red          |
+| Chad the Rad Grad Student                                 | ![red](media/images/red_16x16.png) Red          |
+| Climber                                                   | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Comp Sci                                                  | ![red](media/images/red_16x16.png) Red          |
+| Custom Webcam                                             | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Dean Matt                                                 | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Director Dave                                             | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Engineer                                                  | ![red](media/images/red_16x16.png) Red          |
+| Forgotten Cut Freshie                                     | ![red](media/images/red_16x16.png) Red          |
+| Freddie Freshman                                          | ![red](media/images/red_16x16.png) Red          |
+| Freshman Skater                                           | ![green](media/images/green_16x16.png) Green    |
+| Freshie Jones                                             | ![red](media/images/red_16x16.png) Red          |
+| Frozen Freshman                                           | ![red](media/images/red_16x16.png) Red          |
+| Glitchie                                                  | ![green](media/images/green_16x16.png) Green    |
+| Graduation Gary                                           | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Hockey Senior                                             | ![green](media/images/green_16x16.png) Green    |
+| H.W.                                                      | ![yellow](media/images/yellow_16x16.png) Yellow |
+| IGM Ambassador                                            | ![yellow](media/images/yellow_16x16.png) Yellow |
+| IGM Friend                                                | ![green](media/images/green_16x16.png) Green    |
+| Jamster (RGDC Mascot)                                     | ![green](media/images/green_16x16.png) Green    |
+| Jumbled Junior                                            | ![red](media/images/red_16x16.png) Red          |
+| Junior Orientaion Leader                                  | ![green](media/images/green_16x16.png) Green    |
+| Nick                                                      | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Physics                                                   | ![red](media/images/red_16x16.png) Red          |
+| President Sanders                                         | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Ritchie                                                   | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Retron                                                    | ![red](media/images/red_16x16.png) Red          |
+| Shorts Dude                                               | ![red](media/images/red_16x16.png) Red          |
+| Senior Senior                                             | ![red](media/images/red_16x16.png) Red          |
+| Sleepy Senior                                             | ![red](media/images/red_16x16.png) Red          |
+| [Sophmore Dining Worker](#sophmore-dining-worker)         | ![green](media/images/green_16x16.png) Green    |
+| Sten                                                      | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Studio Art                                                | ![red](media/images/red_16x16.png) Red          |
+| Stylish Sophie                                            | ![red](media/images/red_16x16.png) Red          |
+| Super Senior                                              | ![yellow](media/images/yellow_16x16.png) Yellow |
+| Weez                                                      | ![yellow](media/images/yellow_16x16.png) Yellow |
+| WiC Member                                                | ![yellow](media/images/yellow_16x16.png) Yellow |
 
 Secret Roster
 
 | Character            | Status |
 | -------------------- | -------|
-| Hidden Dev Character | Green  |
+| Hidden Dev Character | ![green](media/images/green_16x16.png) Green |
 
 
 
