@@ -18,7 +18,11 @@ Our game is a whimsical, RIT-themed racing experience focused on the IGM departm
 
 ## Look and Feel
 
-The game captures a playful, nostalgic atmosphere through a low-poly visual style. Environments and characters are rendered in chunky, low-poly 3D models reminiscent of earlier Mario Kart titles with vibrant textures and angular proportions.The color palette is bold and saturated, with strong contrasts to emphasize gameplay elements and track hazards. The UI is clean and similarly inspired by retro racing games; and draws the player to the center, where their racer is located.
+The game captures a playful, nostalgic atmosphere through a low-poly visual style. Environments and characters are rendered in chunky, low-poly 3D models reminiscent of earlier Mario Kart titles with vibrant textures and angular proportions. The color palette is bold and saturated, with strong contrasts to emphasize gameplay elements and track hazards. The UI is clean and similarly inspired by retro racing games; and draws the player to the center, where their racer is located.
+
+**Moodboard for a direction of generic look and feel**
+
+![gameplay moodboard](media/images/moodboard_gameplay_01.png)
 
 The primary (or “condensed”) color palette consists mostly of warm colors to match RIT’s overall branding and to contrast with many other kart racing games that rely on blue or cyan. Yellow and green are used as secondary or accent colors to be used sparingly. The full color palette is vibrant and saturated with most colors having a skewed hue (e.g. the base “green” leans a bit toward cyan, “blue” leans toward purple). Brightness variations of the full color palette for highlights and shading are allowed as long as the hue is kept consistent with the base color; this is up to the artist’s discretion.
 
@@ -34,6 +38,14 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, 
 ## Characters
 
 We chose our cast of characters with a few factors in mind: scalability, originality, and level of approval they’d need. As far as scalability goes, we are aiming to give all characters a generic Mii-like body, with their heads being individualized to the given character. This makes it easy to pump out a full cast of characters, with a focus on the heads pulling the weight of a silhouette since the back of a character’s head is most of what the player will see. Originality was very important as well, and this ties into needing approval, as planning for mascots was our immediate thought– but these were not safe bets like general student characters. Plus, there is a freedom and originality in representing different parts of the student body that mascots don’t afford. 
+
+### Moodboards
+
+Vibe
+- Soft, rounded, marketable
+- Cartoony, exaggerated proportions
+
+![character moodboard](media/images/moodboard_character_01.png)
 
 0. Testing Default Racer
 
@@ -113,6 +125,16 @@ Voice Lines - 24
     * Lap made
     * Racer passed
     * Get hit
+
+## Promotional 
+
+### Game Title
+
+Guidelines for cover art and game title art work.
+
+#### Mood boards
+
+![title moodboard](media/images/moodboard_title_01.png)
 
 ## Content Assets
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
