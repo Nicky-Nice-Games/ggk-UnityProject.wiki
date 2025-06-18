@@ -50,7 +50,7 @@ Need to edit this wiki? Be sure to follow the guidelines. Check out our Wiki Gui
 ## Change Log
 
 - 06/16/2025
-Reorganized all of the pages to include a "Contents" section with anchor links to headers and continued to add more images and info for team members on Home page
+Reorganized all of the pages to include a "Contents" section with anchor links to headers and continued to add more images and info for team members on Home page. Additionally, added a "How to Play" section to Home, detailing how to download and play the current build of the game
 - 06/12/2025
 Continued to add more images and info for team members on Home page
 - 06/11/2025
