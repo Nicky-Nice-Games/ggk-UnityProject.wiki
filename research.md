@@ -115,7 +115,7 @@ Another Kart Racer, but more so here for its power-up and item system as inspira
 
 ### RIT and IGM School Spirit
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+We want this game to be based around RIT in as many ways as possible, including locations around campus, the color scheme, and also the characters. One of our goals is to attempt to make an IGM mascot that could be used in future co-op games like this one.
 
 ## Related Games
 
@@ -128,7 +128,7 @@ Possible Related Games
 
 ## Target Audience
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+Our primary audience is IGM students hanging out in the Golisano building on campus. It should also appeal to other computing students, and also other RIT students. It could also possibly be something cool to show people at RIT events such as Imagine RIT.
 
 ## Market Analysis
 
