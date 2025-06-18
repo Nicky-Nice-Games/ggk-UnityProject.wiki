@@ -58,6 +58,8 @@ Examples:
 
 - Use lowercase
 - use "_" for spaces
+- file extension must have lowercase
+  - example: "file.png" VS "file.PNG"
 
 Examples: 
 - "nick_buonarota.png"
