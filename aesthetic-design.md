@@ -5,6 +5,10 @@
 - [Narrative](#narrative)
 - [Characters](#characters)
   - [Character Moodboards](#character-moodboards)
+  - [Character Process](#character-process)
+  - [Character Designs and Profiles](#character-designs-and-profiles)
+  - [Character Roster](#character-roster)
+  - [Design Thinking Behind Number of Characters](#design-thinking-behind-number-of-characters)
 - [Audio](#audio)
   - [Inspiration](#inspirations)
   - [Theming](#theming-1)
@@ -51,21 +55,216 @@ Vibe
 
 ![character moodboard](media/images/moodboard_character_01.png)
 
-0. Testing Default Racer
+### Character Process
+
+This is where we have developer documentation on the pipeline of making a character.
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+
+### Character Designs and Profiles
+
+These are potential characters for GGK. 
+- Organised by alphabetical.
+- Status
+  - Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
+  - Yellow Light - Currently on pause. Probability of being in game: MEDIUM.
+  - Red Light - Do not move forward forward and nor continue development at this time. Probability of being in game: LOW.
+
+| Character                                                 | Status |
+| --------------------------------------------------------- | -------|
+| [SPECIAL - Testing Default Racer](#testing-default-racer) | Green  |
+| Academic Weapon                                           | Red    |
+| Baby Freshman                                             | Red    |
+| Bandy                                                     | Red    |
+| Biker                                                     | Red    |
+| Bricky                                                    | Yellow |
+| Business                                                  | Red    |
+| Chad the Rad Grad Student                                 | Red    |
+| Climber                                                   | Yellow |
+| Comp Sci                                                  | Red    |
+| Custom Webcam                                             | Yellow |
+| Dean Matt                                                 | Yellow |
+| Director Dave                                             | Yellow |
+| Engineer                                                  | Red    |
+| Forgotten Cut Freshie                                     | Red    |
+| Freddie Freshman                                          | Red    |
+| Freshman Skater                                           | Green  |
+| Freshie Jones                                             | Red    |
+| Frozen Freshman                                           | Red    |
+| Glitchie                                                  | Green  |
+| Graduation Gary                                           | Yellow |
+| Hockey Senior                                             | Green  |
+| H.W.                                                      | Yellow |
+| IGM Ambassador                                            | Yellow |
+| IGM Friend                                                | Green  |
+| Jamster (RGDC Mascot)                                     | Green  |
+| Jumbled Junior                                            | Red    |
+| Junior Orientaion Leader                                  | Green  |
+| Nick                                                      | Yellow |
+| Physics                                                   | Red    |
+| President Sanders                                         | Yellow |
+| Ritchie                                                   | Yellow |
+| Retron                                                    | Red    |
+| Shorts Dude                                               | Red    |
+| Senior Senior                                             | Red    |
+| Sleepy Senior                                             | Red    |
+| [Sophmore Dining Worker](#sophmore-dining-worker)         | Green  |
+| Sten                                                      | Yellow |
+| Studio Art                                                | Red    |
+| Stylish Sophie                                            | Red    |
+| Super Senior                                              | Yellow |
+| Weez                                                      | Yellow |
+| WiC Member                                                | Yellow |
+
+Secret Roster
+
+| Character            | Status |
+| -------------------- | -------|
+| Hidden Dev Character | Green  |
+
+
+
+***
+
+#### Testing Default Racer
+
+![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+
+This character is for development purposes. It helps programmers with sense of scale or templating and protyping features. This is a typical placeholder model in most game engines and projects. We take inspiration from the source engine's "Green Man" aka "Player Start".
+
+**Racer Status:** Green Light - Currently move forward and continue development. Probability of being in game: HIGH. - BUT AS A DEV TEST - NOT FOR FINAL ROSTER
+
+**Racer Category:** Developer
+
+***
+
+#### Sophmore Dining Worker
+
+![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
+
+**Racer Status:** Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
+
+**Racer Category:** Average Student
+
+**Racer Name:** N/A
+
+**Racer Pronouns:** N/A
+
+**Racer Size:** Medium
+
+**Racer Accessory:** Catergory: Headpiece - RIT Visor
+
+**Racer Highlights:**
+- Mans the playlist
+- Gives a lil extra scoop if you are cool
+- Always on time for work
+- Has anime pins all over
+- Has 3 other jobs
+- Hanging on with "Monster Energy"
+
+**Racer Bio:** N/A
+
+**Level 1 Concepts:**
+
+Files lost to time? In the discord? 
+
+![dining level 2](media/images/aesthetic-design/characters/sophmore-dining-worker/dining_concept_level_01_a.png)
+
+**Level 2 Concepts:**
+
+![dining level 2](media/images/aesthetic-design/characters/sophmore-dining-worker/dining_concept_level_02.png)
+
+**Level 3 Concepts:**
+
+![dining level 3](media/images/aesthetic-design/characters/sophmore-dining-worker/dining_concept_level_03.png)
+
+***
+
+**Character Template**
+
+![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
+
+**Racer Status:** 
+- Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
+- Yellow Light - Currently on pause. Probability of being in game: MEDIUM.
+- Red Light - Do not move forward forward and nor continue development at this time. Probability of being in game: LOW.
+
+**Racer Category:** 
+- Developer
+- Average Student
+- Mascot
+- Direct Inspired Character
+
+**Racer Name:** Lorem
+
+**Racer Pronouns:** N/A
+
+**Racer Size:** 
+- Small
+- Medium
+- Large
+
+**Racer Accessory:** N/A
+
+**Racer Highlights:** N/A
+
+**Racer Bio:** N/A
+
+**Level 1 Concepts:**
+
+**Level 2 Concepts:**
+
+**Level 3 Concepts:**
+
+***
+
+### Character Roster
+
+This is the roster of characters for GGK.
+
+***
+
+Current Characters in the game right now:
+
+- Testing Default Racer
+
+Selectable Player Roster:
+
+1. Dining Worker
+2. Skater
+3. Orientation Leader
+4. Hockey Player
+5. Jamster (RGDC Mascot)
+
+***
 
 12 characters
 1. Dining Worker
 2. Skater
 3. Orientation Leader
 4. Hockey Player
-5. Jamster (RGDC Mascot)
-6. Grad Super Senior
-7. Climber
-8. Shorts Dude
-9. Weez
-10. Sten
+5. Ritchie the Tiger
+6. President Sanders
+7. Dean Matt
+8. Director Dave
+9. Sten
+10. Weez
 11. Nick
 12. Custom Webcam
+
+12 characters total? in the inital game roster
+
+### Design Thinking behind number of characters
+
+- If we are shooting for a race with 8 racers on the track at once, then we need to support at least 8 unique characters. (Unless we want duplicate racers on the track at once. - But that seems weird)
+  - By multiplying that number by .25, we get 4. So by adding another 4 racers, we have a race roster with about a 25% chance of variety. 
+  - Giving us a typical race with about 75% of the same characters each race. 
+    - While, that isn't a huge level of variety, 25% is probably enough to tip into the psychological point of ("it's not the same characters every time I race.)
+
 
 ## Audio
 
