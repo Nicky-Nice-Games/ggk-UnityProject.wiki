@@ -847,6 +847,7 @@ The Content Development Team consists of:
 | [Lilly Radon](#lilly-radon)       | Content Developer (3D Artist)  |
 | [Machi Dimps](#machi-dimps)       | 2D Asset Creator               |
 | [Xinjie Zhou](#xinjie-zhou)       | Content Developer              |
+| [Ethan Harris](#ethan-harris)     | Sound Designer                 |
 
 ### Yazmin Miller
 
@@ -1091,6 +1092,26 @@ Personal Goals:
 
 ***
 
+### Ethan Harris
+
+*Sound Designer*
+
+<img src="media/images/team/characters/dev/sassy_green_man.png" alt="Ethan Harris" width="150">
+
+
+
+Contact Info:
+
+Responsibilities:
+
+Things that I value and will help me succeed:
+
+Things that might cause me conflict:
+
+Personal Goals:
+
+***
+
 ## Level Design Team
 
 The Level Design Team is here to [XYZ]. 
@@ -1141,19 +1162,36 @@ Personal Goals:
 
 ### Ben Nagel
 
-*Role*
+*Level Designer*
 
 <img src="media/images/team/BenNagel.jpg" alt="Ben Nagel" width="150">
 
+I am currently a 4th year GDD major at RIT. Last year, I worked on Changeling for my first co-op and really enjoyed the coding side of game development. This year, I wanted to experience the level design side having really enjoyed the class I took in it. I want to expand my knowledge in the various aspects of game development for my future career while gaining large project experience.
+
 Contact Info:
+* RIT Email: ban8083@rit.edu
+* Discord: dolphinman_rl (preferred)
+* Phone: (781) 718-4595
 
 Responsibilities:
+* Making at least 1 track per cup for the game
+* Communication between members of our team and others to make cohesive project-wide progress
 
 Things that I value and will help me succeed:
+* Good communication
+* Ample constructive feedback
+* Positive and fun work environment
 
 Things that might cause me conflict:
+* Lack of work ethic
+* Inability to take feedback and learn from others
+* Unable to work in a team environment
 
 Personal Goals:
+* Learn how to build a level from start to finish in a professional setting
+* Better understand how game development works on a larger project
+* Be a productive member of the team and contribute my skills to the project
+* Portfolio piece
 
 ***
 
