@@ -647,7 +647,7 @@ Personal Goals:
 
 *Lead Front End Engineer*
 
-<img src="media/images/team/EviSchwartz.jpg" alt="Evi Schwartz" width="150">
+<img src="media/images/team/EviSchwartz.png" alt="Evi Schwartz" width="150">
 
 Hello everyone! My name is Evi Schwartz and I’m a third year game design and development major. My current focus is front end web development and UI/UX design. I’m interested in art, game development, and manga.
 
