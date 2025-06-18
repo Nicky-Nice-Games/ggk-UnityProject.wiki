@@ -4,10 +4,14 @@
 - [Look and Feel](#look-and-feel)
 - [Narrative](#narrative)
 - [Characters](#characters)
+  - [Character Moodboards](#character-moodboards)
 - [Audio](#audio)
-   - [Inspiration](#inspirations)
-   - [Theming](#theming-1)
-   - [References](#references)
+  - [Inspiration](#inspirations)
+  - [Theming](#theming-1)
+  - [References](#references)
+- [Promotonial](#promotional)
+  - [Game Title](#game-title)
+    - [Title Moodboards](#title-moodboards)
 - [Content Assets](#content-assets)
 
 # Aesthetic Design
@@ -39,7 +43,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, 
 
 We chose our cast of characters with a few factors in mind: scalability, originality, and level of approval they’d need. As far as scalability goes, we are aiming to give all characters a generic Mii-like body, with their heads being individualized to the given character. This makes it easy to pump out a full cast of characters, with a focus on the heads pulling the weight of a silhouette since the back of a character’s head is most of what the player will see. Originality was very important as well, and this ties into needing approval, as planning for mascots was our immediate thought– but these were not safe bets like general student characters. Plus, there is a freedom and originality in representing different parts of the student body that mascots don’t afford. 
 
-### Moodboards
+### Character Moodboards
 
 Vibe
 - Soft, rounded, marketable
@@ -132,7 +136,7 @@ Voice Lines - 24
 
 Guidelines for cover art and game title art work.
 
-#### Mood boards
+#### Title Moodboards
 
 ![title moodboard](media/images/moodboard_title_01.png)
 
