@@ -14,3 +14,4 @@
 - [Appendix C: Onboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-c-onboarding)
 - [Appendix D: Deboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-d-deboarding)
 - [Appendix E: Wiki Guidelines](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-e-wiki-guidelines)
+- [Appendix F: A Document of Lenses](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-f-a-document-of-lenses)
