@@ -140,10 +140,13 @@ Why the tier system?
 ### Item Roster
 
 Again items are organized into four categories:
-1. [Offense](#offense-items)
-2. [Defense](#defense-items)
-3. [Trap](#trap-items)
-4. [Speed](#boost-items)
+
+| |Category|Tier 1||Tier 2||Tier 3||Tier 4||
+| :--------|-|-:|:-|-----:|:-|------:|:-|------:|:-|
+| ![red](media/images/red_16x16.png)|[Offense](#offense-items)|<img src="media/images/gameplay-design/item_offense_tier_01_puck.png" width="64">|[Straight Puck](#straight-puck)|<img src="media/images/gameplay-design/item_red_shell.png" width="64">|[Homing Spikey Puck](#homing-spikey-puck)|<img src="media/images/gameplay-design/item_triple_red_shell.png" width="64">|[Triple Homing Spikey Puck](#triple-homing-spikey-puck)|<img src="media/images/gameplay-design/item_blue_shell.png" width="64">|[Flying First Place Homing Spikey Puck](#flying-first-place-homing-spikey-puck)|
+| ![blue](media/images/blue_16x16.png)|[Defense](#defense-items) ||[4 Second Shield](#4-second-shield)||[6 Second Shield](#6-second-shield)||[8 Second Reflecting Shield](#8-second-reflecting-shield)||[10 Second Reflecting and Bumping Shield](#10-second-reflecting-and-bumping-shield)|
+| ![yellow](media/images/yellow_16x16.png)|[Trap](#trap-items)||[Oil Slick](#oil-slick)||[Cracked Brick Wall](#cracked-brick-wall)||[Confused Ritchie](#confused-ritchie)||[Fake Power Up Block](#fake-power-up-block)|
+| ![green](media/images/green_16x16.png)|[Speed](#boost-items)||[Rocket Boost](#rocket-boost)||[Double Rocket Boost](#double-rocket-boost)||[Flying Rocket Boost](#flying-rocket-boost)||[Warp Boost](#warp-boost)|
 
 #### Offense Items
 1. [Straight Puck](#straight-puck)
