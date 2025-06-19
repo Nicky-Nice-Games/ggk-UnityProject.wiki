@@ -4,6 +4,9 @@
 - [Game Flow](#game-flow)
 - [Game Modes](#game-modes)
 - [Level and Track Design](#level-and-track-design)
+  - [Track Guidelines](#track-guidelines) 
+  - [Track Designs](#track-designs)
+  - [Track Roster](#track-roster)
 - [Items and Power-Ups](#items-and-power-ups)
   - [Item Categories](#item-categories)
   - [Item Category Color Guide](#item-category-color-guide)
@@ -31,6 +34,20 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, 
 
 ## Level and Track Design
 
+### Track Guidelines
+
+Requirements
+
+Each track needs the following:
+- 1 shortcut only accessible via a tier one boost item
+- 1 shortcut only accessible via a tier one offensive item
+- 1 very minor and short alternative path
+   - path A is X seconds long (simpliest form is 1 second base) 
+   - path B is 2X seconds long (simpliest form is 2 seconds base) but includes an item pickup
+     - If you have no other place for your "golden brick" this is a good starting default spot.
+
+### Track Designs
+
 4 tracks
 - Quarter Mile Corridor
 - Outer Campus Loop
@@ -47,17 +64,27 @@ Have the level design team pitch ideas
 - Polisini center upper loop
 - Tunnels under the dorms
 
-### Level Design Guidelines
+Names of the cups?
+- Undergrad cup
+- grad cup
+- student cup
+- teacher cup
+- IGM cup
+- college cup
 
-Requirements
+### Track Roster
 
-Each track needs the following:
-- 1 shortcut only accessible via a tier one boost item
-- 1 shortcut only accessible via a tier one offensive item
-- 1 very minor and short alternative path
-   - path A is X seconds long (simpliest form is 1 second base) 
-   - path B is 2X seconds long (simpliest form is 2 seconds base) but includes an item pickup
-     - If you have no other place for your "golden brick" this is a good starting default spot.
+Cup 1
+- Outer Loop
+- Inner Loop
+- Golisano
+- Rainbow Road
+
+Cup 2
+- ??? (Polisini Center Upper Loop)
+- ??? (Gracie's Woods - Winter Theme)
+- Dorm Room
+- ??? 
 
 ## Items and Power-Ups
 
