@@ -241,6 +241,9 @@ A tier three level offensive projective. Here we hope to copy the design space o
    - so you can hit a slightly further target a few times to catch up
    - or hit multiple different targets  
 
+**Why would I upgrade**
+- More options for playe choice
+
 **Theming:** We hope to play with the theme of RIT hockey for this item.
 
 **Color**
@@ -264,6 +267,9 @@ A level four (Final/Max) offensive projective. Here we hope to copy the design s
 
 **Design Space:** 
 - Helps with "rubber banding".
+
+**Why would I upgrade**
+- I need to target the player in first, but there are other racers in between me and 1st.
 
 **Theming:** We hope to play with the theme of RIT hockey for this item.
 
