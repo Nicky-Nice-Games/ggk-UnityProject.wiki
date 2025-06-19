@@ -47,6 +47,18 @@ Have the level design team pitch ideas
 - Polisini center upper loop
 - Tunnels under the dorms
 
+### Level Design Guidelines
+
+Requirements
+
+Each track needs the following:
+- 1 shortcut only accessible via a tier one boost item
+- 1 shortcut only accessible via a tier one offensive item
+- 1 very minor and short alternative path
+   - path A is X seconds long (simpliest form is 1 second base) 
+   - path B is 2X seconds long (simpliest form is 2 seconds base) but includes an item pickup
+     - If you have no other place for your "golden brick" this is a good starting default spot.
+
 ## Items and Power-Ups
 
 4 categories leveled up by bricks
