@@ -128,7 +128,19 @@ Possible Related Games
 
 ## Target Audience
 
-Our primary audience is IGM students hanging out in the Golisano building on campus. It should also appeal to other computing students, and also other RIT students. It could also possibly be something cool to show people at RIT events such as Imagine RIT.
+As a reminder from [Target Audience](https://github.com/Nicky-Nice-Games/UnityProject/wiki/summary#target-audience) in our summary section. 
+
+> **Primary**
+>
+> IGM students hanging out in the 2nd floor lobby outside of the 2000 main IGM lab.
+> 
+> **Secondary**
+> 
+> Students, faculty, and staff who have relations and are associated with IGM, Golisano College, and RIT. (In that order).
+
+Here we provide research into that target market.
+
+> **TO DO:** The research of this target market. Who are they? What makes them tic? What would they want? How do we include what they want into our game to ensure success? Etc Etc?  
 
 ## Market Analysis
 
