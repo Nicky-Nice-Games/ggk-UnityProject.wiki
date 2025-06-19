@@ -286,22 +286,115 @@ Here again, we should probably change the silhouette.
 ***
 
 #### Defense Items
-1. 4 second shield
-2. 6 second shield
-3. 8 second reflecting shield
-4. 10 second reflecting and bumping shield
+1. [4 Second Shield](#4-second-shield)
+2. [6 Second Shield](#6-second-shield)
+3. [8 Second Reflecting Shield](#8-second-reflecting-shield)
+4. [10 Second Reflecting and Bumping Shield](#10-second-reflecting-and-bumping-shield)
+
+##### 4 Second Shield
+
+- Become invulnerable for 4 seconds
+- have projectiles that hit you (like a green shell) pop and be destroyed
+
+***
+
+##### 6 Second Shield
+
+- Become invulnerable for 6 seconds
+- have projectiles that hit you (like a green shell) pop and be destroyed
+
+***
+
+##### 8 Second Reflecting Shield
+
+- Become invulnerable for 8 seconds
+  - also have projectiles that hit you (like a green shell) bounce off you as if you were a wall
+
+
+***
+
+##### 10 Second Reflecting and Bumping Shield
+
+- Become invulnerable for 10 seconds
+- also have projectiles that hit you (like a green shell) bounce off you as if you were a wall
+- if you bump someone or hit someone with this shield, then they spin out as if they were hit by a green shell, banana, etc, etc
+
+***
 
 #### Trap Items
-1. Oil slick
-2. Cracked brick wall
-3. Confused ritchie
-4. Fake Power Up Block
+1. [Oil Slick](#oil-slick)
+2. [Cracked Brick Wall](#cracked-brick-wall)
+3. [Confused Ritchie](#confused-ritchie)
+4. [Fake Power Up Block](#fake-power-up-block)
+
+##### Oil Slick
+
+- acts like a mario kart banana
+
+***
+
+##### Cracked Brick Wall
+
+- for now for this item, 
+  - stub it out as a new level 2 item
+  - but temp func have it play as the oil slick
+
+***
+
+##### Confused Ritchie
+
+- spawn a temp grey cylinder
+  - if the player drives through this object
+    - reverse controls for 10 seconds
+      - accellerate becomes backwards
+      - left becomes right
+
+
+***
+
+##### Fake Power Up Block
+
+- acts like a mario kart fake item block
+
+***
 
 #### Boost Items
-1. Rocket boost
-2. Double rocket boost
-3. Flying rocket boost
-4. Warp boost
+1. [Rocket Boost](#rocket-boost)
+2. [Double Rocket Boost](#double-rocket-boost)
+3. [Flying Rocket Boost](#flying-rocket-boost)
+4. [Warp Boost](#warp-boost)
+
+##### Rocket Boost
+
+- acts like a mario kart mushroom
+- spawn a "rocket" on your kart (center back)
+- increase your speed by 100% for 3 seconds
+
+***
+
+##### Double Rocket Boost
+
+- spawn two "rockets" on your kart (left back and left right)
+- increase your speed by 200% for 3 seconds
+
+***
+
+##### Flying Rocket Boost
+
+- lift your kart up in the air (above other karts on the road)
+  - helps you avoid hitting other karts and items
+- spawn two "rockets" on your kart (left back and left right)
+  - rockets are 2 times the size as the two rockets from previous tier
+  - white and blue flames on these rockets? give a sense of even hotter
+- increase your speed by 300% for 3 seconds
+
+***
+
+##### Warp Boost
+
+- jump through a warp portal and move your kart up 3 map checkpoints
+
+***
 
 ## Secrets
 
