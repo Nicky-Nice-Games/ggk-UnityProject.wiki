@@ -8,9 +8,10 @@
   - [Track Designs](#track-designs)
   - [Track Roster](#track-roster)
 - [Items and Power-Ups](#items-and-power-ups)
+  - [Item Overview](#item-overview)
   - [Item Categories](#item-categories)
-  - [Item Category Color Guide](#item-category-color-guide)
-    - [Design Thinking Behind Color Choices](#design-thinking-behind-color-choices)
+  - [Item Design](#item-design)
+  - [Item Roster](#item-roster)
 - [Secrets](#secrets)
 
 # Gameplay Design
@@ -88,33 +89,11 @@ Cup 2
 
 ## Items and Power-Ups
 
+### Item Overview
+
 4 categories leveled up by bricks
 
 *Golden brick* instant level 4 
-
-Offense
-1. Straight puck
-2. Homing puck
-3. Homing spikey puck 3 chain
-4. Flying first place puck
-
-Defense
-1. 4 second shield
-2. 6 second shield
-3. 8 second reflecting shield
-4. 10 second reflecting and bumping shield
-
-Trap
-1. Oil slick
-2. Cracked brick wall
-3. Confused ritchie
-4. Fake Power Up Block
-
-Boost
-1. Rocket boost
-2. Double rocket boost
-3. Flying rocket boost
-4. Warp boost
 
 ### Item Categories
 
@@ -124,7 +103,7 @@ Items have 4 categories:
 3. Trap
 4. Speed
 
-### Item Category Color Guide
+#### Item Category Color Guide
 
 | Item Category | Color Name | Color Code | Color |
 | :------------ | :--------- | :----------| :-----|
@@ -146,6 +125,177 @@ Items have 4 categories:
 - Speed: Green
   - green means go
   - green has life and energy. things with energy go fast? 
+
+### Item Design
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque sed placerat dui. Integer ornare feugiat porta. Pellentesque congue sem vel tortor congue, ut dignissim lacus dapibus. Donec pharetra enim sit amet nulla sollicitudin, in blandit ex sollicitudin. Nulla laoreet, odio vel mattis dictum, leo leo imperdiet magna, quis suscipit tellus risus in ligula. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Donec sed est pharetra, tincidunt tortor sit amet, fringilla lacus. Sed pellentesque felis lacus, vel fermentum metus luctus porta. Aenean tempus lorem non nibh volutpat, vitae elementum leo rutrum. Duis a justo nisl. Aenean faucibus iaculis cursus. Nulla sit amet efficitur neque, id facilisis enim. Sed porttitor molestie lectus nec scelerisque. Aenean bibendum urna sed cursus dapibus.
+
+Why the categories?
+- learnability
+- clear design spaces to occupy and cover
+
+Why the tier system?
+- We hope to give the illusion of interesting player choice within our guided gameplay balance.
+
+### Item Roster
+
+Again items are organized into four categories:
+1. [Offense](#offense-items)
+2. [Defense](#defense-items)
+3. [Trap](#trap-items)
+4. [Speed](#boost-items)
+
+#### Offense Items
+1. [Straight Puck](#straight-puck)
+2. [Homing Spikey Puck](#homing-spikey-puck)
+3. [Triple Homing Spikey Puck](#triple-homing-spikey-puck)
+4. [Flying First Place Homing Spikey Puck](#flying-first-place-homing-spikey-puck)
+
+##### Straight Puck
+
+<img src="media/images/gameplay-design/item_offense_tier_01_puck.png" width="250">
+<img src="media/images/gameplay-design/item_green_shell.png" width="250">
+
+A tier one (base) level offensive projective. Here we hope to copy the design space of the "Green Shell" from the Mario Kart franchise. 
+
+**Design Space:** 
+- Quick, easy, simple.
+- Fast
+- Low cost
+- Easy to use, hard to master
+
+**Why would I upgrade**
+- N/A
+
+**Theming:** We hope to play with the theme of RIT hockey for this item.
+
+**Color**
+- maybe keep it black?
+- standard hockey puck color
+
+**Silhouette:**
+- Brainstorm with content concept design.
+- suggestion: 
+  - simple. 
+  - follow a hockey puck almost exactly
+
+***
+
+##### Homing Spikey Puck
+
+<img src="media/images/gameplay-design/item_offense_tier_01_puck.png" width="250">
+<img src="media/images/gameplay-design/item_red_shell.png" width="250">
+
+A tier two level offensive projective. Here we hope to copy the design space of the "Red Shell" from the Mario Kart franchise. 
+
+**Design Space:** 
+- Helps with "rubber banding", but focuses on the short term goal.
+- focuses on the kart 1 place in front of user. 
+- easier to use than level one because of the homing feature
+
+**Why would I upgrade**
+- trade the instant time to use with waiting to gain the affordance not to aim, fire and forget, more helpful for less skilled players
+
+**Theming:** We hope to play with the theme of RIT hockey for this item.
+
+**Color**
+- maybe switch it to red?
+- red is aggressive
+- shows that this item is slightly more aggressive than the tier one version
+
+**Silhouette:**
+Here, we should probably change the silhouette.
+- Brainstorm with content concept design.
+- we shouldn't rely on a color swap alone.
+- Failure of Mario Kart
+  - does not account for red/green color blind in their item design
+  - multiple accessability points
+  - change color and silhouette
+- suggestion: Add spikes to the base puck?
+  - spike are triangular and pointy, which suggests aggression
+  - shows that this item is slightly more aggressive than the tier one version
+  - this addition in size/volume to the silhouette also suggests that this item is "more" than the tier one version, which it is because we added "homing"
+
+**Other Notes**
+- Maybe it spins as it travels towards its target
+- from a content space, we gain return on investment with this item time wise.
+   - if we make the previous tier item, we don't have much work to do on this item, we only slightly change its silhouette by adding a few spikes, and we do a color swap on our previous texture
+
+**Concept Images:**
+
+<img src="media/images/gameplay-design/item_offense_tier_02_homing_puck_concept_01.png" width="250">
+
+***
+
+##### Triple Homing Spikey Puck
+
+<img src="media/images/gameplay-design/item_offense_tier_03_triple_homing_puck.png" width="250">
+<img src="media/images/gameplay-design/item_triple_red_shell.png" width="250">
+
+A tier three level offensive projective. Here we hope to copy the design space of the "Triple Red Shell" from the Mario Kart franchise. 
+
+**Design Space:** 
+- Helps with "rubber banding", but focuses on the short/medium term goal.
+- focuses on the kart 1 place in front of user.
+- but more uses
+   - so you can hit a slightly further target a few times to catch up
+   - or hit multiple different targets  
+
+**Theming:** We hope to play with the theme of RIT hockey for this item.
+
+**Color**
+- should keep the same color as tier 2 this item functions the same
+
+**Silhouette:**
+- should keep the same silhouette as tier 2 this item functions the same
+
+**Other Notes**
+- from a content space, we gain return on investment with this item time wise.
+   - if we make the previous tier item, we instantly get this item complete as well
+
+***
+
+##### Flying First Place Homing Spikey Puck
+
+<img src="media/images/gameplay-design/item_offense_tier_01_puck.png" width="250">
+<img src="media/images/gameplay-design/item_blue_shell.png" width="250">
+
+A level four (Final/Max) offensive projective. Here we hope to copy the design space of the "Spikey Shell", aka blue shell, from the Mario Kart franchise. 
+
+**Design Space:** 
+- Helps with "rubber banding".
+
+**Theming:** We hope to play with the theme of RIT hockey for this item.
+
+**Silhouette:**
+Here again, we should probably change the silhouette.
+- Brainstorm with content concept design.
+- suggestion: Add wings to the spikey homing puck?
+  - follows the template from before, but now adds "flying"
+
+**Other Notes**
+- from a content space, we gain return on investment with this item time wise.
+   - if we make the previous tier item, we don't have much work to do on this item, we only slightly change its silhouette by adding a two wings (should we animate flapping on those wings? - maybe not needed on the first pass), and we do a color swap on our previous texture
+
+***
+
+#### Defense Items
+1. 4 second shield
+2. 6 second shield
+3. 8 second reflecting shield
+4. 10 second reflecting and bumping shield
+
+#### Trap Items
+1. Oil slick
+2. Cracked brick wall
+3. Confused ritchie
+4. Fake Power Up Block
+
+#### Boost Items
+1. Rocket boost
+2. Double rocket boost
+3. Flying rocket boost
+4. Warp boost
 
 ## Secrets
 
