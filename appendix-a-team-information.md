@@ -184,7 +184,7 @@ The Gameplay and Systems Programming Team consists of:
 
 | Team Member                         | Title                         |
 | ------------------------------------| ----------------------------- |
-| [Storm Rivera](#storm-rivera)       | Programming Lead              |
+| [Storm Rivera](#storm-rivera)       | Programming Team Lead         |
 | [Minh Duy Bui](#minh-duy-bui)       | Lead Local Game Developer     |
 | [Logan Larrondo](#logan-larrondo)   | Lead Remote Game Developer    |
 | [Phillip Brown](#phillip-brown)     | Lead Local Gameplay Engineer  |
@@ -199,7 +199,7 @@ The Gameplay and Systems Programming Team consists of:
 
 ### Storm Rivera
 
-*Programming Lead*
+*Programming Team Lead*
 
 <img src="media/images/team/StormRivera.jpg" alt="Storm Rivera" width="150">
 
@@ -619,7 +619,7 @@ The Web Team consists of:
 
 <img src="media/images/team/ZacheryWampler.jpg" alt="Zachery Wampler" width="150">
 
-Hello everyone! My name is Zachery Wamplerand I’m a third year game design and development major. My current focus is on web development and organization. I’m interested in Fencing, game dev/playing, and thrifting.
+Hello everyone! My name is Zachery Wampler and I’m a third year game design and development major. My current focus is on web development and organization. I’m interested in Fencing, game dev/playing, and thrifting.
 
 Contact Info:
 * RIT Email: ztw4322@rit.edu
@@ -842,11 +842,11 @@ The Content Development Team consists of:
 | ----------------------------------| ------------------------------ |
 | [Yazmin Miller](#yazmin-miller)   | Content Team Lead              |
 | [Charlie Besgen](#charlie-besgen) | Lead Sound Designer            |
-| [Jordan Serna](#jordan-serna)     | Content Developer (3D Modeler) |
-| [Joshua Ward](#joshua-ward)       | Content Developer (2D Artist)  |
-| [Lilly Radon](#lilly-radon)       | Content Developer (3D Artist)  |
-| [Machi Dimps](#machi-dimps)       | 2D Asset Creator               |
-| [Xinjie Zhou](#xinjie-zhou)       | Content Developer              |
+| [Jordan Serna](#jordan-serna)     | 2D/3D Content Developer        |
+| [Joshua Ward](#joshua-ward)       | 2D Content Developer           |
+| [Lilly Radon](#lilly-radon)       | 2D/3D Content Developer        |
+| [Machi Dimps](#machi-dimps)       | 2D Content Developer           |
+| [Xinjie Zhou](#xinjie-zhou)       | 2D Content Developer           |
 | [Ethan Harris](#ethan-harris)     | Sound Designer                 |
 
 ### Yazmin Miller
@@ -922,7 +922,7 @@ Personal Goals:
 
 ### Jordan Serna
 
-*Content Developer (3D Modeler)*
+*2D/3D Content Developer*
 
 <img src="media/images/team/JordanSerna.jpg" alt="Jordan Serna" width="150">
 
@@ -952,7 +952,7 @@ Personal Goals:
 
 ### Joshua Ward
 
-*Content Developer (2D Artist)*
+*2D Content Developer*
 
 <img src="media/images/team/JoshuaWard.png" alt="Joshua Ward" width="150">
 
@@ -988,7 +988,7 @@ Personal Goals:
 
 ### Lilly Radon
 
-*Content Developer (3D Artist)*
+*2D/3D Content Developer*
 
 <img src="media/images/team/LillyRadon.png" alt="Lilly Radon" width="150">
 
@@ -1026,7 +1026,7 @@ Personal Goals:
 
 ### Machi Dimps
 
-*2D Asset Creator*
+*2D Content Developer*
 
 <img src="media/images/team/MachiDimps.jpg" alt="Machi Dimps" width="150">
 
@@ -1063,7 +1063,7 @@ Personal Goals:
 
 ### Xinjie Zhou
 
-*Content Developer*
+*2D Content Developer*
 
 <img src="media/images/team/XinjieZhou.png" alt="Xinjie Zhou" width="150">
 
