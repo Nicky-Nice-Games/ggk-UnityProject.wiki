@@ -60,6 +60,8 @@ Each track needs the following:
 - Global Village
 - Red Barn
 - Dorms Dining and other dormside spaces
+- "Tiger Tunnels"
+  - Inspired by the tunnels under the dorms
 
 Have the level design team pitch ideas
 - Polisini center upper loop
