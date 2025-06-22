@@ -196,19 +196,19 @@ While it’s difficult to find statistics on the kart racing genre, the overall 
         * https://www.youtube.com/watch?v=AU4oyP0xHys 
 
 Videos to watch later
-* https://youtu.be/tZ-FBlIO5u8 
-* https://youtu.be/tHQhQWxYfRw 
-* https://youtu.be/0ooVR2ghIpk 
-* https://youtu.be/HUcO5-5o1nE 
-* https://youtu.be/Dv8bMuW1jeM 
-* https://youtu.be/hIaSx09q6CM 
-* https://youtu.be/xtqFDg1lwkY 
-* https://youtu.be/D0bii4jNWbY 
-* https://youtu.be/raN9TEDLh2Q 
-* https://youtu.be/Qm5O2eCW8Ck 
-* https://youtu.be/NDHZKYETDyU 
-* https://youtu.be/jS4gypv-pac 
-* https://youtu.be/eiXouqTADsE 
+* [How the Best Mario Kart Tracks Design Themselves](https://youtu.be/tZ-FBlIO5u8) 
+* [An Analysis of Mario Kart's Track Design | Kardino](https://youtu.be/tHQhQWxYfRw) 
+* [What Makes a Good Mario Kart Track? Analyzing the Best and Worst Courses in Mario Kart 8 Deluxe](https://youtu.be/0ooVR2ghIpk) 
+* [Game Design in Arcade Racing games](https://youtu.be/HUcO5-5o1nE) 
+* [The Best and Worst Mario Kart Clones!](https://youtu.be/Dv8bMuW1jeM) 
+* [I Made Mario Kart 9](https://youtu.be/hIaSx09q6CM) 
+* [KART RACING video games [1988 - 2024]](https://youtu.be/xtqFDg1lwkY) 
+* [10 Kart Racing Games for PC](https://youtu.be/D0bii4jNWbY) 
+* [10 Best Kart Racers That Aren't Mario Kart](https://youtu.be/raN9TEDLh2Q) 
+* [Good Game Design - Diddy Kong Racing: Perfecting The Kart Racer](https://youtu.be/Qm5O2eCW8Ck) 
+* [The Story of Super Mario Kart](https://youtu.be/NDHZKYETDyU) 
+* [A Mario Kart 8 Deluxe Retrospective (Including DLC!)](https://youtu.be/jS4gypv-pac) 
+* [What If We had A Mario Kart Maker?!](https://youtu.be/eiXouqTADsE) 
 
 Crash Team Racing
 - Not official, but something...
