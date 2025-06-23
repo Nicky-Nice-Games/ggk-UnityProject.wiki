@@ -30,6 +30,15 @@ Most of our team is already familiar with using it,
 which means we don't need as much onboarding.
 Additionally, Unity supports multiplayer, controller support, and data transfer, all of which are great for this project.
 
+## Coding Standard
+- Variable names must be in camelCase (no delimiter, first word in lowercase, subsequent words capitalized)
+- Properties and Methods must be in PascalCase (no delimiter, all words capitalized)
+- Classes and Structs must be their own files (don’t have more than one class or struct defined in one file)
+- Uncompiled and Runtime error code must not be pushed to any repo, unless it is commented out and doesn't run.
+- XML comments should be used to describe functions and methods. They can be made by putting three “/” before any declaration of code.
+- Descriptive names lessen the need for comments but any complex behavior must be commented and described.
+
+
 ## Organization
 
 Lorem ipsum...
