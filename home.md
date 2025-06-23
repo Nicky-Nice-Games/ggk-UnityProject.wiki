@@ -48,7 +48,8 @@ Are you leaving the project? While we are sad to see you go, please make sure yo
 Need to edit this wiki? Be sure to follow the guidelines. Check out our Wiki Guidelines page here: [Wiki Guidelines](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-e-wiki-guidelines)
 
 ## Change Log
-
+- 06/23/2025
+Adding coding standard section in the technical architecture.
 - 06/18/2025
 Finished adding all team member images and info on the Appendix A page
 - 06/16/2025
