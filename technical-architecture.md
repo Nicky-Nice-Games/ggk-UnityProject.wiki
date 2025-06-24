@@ -34,11 +34,42 @@ Additionally, Unity supports multiplayer, controller support, and data transfer,
 
 - Variable names must be in camelCase (no delimiter, first word in lowercase, subsequent words capitalized)
 - Properties and Methods must be in PascalCase (no delimiter, all words capitalized)
+
+<p align="left">
+  <img src="media/images/naming_variable.png" alt="How to name variables" height="120">
+  <img src="media/images/naming_method.png" alt="How to name methods" height="80">
+</p>
+
 - Classes and Structs must be their own files (don’t have more than one class or struct defined in one file)
+
+<p align="left">
+  <img src="media/images/naming_classes.png" alt="How to set up classes" height="50">
+</p>
+
 - Uncompiled and Runtime error code must not be pushed to any repo, unless it is commented out and doesn't run.
 - XML comments should be used to describe functions and methods. They can be made by putting three “/” before any declaration of code.
 - Descriptive names lessen the need for comments but any complex behavior must be commented and described.
 
-## Organization
+<p align="left">
+  <img src="media/images/uncompiled_code.png" alt="How to set up classes" height="50">
+  <img src="media/images/commented_code.png" alt="How to set up classes" height="100">
+</p>
 
-Lorem ipsum...
+## Unity 
+To make finding files easier, files are sorted by type and use in the Asset folder of the unity project. Images and Models contain files respective to their name like png, jpg, fbx. Scenes contain unity scene files. Scripts contain C# scripts and are further separated into more folders to keep scripts of similar use together.
+<p align= "middle">
+    <img src="media/images/unity_files.png" alt= "How to organize unity files" height= "80"> 
+</p>
+
+## Git/GitHub
+Comment and Describe on your commits. Title them the general change and describe what actually happened towards the change. This also apply to names and titles branches as well.
+
+<p align= "left">
+    <img src="media/images/branches.png" alt = "How to name branches" height = "250">
+    <img src="media/images/commit_comment.png" alt = "How to title and comment commit" height = "150"> 
+</p>
+Pull Requests should be descriptive of the feature added of change made to the branch you are merging into. Large changes must be check by a GSP lead before going out.
+
+<p align= "left">
+    <img src="media/images/pull_requests.png" alt = "How to create a pull request" height = "80">
+</p>
