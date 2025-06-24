@@ -56,7 +56,7 @@ Additionally, Unity supports multiplayer, controller support, and data transfer,
 - Descriptive names lessen the need for comments but any complex behavior must be commented and described.
 
 <p align="middle">
-  <img src="media/images/uncompiled_code.png" alt="How to set up classes" width="500">
+  <img src="media/images/uncompiled_code.png" alt="How to set up classes" width="475" height="100">
   <img src="media/images/commented_code.png" alt="How to set up classes" height="100">
 </p>
 
