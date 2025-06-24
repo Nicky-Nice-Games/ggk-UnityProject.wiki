@@ -4,6 +4,9 @@
 - [Version Control](#version-control)
 - [Game Engine](#game-engine)
 - [Organization](#organization)
+  - [Coding Standards](#coding-standards)
+  - [Unity](#unity)
+  - [Git/GitHub](#gitgithub)
 
 # Technical Architecture
 
@@ -30,19 +33,21 @@ Most of our team is already familiar with using it,
 which means we don't need as much onboarding.
 Additionally, Unity supports multiplayer, controller support, and data transfer, all of which are great for this project.
 
-## Coding Standard
+## Organization
+
+### Coding Standards
 
 - Variable names must be in camelCase (no delimiter, first word in lowercase, subsequent words capitalized)
 - Properties and Methods must be in PascalCase (no delimiter, all words capitalized)
 
-<p align="left">
-  <img src="media/images/naming_variable.png" alt="How to name variables" height="120">
+<p align="middle">
+  <img src="media/images/naming_variable.png" alt="How to name variables" height="80">
   <img src="media/images/naming_method.png" alt="How to name methods" height="80">
 </p>
 
 - Classes and Structs must be their own files (don’t have more than one class or struct defined in one file)
 
-<p align="left">
+<p align="middle">
   <img src="media/images/naming_classes.png" alt="How to set up classes" height="50">
 </p>
 
@@ -50,26 +55,29 @@ Additionally, Unity supports multiplayer, controller support, and data transfer,
 - XML comments should be used to describe functions and methods. They can be made by putting three “/” before any declaration of code.
 - Descriptive names lessen the need for comments but any complex behavior must be commented and described.
 
-<p align="left">
-  <img src="media/images/uncompiled_code.png" alt="How to set up classes" height="50">
+<p align="middle">
+  <img src="media/images/uncompiled_code.png" alt="How to set up classes" width="500">
   <img src="media/images/commented_code.png" alt="How to set up classes" height="100">
 </p>
 
-## Unity 
-To make finding files easier, files are sorted by type and use in the Asset folder of the unity project. Images and Models contain files respective to their name like png, jpg, fbx. Scenes contain unity scene files. Scripts contain C# scripts and are further separated into more folders to keep scripts of similar use together.
-<p align= "middle">
+### Unity 
+
+To make finding files easier, files are sorted by type and used in the Asset folder of the unity project. Images and models contain files respective to their name like png, jpg, fbx. Scenes contain unity scene files. Scripts contain C# scripts and are further separated into more folders to keep scripts of similar use together.
+<p align="middle">
     <img src="media/images/unity_files.png" alt= "How to organize unity files" height= "80"> 
 </p>
 
-## Git/GitHub
-Comment and Describe on your commits. Title them the general change and describe what actually happened towards the change. This also apply to names and titles branches as well.
+### Git/GitHub
 
-<p align= "left">
-    <img src="media/images/branches.png" alt = "How to name branches" height = "250">
-    <img src="media/images/commit_comment.png" alt = "How to title and comment commit" height = "150"> 
+Comment and describe on your commits. Title them the general change and describe what actually happened towards the change. This also apply to names and titles branches as well.
+
+<p align="middle">
+    <img src="media/images/branches.png" alt="How to name branches" width="250" height="200">
+    <img src="media/images/commit_comment.png" alt="How to title and comment commit" width="300" height="200"> 
 </p>
-Pull Requests should be descriptive of the feature added of change made to the branch you are merging into. Large changes must be check by a GSP lead before going out.
 
-<p align= "left">
-    <img src="media/images/pull_requests.png" alt = "How to create a pull request" height = "80">
+Pull requests should be descriptive of the feature added or change made to the branch you are merging into. Large changes must be checked by a GSP lead before going out.
+
+<p align="middle">
+    <img src="media/images/pull_requests.png" alt="How to create a pull request" height="80">
 </p>
