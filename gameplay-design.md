@@ -33,364 +33,61 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, 
 - Grand prix
 - Time trial
 
-<h1>🏁 Level and Track Design</h1>
-<h2>Blender Measurements</h2>
-<ul>
-<li>
-<p><strong>Standard track width</strong>: 40m (unless intended otherwise)</p>
-</li>
-<li>
-<p><strong>Starting stretch</strong>: 45–60m to fit all karts and starting line</p>
-</li>
-<li>
-<p><strong>Buffer zone</strong>: 5–10m of rough terrain on either side</p>
-</li>
-</ul>
-<hr>
-<h2>⏱️ Completion Times</h2>
+## Level and Track Design
 
-Condition | Full Track | Per Lap
--- | -- | --
-Without items | 3–4 min | 60–80 sec
-With items | 2–3 min | 40–60 sec
+### Track Guidelines
 
+Requirements
 
-<hr>
-<h2>📏 General Rules</h2>
-<ul>
-<li>
-<p>Gravity always faces <strong>down</strong> — no vertical loops or extreme elevation shifts</p>
-</li>
-<li>
-<p>Turns must be completable <strong>without drifting</strong></p>
-</li>
-<li>
-<p><strong>Skips</strong> must be intentional to prevent missing checkpoints</p>
-</li>
-<li>
-<p>For <strong>branching paths</strong>, ensure player direction is clearly maintained after rejoining</p>
-</li>
-</ul>
-<p>Each track must include:</p>
-<ul>
-<li>
-<p>✅ 1 shortcut (tier 1 <strong>boost item</strong> required)</p>
-</li>
-<li>
-<p>✅ 1 shortcut (tier 1 <strong>offensive item</strong> required)</p>
-</li>
-<li>
-<p>✅ 1 alternative path (slightly slower, with a <strong>bonus incentive</strong>)</p>
-</li>
-<li>
-<p>❓ Optional: <strong>Golden brick spot</strong></p>
-</li>
-</ul>
-<hr>
-<h2>🧩 Difficulty Levels</h2>
-<h3>Beginner</h3>
-<ul>
-<li>
-<p>No prior experience required</p>
-</li>
-<li>
-<p>Minimize falls and sharp turns</p>
-</li>
-<li>
-<p>Smooth onboarding experience</p>
-</li>
-</ul>
-<h3>Intermediate</h3>
-<ul>
-<li>
-<p>Sharper turns and some falling hazards</p>
-</li>
-<li>
-<p>At least one obstacle</p>
-</li>
-</ul>
-<h3>Unique</h3>
-<ul>
-<li>
-<p>Not harder than intermediate</p>
-</li>
-<li>
-<p>Features <strong>distinct flow or structure</strong>, e.g. verticality or winding paths</p>
-</li>
-</ul>
-<h3>Difficult</h3>
-<ul>
-<li>
-<p>Challenging, sharp turns and regular obstacles</p>
-</li>
-<li>
-<p>Tests advanced player skill</p>
-</li>
-</ul>
-<hr>
-<h1>✅ Steps to Completion</h1>
-<h2>1. High Concept and Inspiration</h2>
-<p>Start by defining at least one of:</p>
-<ul>
-<li>
-<p>A <strong>general shape</strong> (e.g., a simple loop)</p>
-</li>
-<li>
-<p>A <strong>mechanic to highlight</strong> (e.g., spirals, speed bumps)</p>
-</li>
-<li>
-<p>A <strong>real-world location</strong> to adapt</p>
-</li>
-<li>
-<p>A <strong>theme</strong> (e.g., final exams)</p>
-</li>
-</ul>
-<p>Plan a <strong>difficulty level</strong>, knowing it can change later during testing.</p>
-<blockquote>
-<p>💡 A full cup should ideally contain <strong>one track of each difficulty</strong>.</p>
-</blockquote>
-<hr>
-<h2>2. Research</h2>
-<ul>
-<li>
-<p>Use real-world <strong>maps</strong> for real locations — find start/finish and route</p>
-</li>
-<li>
-<p>Analyze kart games:</p>
-<ul>
-<li>
-<p>Mario Kart</p>
-</li>
-<li>
-<p>LEGO Racers</p>
-</li>
-<li>
-<p>Crash Team Racing</p>
-</li>
-<li>
-<p>Sonic Racing series</p>
-</li>
-<li>
-<p>Nightmare Kart</p>
-</li>
-</ul>
-</li>
-<li>
-<p>Look for layout inspiration, shortcut placement, and flow patterns</p>
-</li>
-</ul>
-<hr>
-<h2>3. Level Sketching</h2>
-<ul>
-<li>
-<p>Use <strong>graph paper</strong> or a consistent measurement system</p>
-</li>
-<li>
-<p>Include <strong>top view</strong> (layout) and <strong>side view</strong> (verticality)</p>
-</li>
-<li>
-<p>Label:</p>
-<ul>
-<li>
-<p>Track direction</p>
-</li>
-<li>
-<p>Start/finish lines</p>
-</li>
-<li>
-<p>Features (with a <strong>legend</strong>)</p>
-</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h2>4. One-Pager</h2>
-<ul>
-<li>
-<p>Include:</p>
-<ul>
-<li>
-<p>Concept sketches</p>
-</li>
-<li>
-<p>Reference/mood images</p>
-</li>
-<li>
-<p>Track feel/theme/mechanics</p>
-</li>
-<li>
-<p>Intended difficulty level</p>
-</li>
-</ul>
-</li>
-</ul>
-<p>Examples:</p>
-<ul>
-<li>
-<p>Dorm Room: classic one-pager</p>
-</li>
-<li>
-<p>Golisano College: multi-slide layout for multi-level design</p>
-</li>
-<li>
-<p>RIT Outer Loop: moodboard with map</p>
-</li>
-</ul>
-<hr>
-<h2>5. Building in Blender</h2>
-<h3>Helpful Tutorials</h3>
-<ul>
-<li>
-<p><a href="https://chatgpt.com/?utm_source=google&amp;utm_medium=paidsearch_brand&amp;utm_campaign=DEPT_SEM_Google_Brand_Acquisition_NAMER_US_Consumer_CPA_BAU_Mix&amp;utm_term=chatgpt&amp;gad_source=1&amp;gad_campaignid=21714513245&amp;gbraid=0AAAAA-IW-UVAw6TIwXXcWV_pgI4VfiwS9&amp;gclid=CjwKCAjwvO7CBhAqEiwA9q2YJcioY1dcPZikCrJXZCmtTTzc7G_ClfEZkaFwZ2cgaOoU62ZvHBy30hoComIQAvD_BwE">Extruding along splines in Unity</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/?utm_source=google&amp;utm_medium=paidsearch_brand&amp;utm_campaign=DEPT_SEM_Google_Brand_Acquisition_NAMER_US_Consumer_CPA_BAU_Mix&amp;utm_term=chatgpt&amp;gad_source=1&amp;gad_campaignid=21714513245&amp;gbraid=0AAAAA-IW-UVAw6TIwXXcWV_pgI4VfiwS9&amp;gclid=CjwKCAjwvO7CBhAqEiwA9q2YJcioY1dcPZikCrJXZCmtTTzc7G_ClfEZkaFwZ2cgaOoU62ZvHBy30hoComIQAvD_BwE">Blender UV Unwrapping</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/?utm_source=google&amp;utm_medium=paidsearch_brand&amp;utm_campaign=DEPT_SEM_Google_Brand_Acquisition_NAMER_US_Consumer_CPA_BAU_Mix&amp;utm_term=chatgpt&amp;gad_source=1&amp;gad_campaignid=21714513245&amp;gbraid=0AAAAA-IW-UVAw6TIwXXcWV_pgI4VfiwS9&amp;gclid=CjwKCAjwvO7CBhAqEiwA9q2YJcioY1dcPZikCrJXZCmtTTzc7G_ClfEZkaFwZ2cgaOoU62ZvHBy30hoComIQAvD_BwE">Guard Rails Tutorial</a></p>
-</li>
-<li>
-<p><a href="https://chatgpt.com/?utm_source=google&amp;utm_medium=paidsearch_brand&amp;utm_campaign=DEPT_SEM_Google_Brand_Acquisition_NAMER_US_Consumer_CPA_BAU_Mix&amp;utm_term=chatgpt&amp;gad_source=1&amp;gad_campaignid=21714513245&amp;gbraid=0AAAAA-IW-UVAw6TIwXXcWV_pgI4VfiwS9&amp;gclid=CjwKCAjwvO7CBhAqEiwA9q2YJcioY1dcPZikCrJXZCmtTTzc7G_ClfEZkaFwZ2cgaOoU62ZvHBy30hoComIQAvD_BwE">Track Creation Tutorial</a></p>
-</li>
-</ul>
-<h3>Setup</h3>
-<ol>
-<li>
-<p>Create a <strong>Plane</strong> mesh</p>
-<ul>
-<li>
-<p>Resize to <strong>40m x 5m</strong> (Scale X = 20, Y = 2.5 if default size is 2m)</p>
-</li>
-</ul>
-</li>
-<li>
-<p>Enter Edit Mode → <strong>Loop Cut</strong> → Add 8 subdivisions</p>
-<ul>
-<li>
-<p>Prevents bumpy transitions during track elevation</p>
-</li>
-</ul>
-</li>
-<li>
-<p>Add a <strong>Path</strong> from the Curve menu</p>
-<ul>
-<li>
-<p>Set <strong>Twist Method</strong>: <code inline="">Z-UP</code> to avoid twisting</p>
-</li>
-</ul>
-</li>
-<li>
-<p>Add <strong>Modifiers</strong> to the plane:</p>
-<ul>
-<li>
-<p><code inline="">Array Modifier</code> → <strong>Enable Merge</strong></p>
-</li>
-<li>
-<p><code inline="">Curve Modifier</code> → Select your curve path</p>
-</li>
-</ul>
-</li>
-<li>
-<p>Extrude the path:</p>
-<ul>
-<li>
-<p>Edit the path with <code inline="">E</code> (extrude)</p>
-</li>
-<li>
-<p>Use <code inline="">G</code> to move path points</p>
-</li>
-</ul>
-</li>
-</ol>
-<hr>
-<h3>🔁 Best Practices for Curves</h3>
-<ul>
-<li>
-<p>Avoid hard transitions from straight to curve — add a control point</p>
-</li>
-<li>
-<p>Bank turns using <code inline="">Ctrl + T</code> (<strong>≤15°</strong>) toward the <strong>inside</strong> of the curve</p>
-</li>
-<li>
-<p>After tilting, <strong>raise</strong> points by ~1m if needed</p>
-</li>
-<li>
-<p>Fix intersecting geometry:</p>
-<ul>
-<li>
-<p>Enter Edit Mode → Select vertices → <code inline="">M</code> → Merge to Center</p>
-</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h2>6. Exporting to Unity</h2>
-<ul>
-<li>
-<p>Export as <code inline="">.FBX</code></p>
-</li>
-<li>
-<p>Import to Unity <strong>models folder</strong></p>
-</li>
-<li>
-<p>Delete extra <strong>camera/light</strong> objects from FBX (or remove in Blender)</p>
-</li>
-<li>
-<p>Avoid <strong>Blender Collections</strong> (Unity won't recognize them)</p>
-</li>
-<li>
-<p>Use <strong>Empty Objects</strong> as parents for organization</p>
-</li>
-</ul>
-<hr>
-<h2>7. Greyboxing</h2>
-<ul>
-<li>
-<p>Add key structures using basic geometry</p>
-</li>
-<li>
-<p>Ensure <strong>correct scale</strong> in Unity</p>
-</li>
-<li>
-<p>Apply <strong>dev textures</strong> (see below)</p>
-</li>
-</ul>
-<hr>
-<h2>8. Texturing</h2>
-<ul>
-<li>
-<p>Only apply final textures once the layout is finalized</p>
-</li>
-<li>
-<p>Use <strong>dev textures</strong> until then:</p>
-<ul>
-<li>
-<p>64x64px</p>
-</li>
-<li>
-<p>Descriptive text (e.g., “Road”, “Grass”)</p>
-</li>
-<li>
-<p>Simple design (solid background + centered label)</p>
-</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h2>🔁 Testing &amp; Iteration Loop</h2>
-<p>No level is ever <em>truly</em> finished — always iterate.</p>
-<ul>
-<li>
-<p>Test <strong>internally and externally</strong></p>
-</li>
-<li>
-<p>Track when changes no longer yield meaningful improvements</p>
-</li>
-</ul>
-<hr>
-</body>
-</html>
+Each track needs the following:
+- 1 shortcut only accessible via a tier one boost item
+- 1 shortcut only accessible via a tier one offensive item
+- 1 very minor and short alternative path
+   - path A is X seconds long (simpliest form is 1 second base) 
+   - path B is 2X seconds long (simpliest form is 2 seconds base) but includes an item pickup
+     - If you have no other place for your "golden brick" this is a good starting default spot.
 
+### Track Designs
+
+4 tracks
+- Quarter Mile Corridor
+- Outer Campus Loop
+- Golisano 2nd Floor
+- Mobius Brick Strip
+- SAU
+- Gracie’s woods (squirrels)
+- The SHED
+- Global Village
+- Red Barn
+- Dorms Dining and other dormside spaces
+- "Tiger Tunnels"
+  - Inspired by the tunnels under the dorms
+
+Have the level design team pitch ideas
+- Polisini center upper loop
+- Tunnels under the dorms
+
+Names of the cups?
+- Undergrad cup
+- grad cup
+- student cup
+- teacher cup
+- IGM cup
+- college cup
+
+### Track Roster
+
+Cup 1
+- Outer Loop
+- Inner Loop
+- Golisano
+- Rainbow Road
+
+Cup 2
+- ??? (Polisini Center Upper Loop)
+- ??? (Gracie's Woods - Winter Theme)
+- Dorm Room
+- ??? 
 
 ## Items and Power-Ups
 
@@ -707,212 +404,3 @@ Here again, we should probably change the silhouette.
 ## Secrets
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
-Here's your content converted into clean, structured **Markdown format** suitable for a **GitHub Wiki**:
-
----
-
-# 🏁 Track Standards
-
-## Blender Measurements
-
-* **Standard track width**: 40m (unless intended otherwise)
-* **Starting stretch**: 45–60m to fit all karts and starting line
-* **Buffer zone**: 5–10m of rough terrain on either side
-
----
-
-## ⏱️ Completion Times
-
-| Condition     | Full Track | Per Lap   |
-| ------------- | ---------- | --------- |
-| Without items | 3–4 min    | 60–80 sec |
-| With items    | 2–3 min    | 40–60 sec |
-
----
-
-## 📏 General Rules
-
-* Gravity always faces **down** — no vertical loops or extreme elevation shifts
-* Turns must be completable **without drifting**
-* **Skips** must be intentional to prevent missing checkpoints
-* For **branching paths**, ensure player direction is clearly maintained after rejoining
-
-Each track must include:
-
-* ✅ 1 shortcut (tier 1 **boost item** required)
-* ✅ 1 shortcut (tier 1 **offensive item** required)
-* ✅ 1 alternative path (slightly slower, with a **bonus incentive**)
-* ❓ Optional: **Golden brick spot**
-
----
-
-## 🧩 Difficulty Levels
-
-### Beginner
-
-* No prior experience required
-* Minimize falls and sharp turns
-* Smooth onboarding experience
-
-### Intermediate
-
-* Sharper turns and some falling hazards
-* At least one obstacle
-
-### Unique
-
-* Not harder than intermediate
-* Features **distinct flow or structure**, e.g. verticality or winding paths
-
-### Difficult
-
-* Challenging, sharp turns and regular obstacles
-* Tests advanced player skill
-
----
-
-# ✅ Steps to Completion
-
-## 1. High Concept and Inspiration
-
-Start by defining at least one of:
-
-* A **general shape** (e.g., a simple loop)
-* A **mechanic to highlight** (e.g., spirals, speed bumps)
-* A **real-world location** to adapt
-* A **theme** (e.g., final exams)
-
-Plan a **difficulty level**, knowing it can change later during testing.
-
-> 💡 A full cup should ideally contain **one track of each difficulty**.
-
----
-
-## 2. Research
-
-* Use real-world **maps** for real locations — find start/finish and route
-* Analyze kart games:
-
-  * Mario Kart
-  * LEGO Racers
-  * Crash Team Racing
-  * Sonic Racing series
-  * Nightmare Kart
-* Look for layout inspiration, shortcut placement, and flow patterns
-
----
-
-## 3. Level Sketching
-
-* Use **graph paper** or a consistent measurement system
-* Include **top view** (layout) and **side view** (verticality)
-* Label:
-
-  * Track direction
-  * Start/finish lines
-  * Features (with a **legend**)
-
----
-
-## 4. One-Pager
-
-* Include:
-
-  * Concept sketches
-  * Reference/mood images
-  * Track feel/theme/mechanics
-  * Intended difficulty level
-
-Examples:
-
-* Dorm Room: classic one-pager
-* Golisano College: multi-slide layout for multi-level design
-* RIT Outer Loop: moodboard with map
-
----
-
-## 5. Building in Blender
-
-### Helpful Tutorials
-
-* [[Extruding along splines in Unity](https://chatgpt.com/?utm_source=google&utm_medium=paidsearch_brand&utm_campaign=DEPT_SEM_Google_Brand_Acquisition_NAMER_US_Consumer_CPA_BAU_Mix&utm_term=chatgpt&gad_source=1&gad_campaignid=21714513245&gbraid=0AAAAA-IW-UVAw6TIwXXcWV_pgI4VfiwS9&gclid=CjwKCAjwvO7CBhAqEiwA9q2YJcioY1dcPZikCrJXZCmtTTzc7G_ClfEZkaFwZ2cgaOoU62ZvHBy30hoComIQAvD_BwE)]()
-* [[Blender UV Unwrapping](https://chatgpt.com/?utm_source=google&utm_medium=paidsearch_brand&utm_campaign=DEPT_SEM_Google_Brand_Acquisition_NAMER_US_Consumer_CPA_BAU_Mix&utm_term=chatgpt&gad_source=1&gad_campaignid=21714513245&gbraid=0AAAAA-IW-UVAw6TIwXXcWV_pgI4VfiwS9&gclid=CjwKCAjwvO7CBhAqEiwA9q2YJcioY1dcPZikCrJXZCmtTTzc7G_ClfEZkaFwZ2cgaOoU62ZvHBy30hoComIQAvD_BwE)]()
-* [[Guard Rails Tutorial](https://chatgpt.com/?utm_source=google&utm_medium=paidsearch_brand&utm_campaign=DEPT_SEM_Google_Brand_Acquisition_NAMER_US_Consumer_CPA_BAU_Mix&utm_term=chatgpt&gad_source=1&gad_campaignid=21714513245&gbraid=0AAAAA-IW-UVAw6TIwXXcWV_pgI4VfiwS9&gclid=CjwKCAjwvO7CBhAqEiwA9q2YJcioY1dcPZikCrJXZCmtTTzc7G_ClfEZkaFwZ2cgaOoU62ZvHBy30hoComIQAvD_BwE)]()
-* [[Track Creation Tutorial](https://chatgpt.com/?utm_source=google&utm_medium=paidsearch_brand&utm_campaign=DEPT_SEM_Google_Brand_Acquisition_NAMER_US_Consumer_CPA_BAU_Mix&utm_term=chatgpt&gad_source=1&gad_campaignid=21714513245&gbraid=0AAAAA-IW-UVAw6TIwXXcWV_pgI4VfiwS9&gclid=CjwKCAjwvO7CBhAqEiwA9q2YJcioY1dcPZikCrJXZCmtTTzc7G_ClfEZkaFwZ2cgaOoU62ZvHBy30hoComIQAvD_BwE)]()
-
-### Setup
-
-1. Create a **Plane** mesh
-
-   * Resize to **40m x 5m** (Scale X = 20, Y = 2.5 if default size is 2m)
-
-2. Enter Edit Mode → **Loop Cut** → Add 8 subdivisions
-
-   * Prevents bumpy transitions during track elevation
-
-3. Add a **Path** from the Curve menu
-
-   * Set **Twist Method**: `Z-UP` to avoid twisting
-
-4. Add **Modifiers** to the plane:
-
-   * `Array Modifier` → **Enable Merge**
-   * `Curve Modifier` → Select your curve path
-
-5. Extrude the path:
-
-   * Edit the path with `E` (extrude)
-   * Use `G` to move path points
-
----
-
-### 🔁 Best Practices for Curves
-
-* Avoid hard transitions from straight to curve — add a control point
-* Bank turns using `Ctrl + T` (**≤15°**) toward the **inside** of the curve
-* After tilting, **raise** points by \~1m if needed
-* Fix intersecting geometry:
-
-  * Enter Edit Mode → Select vertices → `M` → Merge to Center
-
----
-
-## 6. Exporting to Unity
-
-* Export as `.FBX`
-* Import to Unity **models folder**
-* Delete extra **camera/light** objects from FBX (or remove in Blender)
-* Avoid **Blender Collections** (Unity won't recognize them)
-* Use **Empty Objects** as parents for organization
-
----
-
-## 7. Greyboxing
-
-* Add key structures using basic geometry
-* Ensure **correct scale** in Unity
-* Apply **dev textures** (see below)
-
----
-
-## 8. Texturing
-
-* Only apply final textures once the layout is finalized
-* Use **dev textures** until then:
-
-  * 64x64px
-  * Descriptive text (e.g., “Road”, “Grass”)
-  * Simple design (solid background + centered label)
-
----
-
-## 🔁 Testing & Iteration Loop
-
-No level is ever *truly* finished — always iterate.
-
-* Test **internally and externally**
-* Track when changes no longer yield meaningful improvements
-
----
-
-Let me know if you’d like this exported as a `.md` file or organized into multiple GitHub wiki pages.
