@@ -35,59 +35,242 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, 
 
 ## Level and Track Design
 
-### Track Guidelines
+<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Track Standards"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
-Requirements
+[Track Standards](#heading=h.eloly1iqrcvm)
 
-Each track needs the following:
-- 1 shortcut only accessible via a tier one boost item
-- 1 shortcut only accessible via a tier one offensive item
-- 1 very minor and short alternative path
-   - path A is X seconds long (simpliest form is 1 second base) 
-   - path B is 2X seconds long (simpliest form is 2 seconds base) but includes an item pickup
-     - If you have no other place for your "golden brick" this is a good starting default spot.
 
-### Track Designs
 
-4 tracks
-- Quarter Mile Corridor
-- Outer Campus Loop
-- Golisano 2nd Floor
-- Mobius Brick Strip
-- SAU
-- Gracie’s woods (squirrels)
-- The SHED
-- Global Village
-- Red Barn
-- Dorms Dining and other dormside spaces
-- "Tiger Tunnels"
-  - Inspired by the tunnels under the dorms
+1. 
 
-Have the level design team pitch ideas
-- Polisini center upper loop
-- Tunnels under the dorms
+<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "High Concept/Inspiration"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
-Names of the cups?
-- Undergrad cup
-- grad cup
-- student cup
-- teacher cup
-- IGM cup
-- college cup
+[High Concept/Inspiration](#heading=h.cccqxpxcyvhh)
+2. 
 
-### Track Roster
+<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Research"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
-Cup 1
-- Outer Loop
-- Inner Loop
-- Golisano
-- Rainbow Road
+[Research](#heading=h.fgu12mi5j9w8)
+3. 
 
-Cup 2
-- ??? (Polisini Center Upper Loop)
-- ??? (Gracie's Woods - Winter Theme)
-- Dorm Room
-- ??? 
+<p id="gdcalert4" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Level Sketching"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert5">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+[Level Sketching](#heading=h.32vyuzcdxk6s)
+4. 
+
+<p id="gdcalert5" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "One-Pagers"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert6">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+[One-Pagers](#heading=h.45qjblibl1c9)
+5. 
+
+<p id="gdcalert6" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Building in Blender"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert7">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+[Building in Blender](#heading=h.4s2fyzulrsvr)
+6. 
+
+<p id="gdcalert7" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Exporting/Importing to Unity"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert8">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+[Exporting/Importing to Unity](#heading=h.k2htuxxf9gf)
+7. 
+
+<p id="gdcalert8" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Greyboxing"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert9">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+[Greyboxing](#heading=h.wdju9jyfj7i0)
+8. 
+
+<p id="gdcalert9" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Texturing"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert10">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+[Texturing](#heading=h.o6l8m170qtci)
+9. 
+
+<p id="gdcalert10" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Testing and Iteration Loop"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert11">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+[Testing and Iteration Loop](#heading=h.8bm7vscolpgy)
+
+
+#  Track Standards
+
+
+
+* Blender Measurements:
+    * Standard track width 40m unless when intended to be narrower or wider than normal
+    * Beginning stretch 45-60m long to fit all karts and starting line
+    * 5-10m of rough terrain on either side of the track.
+
+
+
+<p id="gdcalert11" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert12">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
+
+
+![alt_text](images/image1.png "image_tooltip")
+
+
+
+
+* Completion Times:
+    * Full track completion WITHOUT items should be 3-4 minutes
+        * 60-80 sec per lap
+    * Full track completion WITH items should be 2-3 minutes
+        * 40-60 secs per lap
+* General Rules:
+    * Gravity faces downwards so no vertical loops or sharp elevation changes
+    * Turns should be completable on the main track without the need to drift
+    * Skips should only be intentionally placed in order to avoid the possibility of missing checkpoint triggers
+    * In the case of branching paths, work to prevent players from going the wrong way after the paths re-merge.
+* Each track requires:
+    * 1 shortcut only accessible via a tier one boost item
+    * 1 shortcut only accessible via a tier one offensive item
+    * 1 short alternative path, may take slightly longer but contains a bonus as incentive
+        * Golden brick spot?
+* Difficulty Levels:
+    * Beginner: Someone who has not played the game before should be able to complete this track fairly easily. Minimize falls and sharp turns to ensure a smooth onboarding experience. This level of track should help a player learn the game.
+    * Intermediate: A step up from beginner. Turns can be sharper and falling may be more common. Some type of obstacle should be present.
+    * Unique: Not necessarily harder than an intermediate track, but has a different flow that pushes players to adept. Can include different levels of verticality or winding track layouts.
+    * Difficult: These tracks should push players close to their limits. Turns should be sharp, and obstacles and falls should be present throughout the track.
+
+
+# Steps to Completion
+
+
+## 1. High Concept and Inspiration
+
+
+
+* Start with a general idea of what the track should be. At MINIMUM this should be at least one of the below. For best results, fill out as many as possible.
+    * A general shape
+        * I.e. a simple loop
+    * A specific mechanic to highlight
+        *  I.e. speed bumps to show off suspension physics, spirals for drifting
+    * A location to adapt:
+        * I.e. Golisano Hall
+    * A general theme
+        * I.e. Final exams
+* Plan for a difficulty level to assign to each track. Read more about difficulty levels in Track Standards. A cup should ideally have one track of each difficulty.
+    * Note that this does not force the track to be of a given difficulty level. It may change later in the production process, especially during playtests.
+
+
+## 2. Research
+
+
+
+* For real locations, start by looking at maps of and around that location. Try and visualize where a racetrack might start, and how it laps back to that start. If there are any landmarks in that location, make sure they fall into this plan.
+* Look at maps for other kart racing games. They are generally tried and true, and may help to spark some inspiration for the track you are working on. You may be trying to figure out a problem that has already been solved.
+* Play a kart racing game! The best way to learn how to design tracks is to drive around some. Pay close attention to where you can find power-ups, shortcuts, and speed boosts.
+    * Mario Kart series
+    * LEGO Racers
+    * Crash Team Racing
+    * Sonic Series
+    * Nightmare Kart
+
+
+## 3. Level Sketching
+
+
+
+* Adhere to graph paper if available, otherwise follow a consistent measurement following the Track Standards.
+    * If using graph paper, mark the distance of any 
+* Top and side view minimum. The top view is important for the general layout of the track. The side view is important to help gauge verticality and general side profile.
+* Label the direction the track should follow as well as the start/finish line.
+* When adding track modifications, such as boost pads or ramps, use a legend to label the modifications.
+
+
+## 4. One-Pager
+
+
+
+* Add some sketches for the track and use reference mood images to specify certain aspects of the track
+* Give a brief description of the feel of the track, any themes involved, and specific mechanics in mind
+* Label an intended difficulty 
+* While the Dorm Room one-pager is the ideal layout, do not try to force your designs into that template. 
+    *  Multi-level tracks, such as Golisano College, can be put into a slideshow to give each level some space.
+    * The RIT Outer Loop track One-Pager is more of a moodboard with a map, which is also effective for communicating its intent given the amount of content.
+
+
+## 5. Building in Blender
+
+
+### Helpful Tutorials
+
+
+
+* [How to extrude a custom mesh along splines in Unity](https://medium.com/@lkuppers11/how-to-extrude-a-custom-mesh-along-splines-in-unity-833a97440c1b#b29e)
+* [Blender UV Unwrapping](https://www.youtube.com/watch?v=J7iZd6mv7VA)
+* [Tutorial for Guard Rails](https://docs.unity3d.com/Packages/com.unity.splines@2.6/manual/extrude-mesh.html)
+* [How to Create a Track Tutorial](https://youtu.be/P8g-LnM3KtY?si=12gQPEFqFfcn2Xxb) 
+
+
+### Getting Started
+
+
+
+1. Tracks are built in Blender using a plane with the Generate: Array and Deform: Path modifiers.
+    1. Since a plane is flat and only has 1 face, it is easier to start working with. When needing to connect different track pieces, there are only one set of vertices to connect. The track will be extruded later to have some depth.
+2. To get started, go to “Add”, “Mesh” and click “Plane”. The default size is fine, but the plane should be 40m in the X direction and 5m in the Y direction. 
+    2. If you kept the default size of 2m, change the X scale to be 20 and the Y scale to be 2.5m. This will make the plane 40x5m (2 * 20 = 40, 2 * 2.5 = 5).
+3. Select the plane and open edit mode. Use the Loop Cut tool to add 8 subdivisions to the plane, then return to object mode.
+    3. Adding the subdivisions is important for keeping the track smooth. Without subdivisions, lifting the track tends to make a very blocky shape that functions more like a ramp. This sends the kart into the air, preventing drifting or normal control. (INSERT IMAGE OF SUBDIVIDED PLANE NEXT TO ONE WITHOUT)
+4. Go to the add menu. Under “Curve”, select “Path”. 
+    4. Scaling the path is optional, it mostly just helps to see it better. If you choose to scale it, make you scale the Z-axis as well. Otherwise, the track will twist in on itself.
+5. Select the path and open its data panel. Change the twist method to be “Z-UP”.
+    5. This setting prevents the track from bending in unforeseen ways when it lifts off the base level.
+6. Open the modifiers menu on the plane. Click Add Modifier, and under Generate, click Array. CHECK THE MERGE CHECKBOX!!!!!!!
+    6. The Array modifier will duplicate the plan a specified number of times, to reach a specified distance, or to fit a curve. All of these options are viable. (Should we elaborate more on each one?)
+    7. Checking the Merge checkbox ensures that the track will be a single piece after applying this modifier later. Otherwise, you will have several identical pieces.
+7. Click Add Modifier again, and under Deform, click Curve. Place your curve into the Curve Object slot.
+    8. This modifier will bend your duplicated track segments into a desired shape.
+8. Finally, you are ready to start extruding your path into the desired shape. To make a new point, select the path, switch to Edit Mode, select the farthest end and click ‘E’. Drag this point to the desired location, click, and repeat until you have made your track. Tips and best practices on more specific elements will follow this section.
+    9. Lastly, any points in the path can be selected and moved with the ‘G’ key.
+
+
+### Making Curves: Best Practices
+
+
+
+* Do not make a path that goes directly from a straightaway into a curve. Always add another point just before the curve starts. This prevents the curve from inadvertently bending the straightaway segment.
+* Curves should be banked towards the inside. Select the points that make up the curve and use CTRL+T to tilt them. Do not tilt more than +/- 15 degrees to keep the curve easily traversable.
+    * Some curves will bank in the positive direction, others in the negative. This is because of how Blender handles geometry, the correct direction is towards the inside.
+    * After banking, the points that were tilted may need to be lifted upwards by a meter or so to stay level with its original position.
+* After merging, track pieces may intersect each other. The quickest fix is to enter edit mode, select vertices of intersecting faces, press ‘M’ to open merge options, and merge to center. This should smooth the track back out, and the vertices can always be manually adjusted.
+
+
+### Exporting/Importing to Unity
+
+
+
+* Exports as an FBX file, drag into models folder within the Unity project. Once dragged into the scene, the folder can be unpacked and the extra camera/light source within the fbx file must be removed in order for the scene to compile.
+    * The camera and light source can also be removed from the Blender scene before exporting.
+* If there are a lot of items to organize, do not use Blender’s Collection system, they will not be transferred . Instead, create empty objects to be the parents of the other objects. 
+
+
+## 6. Greyboxing
+
+
+
+* Add any notable structures as basic geometry to the track
+* Ensure measurements are appropriately scaled for unity in the tracks import settings
+* Apply dev textures to the road and applicable structures (see Texturing below)
+
+
+## 7. Texturing
+
+
+
+* Final texturing should only be done when you are 100% sure that no more changes will be made to the track or environment.
+* Until then, only use dev textures on all parts of the track.
+* Dev textures should follow the specifications of Content Team, typically 64px64p, with an associated name, such as road or grass.
+    * Dev textures can be as simple as a solid color background with centered text describing the material (ie. tan background with the word “Apartment”)
+
+
+## 8. Testing and Iteration Loop
+
+
+
+* A level is never truly “finished”, it can always be improved. However, there comes a point when the improvements are so minor, they are no longer worth the effort. The goal of a level designer is to reach that point. This happens by testing, both internally and externally. 
+
+
+### 
+
+<p id="gdcalert12" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "GSP’s Level Setup Documentation"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert13">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
 
 ## Items and Power-Ups
 
