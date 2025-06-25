@@ -33,17 +33,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, 
 - Grand prix
 - Time trial
 
-## Level and Track Design
-
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: undefined internal link (link text: "Track Standards"). Did you generate a TOC with blue links? </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><p>Here's your content converted into clean, structured <strong>Markdown format</strong> suitable for a <strong>GitHub Wiki</strong>:</p>
-<hr>
-<h1>🏁 Track Standards</h1>
+<h1>🏁 Level and Track Design</h1>
 <h2>Blender Measurements</h2>
 <ul>
 <li>
