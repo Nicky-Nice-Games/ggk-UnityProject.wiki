@@ -40,11 +40,14 @@ Additionally, Unity supports multiplayer, controller support, and data transfer,
 - Variable names must be in camelCase (no delimiter, first word in lowercase, subsequent words capitalized)
 - Properties and Methods must be in PascalCase (no delimiter, all words capitalized)
 
-<p align="middle">
-  <img src="media/images/naming_variable.png" alt="How to name variables" height="80">
-  <img src="media/images/naming_method.png" alt="How to name methods" height="80">
-</p>
+```C#
+  int myInt;
+  bool myBool;
+  float myFloat;
 
+  static void myMethod();
+  public int myInt {get; set;}
+```
 - Classes and Structs must be their own files (don’t have more than one class or struct defined in one file)
 
 <p align="middle">
@@ -55,14 +58,25 @@ Additionally, Unity supports multiplayer, controller support, and data transfer,
 - XML comments should be used to describe functions and methods. They can be made by putting three “/” before any declaration of code.
 - Descriptive names lessen the need for comments but any complex behavior must be commented and described.
 
-<p align="middle">
-  <img src="media/images/uncompiled_code.png" alt="How to set up classes" width="475" height="100">
-  <img src="media/images/commented_code.png" alt="How to set up classes" height="100">
-</p>
+```C#
+  //THIS CODE DOESN'T WORK
+  //public private string myInt(bool myBool)
+  //{return bool + 17.0f; }
+
+
+  ///<summary>
+  ///This is an XML comment! I can put down paramenters and return types
+  ///</summary>
+  /// <param name = "num1"></param> 
+  /// <param name = "num2"></param> 
+  /// <return> result of num1 * num2 </return>
+  public int multiply (int num1, int num2)
+```
 
 ### Unity 
 
 To make finding files easier, files are sorted by type and used in the Asset folder of the unity project. Images and models contain files respective to their name like png, jpg, fbx. Scenes contain unity scene files. Scripts contain C# scripts and are further separated into more folders to keep scripts of similar use together.
+
 <p align="middle">
     <img src="media/images/unity_files.png" alt= "How to organize unity files" height= "80"> 
 </p>
