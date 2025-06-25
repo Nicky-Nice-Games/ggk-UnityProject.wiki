@@ -399,7 +399,6 @@ With items | 2–3 min | 40–60 sec
 </li>
 </ul>
 <hr>
-<p>Let me know if you’d like this exported as a <code inline="">.md</code> file or organized into multiple GitHub wiki pages.</p></body></html><!--EndFragment-->
 </body>
 </html>
 
