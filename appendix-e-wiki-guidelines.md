@@ -49,7 +49,7 @@ Examples:
 - use "-" for spaces
 - save and use markdown
 - file extension for markdown is ".md"
-- if you make a new page, then please add it to "_Sidebar.md"
+- if you make a new page, then please add it to "_Sidebar.md" and "_Footer.md"
 
 Examples: 
 - "home.md"
