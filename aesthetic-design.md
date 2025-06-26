@@ -281,53 +281,51 @@ As previously mentioned, there’s a general idea for things to be a little crun
 Mario Kart 64 - Sound collection
 https://www.youtube.com/playlist?list=PLp_DT6KaWkXJxpV4EPvYpjTnro--kKjJq 
 
-**Content List (Current, will grow/shrink as ideas are narrowed)**
+**Content List**
 
-Sound Effects - 15
-* Menu Clicks - 3
-    * Low
-    * Medium
-    * High
-* Kart - 12
-    * Bumping into obstacles
-    * Accelerating
-    * Braking
-    * Honk
-    * Item Pickup
-    * Item Use
-    * Spin-Out
-    * KO
-    * Ground Sounds - 4
-        * Dirt
-        * Road
-        * Crunchy
-        * Rocky
+Completed Sounds:
 
-Music Tracks - 7
-* Main Menu Theme
-    * Character/Track Select Menu
-    * Map Theme (4 maps min) - 4
-        * Map 1
-        * Map 2
-        * Map 3
-        * Map 4
-    * Race results
+* SFX:
+    * Menu Clicks:
+        * Directions (up/down/left/right)
+        * Scroll/Clicks
+        * Select/Back
+    * Kart:
+        * Bumping into obstacles (7 variations)
+        * Accelerating/Engine
+        * Drifting
+        * Item Pickup
+        * Boost
+        * Hit/Spin-Out
 
-Stingers - 6
-* Selections (menu selects) - 4
-    * Play from menu
-    * Confirm Character Select
-    * Confirm Mode Select
-    * Confirm Map Select
-* Race Start Countdown
-* Lap made
+* Music Tracks:
+    * Main Menu Theme
+    * Map Themes (Dorm, Finals Brick Road)
+    * Race results (Win and Lose)
 
-Voice Lines - 24
-* For each character (6 characters min) - 4
-    * Item used
-    * Lap made
-    * Racer passed
-    * Get hit
+* Stingers:
+    * Map Intro
+    * Race Start Countdown
+    * Final Lap
+
+
+In Development:
+
+* SFX:
+    * Item Thrown/Used
+
+* Music:
+    * Map Themes (Outer Loop, Quarter Mile)
+
+* Stingers:
+    * Race complete
+
+* Voice Lines:
+    * For each character (6 characters min):
+        * Item used
+        * Lap made
+        * Racer passed
+        * Get hit
 
 ## Promotional 
 
