@@ -14,6 +14,9 @@
     - [Greyboxing](#7-greyboxing)
     - [Texturing](#8-texturing)
     - [Test and Iteration Loop](#9-test-and-iteration-loop)
+- [Tutorial Master List](#tutorial-master-list)
+    - [Blender Tutorials](#blender-tutorials)
+    - [Unity Tutorials](#unity-tutorials)
 
 
 # Track Design and Construction
@@ -24,6 +27,8 @@ This page documents the Level Design team's process and standards for building t
 - Standard track width of 40m unless when intended to be narrower or wider than normal.
 - Beginning stretch 45-60m long to fit all karts and starting line.
 - 5-10m of rough terrain on either side of the track.
+    - Mark the edges of the track with the red and white **Side Bump** model to denote where the track ends and rough terrain begins.
+        - More detailed instructions [Here](#placing-side-bumps).
 
 ### Track Guidelines
 Each track must contain the following:
@@ -110,6 +115,8 @@ Below are the steps to turn a racetrack from an idea into a usable game piece.
 7. Finally, you are ready to start extruding your path into the desired shape. To make a new point, select the path, switch to **Edit Mode**, select the farthest end and press the ‘E’ key. Drag this point to the desired location, click, and repeat until you have made your track. *Tips and best practices on more specific elements will follow this section!*
     - Lastly, any points in the path can be selected and moved with the ‘G’ key.
 
+**STOP AND READ THIS TIP**: If there are a lot of items in your Blender File to organize, do not use Blender’s Collection system. Collections will not be read by Unity, and your organization will be undone! Unity will sort all objects alphabetically. Instead, create empty objects to be the parents of any objects you want to be sorted. These empty objects will be recognized by Unity, and will keep your organizational structure intact.
+
 #### Making Curves: Best Practices
 - Do not make a path that goes directly from a straightaway into a curve. Always add another point just before the curve starts. This prevents the curve from inadvertently bending the straightaway segment.
 - Curves should be banked towards the inside. Select the points that make up the curve and use CTRL+T to tilt them. Do not tilt more than +/- 15 degrees to keep the curve easily traversable. (Note: 15 degrees if the old value. We will find a smaller one after 6/26 playtesting.)
@@ -122,16 +129,17 @@ Below are the steps to turn a racetrack from an idea into a usable game piece.
 
 ### 6: Export and Import into Unity
 #### Exporting from Blender
-- Exports as an FBX file, drag into models folder within the Unity project. Once dragged into the scene, the folder can be unpacked and the extra camera/light source within the FBX file must be removed in order for the scene to compile.
-    - The camera and light source can also be removed from the Blender scene before exporting.
-- If there are a lot of items to organize, do not use Blender’s Collection system, they will not be transferred . Instead, create empty objects to be the parents of the other objects. These empty objects will be recognized by Unity.
-- If there are objects you do not want to export, Blender has options to export a limited number of objects.
-    - Hide the objects you do not want to export and check the **Visible Objects** box in the export window.
-    - Select the objects you *DO* want to export, and select the **Selected Objects** box in the export window.
-    - Move the objects you want to export into a separate **Collection**, select the Collection object, and select **Active Collection**
-    in the export window.
-- In the Squadaloo tutorial, he recommends changing the scale of the export to 0.01. You can still do this, but Unity does this by default.
-In Unity, you will have to uncheck the box that says **"Convert to Scene Units"**.
+1. Select all track pieces in **Object Mode** and enter **Edit Mode**.
+2. In **Face Select Mode**, select all faces (shortcut 'A' key).
+3. **Extrude** the faces (shortcut 'E' key) downwards 0.25m-0.5m (i.e. -0.5m Z-axis).
+4. Select all faces again and open the **Normals** window (shortcut 'ALT + N') and select **Recalculate Outside**.
+    - This ensures that all faces point outwards. Otherwise, they will be invisible and not receive the proper collider in Unity.
+5. Return to **Object Mode**, *save the file*, go to File -> Export -> FBX, and follow the tips below.
+    - If there are objects you do not want to export, Blender has options to export a limited number of objects.
+        - Hide the objects you do not want to export and check the **Visible Objects** box in the export window.
+        - Select the objects you *DO* want to export, and select the **Selected Objects** box in the export window.
+        - Move the objects you want to export into a separate **Collection**, select the Collection object, and select **Active Collection** in the export window.
+    - In the [Squadaloo tutorial](https://www.youtube.com/watch?v=P8g-LnM3KtY), he recommends changing the scale of the export to 0.01. You can still do this, but Unity does this by default. In Unity, you will have to uncheck the box that says **"Convert to Scene Units"**.
 
 #### Import into Unity
 - Drag and drop the FBX file into the Unity project folder named **Tracks**.
@@ -143,10 +151,26 @@ In Unity, you will have to uncheck the box that says **"Convert to Scene Units"*
 ### 7: Greyboxing
 - Add any notable structures as basic geometry to the track
 - Ensure measurements are appropriately scaled for unity in the tracks import settings
-- Apply dev textures to the road and applicable structures (see Texturing below)
-
+- Apply dev textures to the road and applicable structures (see [Texturing](#8-texturing) below)
 
 - Greyboxing can be done in either Unity or Blender, whichever works best for you.
+
+#### Placing Side Bumps
+The red and white **Side Bumps** are used to mark where the main track ends and rough terrain begins. It is most efficient to place them in Unity using the following method, but they can be placed in Blender using the same method as building the track (via **Generate Array** and **Deform: Curve**).
+1. Ensure that the **Side Bump Prefab** is present in your version of Unity.
+    - If not, you should update your branch or grab it from the [Ritchie Art Repository](https://github.com/Nicky-Nice-Games/ritchie-art).
+2. Start by Building a Spline by following [This Tutorial](https://docs.unity3d.com/Packages/com.unity.splines@2.6/manual/create-a-spline.html).
+    - Tip: Do not try to get the **Spline Knots** placed exactly where you want them, the snapping is not precise enough for that. Start with the general shape and adjust them later.
+3. Add a **Spline Instantiate Component** to the spline. Under **Items to Instantiate**, click the '+' and put the **Side Bump Prefab** into the slot.
+    - For best practice, also set the percentage to '100', but since this is the only mesh, Unity will default to 100.
+4. Set the **Instantiate Method** to be **Spline Distance** and set the value to minimize overlap between the meshes.
+    - A larger distance value will increase the distance between meshes.
+5. For the current greybox version of the **Side Bump Prefab**, add a rotation offset of 45 degrees in the Y-axis.
+6. Add position offsets at your own discretion to help the side bumps along with the track.
+    - X-offset will move the bumps closer or farther from the track.
+    - Y-offset will move the bumps above or below the track.
+    - Z-offset will move the bumps further along the spline, helpful for getting pieces to line up properly.
+7. Last, add a **Mesh Collider Component** to the spline so the kart can interact with the side bumps.
 
 ### 8: Texturing
 - Final texturing should only be done when you are 100% sure that no more changes will be made to the track or environment.
@@ -157,3 +181,19 @@ In Unity, you will have to uncheck the box that says **"Convert to Scene Units"*
 ### 9: Test and Iteration Loop
 - A level is never truly “finished”, it can always be improved. However, there comes a point when the improvements are so minor, they are no longer worth the effort. The goal of a level designer is to reach that point. This happens by testing, both internally and externally.
 - For details on setting up the track to be playable, consult the GSP team's instructions [here](https://docs.google.com/document/d/1wQtXcFxN9XulKQ0ts0SHugmSvphuwU5Nuyoqr4L7RME/edit?tab=t.0#heading=h.xftmdwpqi7u1).
+
+
+## Tutorial Master List
+
+### Blender Tutorials
+[Building a Track in Blender Tutorial](https://www.youtube.com/watch?v=P8g-LnM3KtY) Thank you to Squadaloo for making this video!
+[UV Unwrapping in Blender 4.3](https://www.youtube.com/watch?v=J7iZd6mv7VA)
+[Fixing Blender "Slow Zoom"](https://www.youtube.com/watch?v=gmXEtKW5otQ&t=45s)
+
+### Unity Tutorials
+[Unity Draw Spline Tutorial](https://docs.unity3d.com/Packages/com.unity.splines@2.6/manual/create-a-spline.html)
+[Unity Convert Spline to Mesh]()
+[Unity Populate Models Along Spline](https://docs.unity3d.com/Packages/com.unity.splines@2.6/manual/instantiate-component.html)
+[GSP's Tutorial on Track Setup](https://docs.google.com/document/d/1wQtXcFxN9XulKQ0ts0SHugmSvphuwU5Nuyoqr4L7RME/edit?tab=t.0#heading=h.xftmdwpqi7u1)
+
+### Misc. Tutorials
