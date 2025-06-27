@@ -271,6 +271,9 @@ A quick summary of the design thinking behind the name:
 - Has 3 other jobs
 - Hanging on with "Monster Energy"
 
+**Racer Relationships:**
+- [Ollie, the Freshman Skater](#freshman-skater): Rueben is good friends with Ollie, the freshman skater. Rueben will often take "smoke" breaks in that tiny parking lot right outside the RITz. This is where he would often see Ollie "Poppin'" some sweet tricks on the board, or at least attempting to. After a while, Rueben introduced himself with a simple "sup" and instantly bonded with Ollie over their mutual feelings about how this little corner, this little space, where time stopped, where they both felt like gods, was truely theirs; it was truely "the spot".
+
 **Racer Bio:**
 
 Rueben Sanvichio is the epitome of the male "Adonis". He is suave. He is sexy. And just like the food he serves at his RITz dining job, he is muy caliente! (Watch out ladies.) Yet, Rueben is also the best bro you have ever had the pleasure of calling a true friend, as he will always help you with your homework and will always give you that lil extra scoop of food if you are cool, which we all know you are. ;) Rueben is always on time for all 3 of his jobs, after all, how else is he going to pay for his intense anime collection? He is always rocking out to the most vibin' music, so everyone always lets him "man" the playlist because he is truely "the man", "the myth", and "the legend". Most believe he is just naturally amazing, but we all know he is barely hanging on via ~~"Monster Energy"~~ I mean [**Ritchie's Eye-Of-The-Tiger** *ENERGY IN A CAN!* (Patent Pending) - IT MAKES YOU GO FAST! - Like OMG, this shit is fucking toxic. How did it get past the FDA? It makes you foam at the mouth. Seriously don't drink it! It has to be race car fuel or something. I swear to GIZMO](https://github.com/Nicky-Nice-Games/UnityProject/wiki/gameplay-design#boost-items).
