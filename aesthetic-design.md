@@ -145,7 +145,7 @@ This character is for development purposes. It helps programmers with sense of s
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
 
 **Racer Status:** 
-- Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
+- ![green](media/images/green_16x16.png) Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
 
 **Racer Category:** Average Student
 
@@ -187,7 +187,7 @@ Files lost to time? In the discord?
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
 
-**Racer Status:** Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
+**Racer Status:** ![green](media/images/green_16x16.png) Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
 
 **Racer Category:** Average Student
 
