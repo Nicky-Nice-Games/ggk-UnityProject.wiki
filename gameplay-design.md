@@ -369,6 +369,8 @@ Here again, we should probably change the silhouette.
 3. [Flying Rocket Boost](#flying-rocket-boost)
 4. [Warp Boost](#warp-boost)
 
+![Energy Drink Explosion!](media/images/gameplay-design/items/item_speed_tier_00_energy_drink.png)
+
 ##### Rocket Boost
 
 - acts like a mario kart mushroom
