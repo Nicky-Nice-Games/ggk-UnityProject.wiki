@@ -183,7 +183,7 @@ Files lost to time? In the discord?
 
 #### Sophmore Dining Worker
 
-![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+![sassy green man](media/images/aesthetic-design/characters/sophmore-dining-worker/character_icon_dining.png)
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
 
@@ -193,7 +193,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ul
 
 **Racer Name:** N/A
 
-**Racer Pronouns:** N/A
+**Racer Pronouns:** He/Him
 
 **Racer Size:** Medium
 
