@@ -7,7 +7,6 @@
 - [New to the project? Get Started!](#new-to-the-project-get-started)
 - [Leaving the project?](#leaving-the-project)
 - [Need to edit this wiki? Be sure to follow the guidelines!](#need-to-edit-this-wiki-be-sure-to-follow-the-guidelines)
-- [Change Log](#change-log)
 
 # Home
 
@@ -46,20 +45,3 @@ Are you leaving the project? While we are sad to see you go, please make sure yo
 ## Need to edit this wiki? Be sure to follow the guidelines!
 
 Need to edit this wiki? Be sure to follow the guidelines. Check out our Wiki Guidelines page here: [Wiki Guidelines](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-e-wiki-guidelines)
-
-## Change Log
-
-- 06/23/2025
-Adding coding standard section in the technical architecture.
-- 06/18/2025
-Finished adding all team member images and info on the Appendix A page
-- 06/16/2025
-Reorganized all of the pages to include a "Contents" section with anchor links to headers and continued to add more images and info for team members on newly added Appendix A page. Additionally, added a "How to Play" section to Home, detailing how to download and play the current build of the game
-- 06/12/2025
-Continued to add more images and info for team members on Home page
-- 06/11/2025
-Began adding images of team members and continued to add more team members' info as they were provided on Home page 
-- 06/10/2025
-Began adding all currently filled out team members' info to Home page 
-- 06/05/2025
-Began adding the Design Doc to the GitHub Wiki, pages worked on specifically are Home, Summary, Research, Arcade Cabinet, Production, and Aesthetic Design.
