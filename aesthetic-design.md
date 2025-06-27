@@ -205,7 +205,7 @@ As can be seen below in our balanced scale of the core four:
 
 |||||||
 |-|:-:|:-:|:-:|:-:|-|
-||Emma|Ollie|Reuben|Kai||
+||Emma|Ollie|Kai|Reuben||
 ||0|3.5|6.5|10||
 
 Rueben's name has also been taken into consideration.
