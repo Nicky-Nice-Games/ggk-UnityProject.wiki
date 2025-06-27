@@ -183,7 +183,7 @@ Files lost to time? In the discord?
 
 #### Sophmore Dining Worker
 
-![sassy green man](media/images/aesthetic-design/characters/sophmore-dining-worker/character_icon_dining.png)
+![dining](media/images/aesthetic-design/characters/sophmore-dining-worker/character_icon_dining.png)
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
 
@@ -213,7 +213,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ul
 
 Files lost to time? In the discord? 
 
-![dining level 2](media/images/aesthetic-design/characters/sophmore-dining-worker/dining_concept_level_01_a.png)
+![dining level 1](media/images/aesthetic-design/characters/sophmore-dining-worker/dining_concept_level_01_a.png)
 
 **Level 2 Concepts:**
 
