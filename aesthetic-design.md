@@ -326,6 +326,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ul
 
 **Racer Highlights:** N/A
 
+**Racer Relationships:**
+- character 1: Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+- character 2: Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+- character 3: Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+
 **Racer Bio:** N/A
 
 **Level 1 Concepts:**
