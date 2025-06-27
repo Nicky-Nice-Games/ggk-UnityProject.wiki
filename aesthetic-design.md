@@ -130,6 +130,8 @@ Secret Roster
 
 ![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
 
+**Design Thinking/Racer Reasoning/Why they have a place in our game:**
+
 This character is for development purposes. It helps programmers with sense of scale or templating and protyping features. This is a typical placeholder model in most game engines and projects. We take inspiration from the source engine's "Green Man" aka "Player Start".
 
 **Racer Status:** Green Light - Currently move forward and continue development. Probability of being in game: HIGH. - BUT AS A DEV TEST - NOT FOR FINAL ROSTER
@@ -141,6 +143,8 @@ This character is for development purposes. It helps programmers with sense of s
 #### Freshman Skater
 
 ![Freshman Skater](media/images/aesthetic-design/characters/freshman-skater/character_icon_skater.png)
+
+**Design Thinking/Racer Reasoning/Why they have a place in our game:** 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
 
@@ -184,6 +188,8 @@ Files lost to time? In the discord?
 #### Sophmore Dining Worker
 
 ![dining](media/images/aesthetic-design/characters/sophmore-dining-worker/character_icon_dining.png)
+
+**Design Thinking/Racer Reasoning/Why they have a place in our game:** 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
 
@@ -230,6 +236,7 @@ Files lost to time? In the discord?
 ![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
 
 **Design Thinking/Racer Reasoning/Why they have a place in our game:** 
+
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
 
 **Racer Status:** 
