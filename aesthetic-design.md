@@ -66,9 +66,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, 
 These are potential characters for GGK. 
 - Organised by alphabetical.
 - Status
-  - Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
-  - Yellow Light - Currently on pause. Probability of being in game: MEDIUM.
-  - Red Light - Do not move forward forward and nor continue development at this time. Probability of being in game: LOW.
+  - ![green](media/images/green_16x16.png) Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
+  - ![yellow](media/images/yellow_16x16.png) Yellow Light - Currently on pause. Probability of being in game: MEDIUM.
+  - ![red](media/images/red_16x16.png) Red Light - Do not move forward forward and nor continue development at this time. Probability of being in game: LOW.
 
 | Character                                                 | Status |
 | --------------------------------------------------------- | -------|
