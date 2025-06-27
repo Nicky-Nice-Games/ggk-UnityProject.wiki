@@ -108,7 +108,7 @@ These are potential characters for GGK.
 | Shorts Dude                                               | ![red](media/images/red_16x16.png) Red          |
 | Senior Senior                                             | ![red](media/images/red_16x16.png) Red          |
 | Sleepy Senior                                             | ![red](media/images/red_16x16.png) Red          |
-| [Sophmore Dining Worker](#sophmore-dining-worker)         | ![green](media/images/green_16x16.png) Green    |
+| [Sophomore Dining Worker (Reuben Sanvichio)](#sophomore-dining-worker-reuben-sanvichio)         | ![green](media/images/green_16x16.png) Green    |
 | Sten                                                      | ![yellow](media/images/yellow_16x16.png) Yellow |
 | Studio Art                                                | ![red](media/images/red_16x16.png) Red          |
 | Stylish Sophie                                            | ![red](media/images/red_16x16.png) Red          |
@@ -185,19 +185,75 @@ Files lost to time? In the discord?
 
 ***
 
-#### Sophmore Dining Worker
+#### Sophomore Dining Worker (Reuben Sanvichio)
 
-![dining](media/images/aesthetic-design/characters/sophmore-dining-worker/character_icon_dining.png)
+![dining](media/images/aesthetic-design/characters/sophomore-dining-worker/character_icon_dining.png)
 
 **Design Thinking/Racer Reasoning/Why they have a place in our game:** 
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
+This character helps us with our first category of characters, which is the "average student", yet going even further into a sub category of "average student" called "the core four". In this category, we try to cover our bases by having a diversified cast that can represent all of our friends in the RIT community before accidentally doubling down on multiple characters with overlapping representation. Reuben Sanvichio, the Sophomore Dining Worker, is in our "core four", which includes: [Freshman Skater](#freshman-skater), [Reuben Sanvichio (the Sophomore Dining Worker)](#freshman-skater), [Freshman Skater](#freshman-skater), and [Freshman Skater](#freshman-skater).
+
+With Reuben Sanvichio, the Sophomore Dining Worker, we try to cover our friends who are not quite directly on the equator, but close to it. These RIT students have tan complexion and may come from cultural descendants such as Israel, Italy, Spain, Mexico, Puerto Rico, South America, the Philippines, and other Pacific Islands.
+
+If gender is a spectrum, with 0 being extreme female and 10 being extreme male from our character guidelines, then we place Reuben on the extreme male side. We give him a rating of 10. He is exploding with testosterone. The extreme male stereotype. He fills the balance of diversity in our core four by being on the far right 25% of our diversity representation, owning the space from 7-10 if the core four were are only characters in our game. This is balanced nicely with the other three in the core four. As Emma, the OL, has a value of 0 extreme female. [Ollie, the Freshman Skater](#freshman-skater), has a value of 3.5 with She/Them pronouns, and Kai the Hockey Senior has a value of 6.5 using They/Them pronouns. So overall, we have a good balanced representation of our student populations covering two extremes and two middle areas slightly off from the direct midpoint by 1.5 in both directions with our other two characters.
+
+As can be seen below in our balanced scale of the core four:
+
+**Core Four Gender Spectrum Diversity Chart**
+
+|||||||
+|-|:-:|:-:|:-:|:-:|-|
+||Emma|Ollie|Reuben|Kai||
+||0|3.5|6.5|10||
+
+Rueben's name has also been taken into consideration.
+
+The name Reuben finds its roots in Hebrew and holds a significant meaning of Behold, a Son. This name has historical origins dating back to ancient times and has found relevance throughout various cultures and regions. In biblical context, Reuben is characterized as the firstborn son of Jacob and Leah, appearing in the Book of Genesis. The name portrays a sense of pride and hope, as it signifies the joy that comes with the birth of a son.
+
+Throughout history, the name Reuben has been embraced by diverse cultures and has continued to maintain its significance. In various societies, it represents a symbol of masculinity and strength, honoring the tradition of the firstborn son. The name Reuben has transitioned through generations and geographical locations, captivating individuals with its deep-rooted meaning.
+
+In modern-day usage, the name Reuben continues to be popular, albeit not as commonly as some other names. It is often chosen by parents who appreciate the rich cultural heritage and biblical association of the name. Although not as ubiquitous as names like John or Michael, Reuben enjoys a loyal following among those seeking a unique and meaningful name for their child. The name Reuben stands as a testament to the enduring power of ancient Hebrew origins and continues to evoke a sense of pride and honor for those who bear it.
+
+Because of its Hebrew origins, we also hope that Rueben could have some cultural background from Israel or with Jewish traditions. 
+
+With Rueben's last name, we hope to add in lots of vowels as are common in many latino esq names. 
+
+Finally we considered puns and comedy. With a name like "Rueben Sanvichio", with relation to the classic [Reuben sandwich](https://en.wikipedia.org/wiki/Reuben_sandwich), how can they not end up working as an RIT dining worker? 
+
+It also helps tie into RIT deep knowledge as a variation of the classic [Reuben sandwich](https://en.wikipedia.org/wiki/Reuben_sandwich) is former RIT [President Munson](https://en.wikipedia.org/wiki/David_C._Munson)'s favorite sandwhich, [The Munson](https://www.rit.edu/news/move-over-reuben-here-comes-munson), is his personal take on the Rueben, which was often featured as a special of the day at the [RITz Sports Cafe](https://www.rit.edu/dining/location/ritz), which is where Reuben Sanvichio, the Sophomore Dining Worker, works tirelessly every Tuesday and Thursday night. 
+
+![The Munson](media/images/aesthetic-design/characters/sophomore-dining-worker/the-munson.jpg)
+
+> RITZ is the ultimate fan hub for celebrating your Tiger spirit—no game needed, just bring your Tiger pride! Grab a hold of our famous specials like The Munson sandwich, named after our president, or the pasta bake. Our in-house tiger sauce is perfect on a panini. We also serve grill sandwiches, subs, pizza, and grab-and-go items.  
+
+A quick summary of the design thinking behind the name:
+- Rueben
+  - Hebrew meaning of "behold a son"
+    - plays into our "he/him", mega male vibes
+  - like the sandwich
+    - he works in dining
+    - food
+    - RIT
+      - former President Munson loves the Rueben and has a personal variation on it called "The Munson" which is often featured at the RITz (where we like to think our character works)
+- Sanvichio
+  - lots of vowels
+    - San
+    - vi
+    - chi
+    - o
+  - sounds Latin, Mediterranean, etc, etc
+    - where we hope to believe our character might have cultural descent via our representation
+  - sounds like a sandwich
+    - again, food and puns
+
+
+> **Side Note:** *This information above (along side a character art study) should be used to build the "level 02 concept of this character.*
 
 **Racer Status:** ![green](media/images/green_16x16.png) Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
 
-**Racer Category:** Average Student
+**Racer Category:** Average Student - Sub Category: Core Four
 
-**Racer Name:** N/A
+**Racer Name:** Reuben Sanvichio
 
 **Racer Pronouns:** He/Him
 
@@ -219,15 +275,15 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ul
 
 Files lost to time? In the discord? 
 
-![dining level 1](media/images/aesthetic-design/characters/sophmore-dining-worker/dining_concept_level_01_a.png)
+![dining level 1](media/images/aesthetic-design/characters/sophomore-dining-worker/dining_concept_level_01_a.png)
 
 **Level 2 Concepts:**
 
-![dining level 2](media/images/aesthetic-design/characters/sophmore-dining-worker/dining_concept_level_02.png)
+![dining level 2](media/images/aesthetic-design/characters/sophomore-dining-worker/dining_concept_level_02.png)
 
 **Level 3 Concepts:**
 
-![dining level 3](media/images/aesthetic-design/characters/sophmore-dining-worker/dining_concept_level_03.png)
+![dining level 3](media/images/aesthetic-design/characters/sophomore-dining-worker/dining_concept_level_03.png)
 
 ***
 
