@@ -88,7 +88,7 @@ These are potential characters for GGK.
 | Engineer                                                  | ![red](media/images/red_16x16.png) Red          |
 | Forgotten Cut Freshie                                     | ![red](media/images/red_16x16.png) Red          |
 | Freddie Freshman                                          | ![red](media/images/red_16x16.png) Red          |
-| Freshman Skater                                           | ![green](media/images/green_16x16.png) Green    |
+| [Freshman Skater](#freshman-skater)                                           | ![green](media/images/green_16x16.png) Green    |
 | Freshie Jones                                             | ![red](media/images/red_16x16.png) Red          |
 | Frozen Freshman                                           | ![red](media/images/red_16x16.png) Red          |
 | Glitchie                                                  | ![green](media/images/green_16x16.png) Green    |
@@ -135,6 +135,49 @@ This character is for development purposes. It helps programmers with sense of s
 **Racer Status:** Green Light - Currently move forward and continue development. Probability of being in game: HIGH. - BUT AS A DEV TEST - NOT FOR FINAL ROSTER
 
 **Racer Category:** Developer
+
+***
+
+#### Freshman Skater
+
+![Freshman Skater](media/images/aesthetic-design/characters/freshman-skater/character_icon_skater.png)
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
+
+**Racer Status:** 
+- Green Light - Currently move forward and continue development. Probability of being in game: HIGH.
+
+**Racer Category:** Average Student
+
+**Racer Name:** Lorem
+
+**Racer Pronouns:** She/They
+
+**Racer Size:** Medium
+
+**Racer Accessory:** Catergory: Headpiece - Beanie
+
+**Racer Highlights:**
+- Knows a spot
+- Speed Demon
+- Has never broken a bone
+- Baggy clothes
+- Eats hot food to "prove a point"
+- "C's get degrees" (Mantra)
+
+**Racer Bio:** N/A
+
+**Level 1 Concepts:**
+
+Files lost to time? In the discord? 
+
+**Level 2 Concepts:**
+
+![skater level 2](media/images/aesthetic-design/characters/freshman-skater/skater_concept_level_02.png)
+
+**Level 3 Concepts:**
+
+![skater level 3](media/images/aesthetic-design/characters/freshman-skater/skater_concept_level_03.png)
 
 ***
 
