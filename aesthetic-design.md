@@ -2,6 +2,12 @@
 
 - [Theming](#theming)
 - [Look and Feel](#look-and-feel)
+  - [Hex Codes](#hex-codes)
+    - [Condensed Palette](#condensed-palette)
+    - [Skin Tone Palette](#skin-tone-palette)
+    - [Greyscale Palette](#greyscale-palette)
+    - [Neutral Palette](#neutral-palette)
+    - [Full Palette](#full-palette)
 - [Narrative](#narrative)
 - [Characters](#characters)
   - [Character Moodboards](#character-moodboards)
@@ -32,12 +38,65 @@ The game captures a playful, nostalgic atmosphere through a low-poly visual styl
 
 ![gameplay moodboard](media/images/moodboard_gameplay_01.png)
 
-The primary (or “condensed”) color palette consists mostly of warm colors to match RIT’s overall branding and to contrast with many other kart racing games that rely on blue or cyan. Yellow and green are used as secondary or accent colors to be used sparingly. The full color palette is vibrant and saturated with most colors having a skewed hue (e.g. the base “green” leans a bit toward cyan, “blue” leans toward purple). Brightness variations of the full color palette for highlights and shading are allowed as long as the hue is kept consistent with the base color; this is up to the artist’s discretion.
-
-<img src="media/images/color_palette.png">
-
+The primary (or “condensed”) color palette consists mostly of warm colors to match RIT’s overall branding and to contrast with many other kart racing games that rely on blue or cyan. Yellow and green are used as secondary or accent colors to be used sparingly. The full color palette is vibrant and saturated with most colors having a skewed hue (e.g. the base “green” leans a bit toward cyan, “blue” leans toward purple). All colors within the condensed palette are also in the full palette; the full palette is meant to give a wider selection of colors, although used sparingly. Brightness variations of the full color palette for highlights and shading are allowed as long as the hue is kept consistent with the base color; this is up to the artist’s discretion. Skin tone colors are allowed to be used beyond skin tones as long as they do not blend into a character’s skin tone (i.e. coloring a character’s hair a similar color to their skin).
 
 The UI is clean and similarly inspired by retro racing games and draws the eye toward the center (where the racer is located). Most UI elements and menus should use the condensed palette with red and orange being the main colors. UI should also use the greyscale palette as opposed to the neutral palette, which is reserved for the characters.
+
+### Hex Codes
+
+#### Condensed Palette
+
+* Maroon: 881A2E
+* Red: DC3F2B
+* Orange: F77128
+* Yellow: EAF03A
+* Green: 1FDB6A
+
+#### Skin Tone Palette
+
+* Skin Tone 1: F9DAC9 (Lightest)
+* Skin Tone 2: F8C3A6
+* Skin Tone 3: E59E6F
+* Skin Tone 4: AF6533
+* Skin Tone 5: 844C29
+* Skin Tone 6: 5D3421
+* Skin Tone 7: 3C1E14 (Darkest)
+
+#### Greyscale Palette
+
+* White: FFFFFF (Lightest)
+* Light Grey 1: E6E6E6
+* Light Grey 2: CCCCCC
+* Grey: A3A3A3
+* Dark Grey 1: 737373
+* Dark Grey 2: 474747
+* Black: 000000 (Darkest)
+
+#### Neutral Palette
+
+* Off-white: FFFBEE
+* Off-grey: 93959D
+* Off-black: 19121F
+* Beige: DDAE6D
+* Brown: 926C46
+
+#### Full Palette
+
+* Maroon: 881A2E
+* Red: DC3F2B
+* Orange: F77128
+* Gold: FFBA2F
+* Yellow: EAF03A
+* Yellow-green: B2F300
+* Green: 1FDB6A
+* Cyan: 21E7E7
+* Light blue: 17A6D5
+* Blue: 0077D1
+* Indigo: 393492
+* Purple: 8338B1
+* Magenta: E23686
+
+<br><img src="media/images/color_palette.png">
 
 ## Narrative 
 
