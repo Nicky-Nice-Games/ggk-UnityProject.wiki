@@ -13,7 +13,7 @@ The interface is designed to be intuitive and thematically consistent with our i
 
 ## Hardware
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+For the steering wheel and pedal controllers, we decided to use the Logitech G920 set over custom-built controllers. For both durability and performance reasons. 
 
 Hardware Ideas:
 - Swipe your ID to log in? High scores
