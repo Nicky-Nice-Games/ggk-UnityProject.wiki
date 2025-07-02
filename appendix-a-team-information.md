@@ -26,7 +26,7 @@ The advisory team consists of:
 
 *Creative Director*
 
-![Nick Buonarota](media/images/team/advisory-team/nick_buonarota.png)
+<img src="media/images/team/advisory-team/nick_buonarota.png" alt="Nick Buonarota" width="150">
 
 I am an instructor at RIT. I teach classes related to games and new media. I have interests in areas of level and mission design, hardware and alternative controllers, and production. Some of my hobbies include going to the gym, driving fast cars, and playing tabletop war games.
 
