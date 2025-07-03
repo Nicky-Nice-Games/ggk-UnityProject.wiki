@@ -39,7 +39,9 @@ But for quick reference us the [Markdown Cheat Sheet](https://www.markdownguide.
 - only "H2"s and "H3"s are allowed in the "[Page Title] Contents"
 - if a H4 is on a page we do not display it in the "[Page Title] Contents"
 - if you deem necessary, then when your H3 starts you can put a sub contents list of all our H4s for ease of sub navigation
-  - examples of this can be found on the "[offense items](https://github.com/Nicky-Nice-Games/UnityProject/wiki/gameplay-design#offense-items)" section of the [gameplay design page](https://github.com/Nicky-Nice-Games/UnityProject/wiki/gameplay-design). (in this case the example is a H4 and H5s)
+  - use an ordered list if you do this.
+  - an example of this can be found on the "[Color Palette](https://github.com/Nicky-Nice-Games/UnityProject/wiki/aesthetic-design#color-palette)" section of the [aesthetic design page](https://github.com/Nicky-Nice-Games/UnityProject/wiki/aesthetic-design).
+  - another example of this can be found on the "[offense items](https://github.com/Nicky-Nice-Games/UnityProject/wiki/gameplay-design#offense-items)" section of the [gameplay design page](https://github.com/Nicky-Nice-Games/UnityProject/wiki/gameplay-design). (in this case the example is a H4 and H5s)
 
 ## Making and naming folders
 

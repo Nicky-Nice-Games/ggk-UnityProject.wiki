@@ -2,12 +2,7 @@
 
 - [Theming](#theming)
 - [Look and Feel](#look-and-feel)
-  - [Hex Codes](#hex-codes)
-    - [Condensed Palette](#condensed-palette)
-    - [Skin Tone Palette](#skin-tone-palette)
-    - [Greyscale Palette](#greyscale-palette)
-    - [Neutral Palette](#neutral-palette)
-    - [Full Palette](#full-palette)
+  - [Color Palette](#color-palette)
 - [Narrative](#narrative)
 - [Characters](#characters)
   - [Character Moodboards](#character-moodboards)
@@ -40,9 +35,15 @@ The game captures a playful, nostalgic atmosphere through a low-poly visual styl
 
 ### Color Palette
 
-![color palette](media/images/color_palette.png)
+1. [Color Palette Reference](#color-palette-reference)
+2. [Color Palette Design Thinking](#color-palette-design-thinking)
+3. [Color Palette Usage Guidelines](#color-palette-usage-guidelines)
+4. [UI Palette Guidelines](#ui-palette-guidelines)
+4. [Hex Codes](#hex-codes)
 
 #### Color Palette Reference
+
+![color palette](media/images/color_palette.png)
 
 | Row | Description |
 | - | ------- |
