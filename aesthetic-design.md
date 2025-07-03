@@ -38,13 +38,57 @@ The game captures a playful, nostalgic atmosphere through a low-poly visual styl
 
 ![gameplay moodboard](media/images/moodboard_gameplay_01.png)
 
+### Color Palette
+
+![color palette](media/images/color_palette.png)
+
+#### Color Palette Reference
+
+| Row | Description |
+| - | ------- |
+| 1 | Condensed Palette                    |
+| 2 | Skin Tone Palette                    |
+| 3 | Greyscale Palette                    |
+| 4 | Neutral Palette and Jamster Skintone |
+| 5 and 6 | Full Palette                   |
+
+#### Color Palette Design Thinking
+
 The primary (or “condensed”) color palette consists mostly of warm colors to match RIT’s overall branding and to contrast with many other kart racing games that rely on blue or cyan. Yellow and green are used as secondary or accent colors to be used sparingly. The full color palette is vibrant and saturated with most colors having a skewed hue (e.g. the base “green” leans a bit toward cyan, “blue” leans toward purple). All colors within the condensed palette are also in the full palette; the full palette is meant to give a wider selection of colors, although used sparingly. Brightness variations of the full color palette for highlights and shading are allowed as long as the hue is kept consistent with the base color; this is up to the artist’s discretion. Skin tone colors are allowed to be used beyond skin tones as long as they do not blend into a character’s skin tone (i.e. coloring a character’s hair a similar color to their skin).
+
+#### Color Palette Usage Guidelines
+
+If you have no idea where to start, then this is a good guideline to start with:
+
+- When creating a new "thing" 
+  - start with the "Condensed Palette"
+  - pick one of the first 3 colors. (Maroon, Red, or Orange)
+    - this is your things main "theme"
+    - this should be 60% of your thing
+  - pick a secondary (Yellow or Green)
+    - this is your "highlight"
+    - this should be 30% of your thing
+  - pick a tertiary from either the Greyscale Palette or the Full Palette 
+    - this is your "panel line"
+    - this should be 10% of your thing
+
+#### UI Palette Guidelines
 
 The UI is clean and similarly inspired by retro racing games and draws the eye toward the center (where the racer is located). Most UI elements and menus should use the condensed palette with red and orange being the main colors. UI should also use the greyscale palette as opposed to the neutral palette, which is reserved for the characters.
 
-### Hex Codes
+> Question for Josh later: 
+> - right now its 7x6 ... 8x8 ? better memory in ram
+> - store this file in the engine
+>   - engineering can grab it when they need to programatically shade and color things in the game. IE a font, menu item, highlight shader, etc etc
 
-#### Condensed Palette
+#### Hex Codes
+
+If you need, here we list out the hex code values for the palette.
+
+> Question for Josh later: 
+> - maybe we should also link to coloors for the supporting features for non content teams
+
+##### Condensed Palette
 
 * Maroon: 881A2E
 * Red: DC3F2B
@@ -52,7 +96,7 @@ The UI is clean and similarly inspired by retro racing games and draws the eye t
 * Yellow: EAF03A
 * Green: 1FDB6A
 
-#### Skin Tone Palette
+##### Skin Tone Palette
 
 * Skin Tone 1: F9DAC9 (Lightest)
 * Skin Tone 2: F8C3A6
@@ -62,7 +106,7 @@ The UI is clean and similarly inspired by retro racing games and draws the eye t
 * Skin Tone 6: 5D3421
 * Skin Tone 7: 3C1E14 (Darkest)
 
-#### Greyscale Palette
+##### Greyscale Palette
 
 * White: FFFFFF (Lightest)
 * Light Grey 1: E6E6E6
@@ -72,7 +116,7 @@ The UI is clean and similarly inspired by retro racing games and draws the eye t
 * Dark Grey 2: 474747
 * Black: 000000 (Darkest)
 
-#### Neutral Palette
+##### Neutral Palette
 
 * Off-white: FFFBEE
 * Off-grey: 93959D
@@ -80,7 +124,7 @@ The UI is clean and similarly inspired by retro racing games and draws the eye t
 * Beige: DDAE6D
 * Brown: 926C46
 
-#### Full Palette
+##### Full Palette
 
 * Maroon: 881A2E
 * Red: DC3F2B
@@ -95,8 +139,6 @@ The UI is clean and similarly inspired by retro racing games and draws the eye t
 * Indigo: 393492
 * Purple: 8338B1
 * Magenta: E23686
-
-<br><img src="media/images/color_palette.png">
 
 ## Narrative 
 
@@ -117,6 +159,64 @@ Vibe
 ### Character Process
 
 This is where we have developer documentation on the pipeline of making a character.
+
+I'd ask that you read backyard baseball character design article before brainstorming characters. 
+
+[temp link](https://www.theringer.com/2017/10/10/features/backyard-baseball-20-year-anniversary)
+
+grab the other stuff for preserve later
+
+[generic kids?](https://backyardsportsleagues.miraheze.org/wiki/Generic_Kids)
+
+[nat portfolio](https://nataliemurrow.com/backyard-sports)
+
+[descriptions ref](https://backyardsports.fandom.com/wiki/List_of_Backyard_Sports_Characters)
+
+grab some for process
+
+### Character Guidelines
+
+We take inspiration from Backyard Sports, their key aspects when considering characters were:
+
+***Diversity:*** The game boasts a diverse cast, with 15 boys and 15 girls, representing a wide range of backgrounds and appearances. 
+
+***Fixed Abilities:*** Each character has specific strengths and weaknesses in batting, running, pitching, and fielding, represented by their "stats". 
+
+***Pro Kids:*** The game features child versions of real-life professional baseball players, adding a layer of familiarity and appeal. 
+
+***Iconic Characters:*** Pablo Sanchez is a standout character known for his exceptional skills and memorable design. 
+
+***Unique Traits:*** Some characters possess unique traits, like Billy Jean Blackwood's height and southern accent. 
+
+***Custom Characters:*** Players can even create their own characters with their own stats and appearances. 
+
+Key Aspects of GGK Character Design:
+
+We "steal" and "twist" by interpreting these key aspects through our game's lense.
+
+***Diversity:*** RIT boasts a diverse cast, representing a wide range of backgrounds and appearances. We hope to make characters that we would find on our fictional RIT campus. We should make sure we cover design spaces of representation before "doubling down" and making a character that is represented already.
+
+Examples:
+- don't make a second "white" character if we don't have an Asian character in our game
+- don't make a second "hearing abled" character if we don't have a "hard of hearing" character
+- don't make a second "he/him" character if we don't have a "she/her", "they/them", or a "she/they" yet
+- don't make a second "walking abled" character if we don't have a character in a "wheel chair" yet
+- don't make a second "Italian" character if we don't have a "Greek" character
+- don't make a second "rochester native" character if we don't have a "out of state" character
+- don't make a second character with black hair if we don't have a character with red hair yet
+- don't make a second character with hair if we don't have a bald character yet
+- don't make a second character with pants if we don't have a character with shorts yet
+- etc etc (I think we get the point. Don't let Nick call you out on this. Diversity and representation is important to him and he will make this a hill he or this project dies on)
+
+***Fixed Abilities:*** Our characters don't have game stats, but we can still think about "strengths" and "weaknesses" to help build out their chracter personalities. 
+
+***Pro Kids:*** Just like Backyard Sports features child versions of real-life professional baseball players, adding a layer of familiarity and appeal. We can have "Direct Inspired Characters" such as "President Sanders" and "Ritchie the Tiger". 
+
+***Iconic Characters:*** Each character should be stand out and special in their own way. We can insure this by being aware of the "design space" that each new character occupies. 
+
+***Unique Traits:*** We plan to inspire, steal, and twist this bullet point with "character accessories". Each character should have a unique accessory that ties into their character personality. We hope to also model and program these in a way where they can be swapped in a character customization. This feature can also be used to subvert expectations by letting our players decide to give the "girly pink bow" head accessory to the "big buff male jock" character. 
+
+***Custom Characters:*** We plan to use a web cam accessory to have users take a face photo and slap it onto a custom character model/texture in the game. 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
 
