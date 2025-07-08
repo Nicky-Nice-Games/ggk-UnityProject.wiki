@@ -19,7 +19,7 @@
 
 ## Theme 
 
-The general vibe and theme of Golisano Go-Karts is that of the IGM student experience. Where would RIT be if it was given an IGM twist, and magically transformed into a kart-racing world? All questions of design should somehow relate to and ask ourselves of, does this thing (mechanic, narrative, aesthetic, technology, etc etc) somehow convey a whimsical IGM twist of the experience of being an RIT student?
+The general vibe and theme of Golisano Go-Karts is that of the IGM student experience. Where would RIT be if it was given an IGM twist, and magically transformed into a kart-racing world? All questions of design should somehow relate to and ask ourselves of, does this thing (mechanic, narrative, aesthetic, technology, etc etc) somehow capture the whimsical IGM essence of the experience of being an RIT student?
 
 ## Genre
 
