@@ -130,17 +130,40 @@ Possible Related Games
 
 As a reminder from [Target Audience](https://github.com/Nicky-Nice-Games/UnityProject/wiki/summary#target-audience) in our summary section. 
 
-> **Primary**
->
-> IGM students hanging out in the 2nd floor lobby outside of the 2000 main IGM lab.
-> 
-> **Secondary**
-> 
-> Students, faculty, and staff who have relations and are associated with IGM, Golisano College, and RIT. (In that order).
+### Primary
 
-Here we provide research into that target market.
+Our Primary audience is IGM students who use the IGM lounge located on the second floor of Golisano Hall. The students consist mostly of young adults majoring in Game Design and Development and New Media Interactive Development. Due to their studies, these students have above-average game and design literacy. While they’ll likely be the most critical student group, they will also be considerate of the limitations of student projects, such as the short timeline and limited knowledge that comes with varying years of students. These students are using the lounge area for a place to work between classes, socialize with other students, and hang out during their downtime so ideally any addition to their space should be considerate of that.
+Those seeking to do work in this area will need the arcade cabinet to not be too audibly distracting, so its volume shouldn’t be too loud. These students might also want to use the cabinet for a fun break from work, so they will also be attracted to gameplay that is brief, rather than time-consuming. They may choose to play our game with friends or alone, so they will want a positive solo player experience from the game which can be provided by NPC racers that enable single player races to still be fun and competitive. Those seeking to use the lounge for a social setting will also need aspects that provide a positive experience for all parties. This can be done with a visually appealing game, quick competitive gameplay, and a machine that is comfortable for the player and onlookers to view at the same time.
 
-> **TO DO:** The research of this target market. Who are they? What makes them tic? What would they want? How do we include what they want into our game to ensure success? Etc Etc?  
+### Primary Persona
+
+<img src="media/images/primaryTargetAudiencePersona.jpg" height=300>
+
+**May Foster, 21**
+
+**Demographics:** Female, age 21, from Buffalo NY. Attends school at RIT as a Game Design and Development student and lives in a Riverknoll apartment on campus. Works in the kitchen at Crossroads and in another restaurant off campus on weekends. Uses the money she makes to pay for college and housing.
+
+**Psychographics:** She values close personal relationships and enjoys working in small teams because it allows for more individual creativity. She enjoys gaming, sketching, and reading in her free time and is often up late playing video games with her friends. Interested in starting her own studio, she has taken some business oriented courses and started teaching herself about entrepreneurship.
+
+**Goals:** Wants to start her own game development studio to build games she would enjoy playing and to create experiences that are exciting and meaningful to her. She also wants to empower female developers and increase the amount of women in the games industry.
+
+### Secondary
+
+Our secondary audience consists of IGM students who don’t regularly use the lounge, as well as the broader community in Golisano and RIT. The students in the communities are less likely to encounter the arcade machine by chance and will typically learn about it through word of mouth, posters, or online promotion. The more a student is disconnected from IGM, the less likely they’ll be aware and reminded of our game and machine, and so the importance of their first impression increases. For this reason, the game must deliver a positive visceral reaction. Aesthetics, game mechanics, and engaging gameplay will be key factors in driving interest and replayability among this group.
+IGM faculty and staff also make up an important part of our secondary audience. While some may engage with the game for entertainment, many will view the project as a showcase of student work. Professors will want to see something that reflects well on IGM, both in quality and ambition, and may use the aspects from the game as classroom examples. As such, the game must demonstrate strong creative efforts in design and development and an understanding of principles in design and programming, even within the constraints of a student project.
+Beyond these previously mentioned aspects, the audiences will also need aspects that entice continuous gameplay. To do this, the game should promote some skill development or have a reward system. The game should also be easy to access online in terms of navigating to it and considering controller options.
+
+### Secondary Persona
+
+<img src="media/images/secondaryTargetAudiencePersona.jpg" height=300>
+
+**Sammy Parker, 30**
+
+**Demographics:** Female, age 30, married, from Rochester NY. Is a visiting lecturer that's been teaching at RIT for 3 years now. She teaches beginner Experience design courses within the school with a few classes in beginner programming. She graduated from the Game Design program 8 years ago and began working at an Indie studio shortly after. Her income is about $50,000 per year.
+
+**Psychographics:** She values close personal relationships and family. She is very enthusiastic about revising and improving herself in how she teaches and in personal ways. She is passionate about teaching and wants to see her students grow and succeed in their personal and professional lives. In her free time she likes to travel.
+
+**Goals:** Being a previous student she has a passion to provide quality education and guidance to current IGM students. She wants to see the continued success of the IGM department and is excited to contribute to the department. Although she enjoys teaching and cares for her students she eventually wants to return to industry.
 
 ## Market Analysis
 
