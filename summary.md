@@ -61,7 +61,20 @@ Throughout this project, we hope to accomplish these goals. This is basically ou
 
 ### Game Goals
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+- make a kart racer
+- finish a race
+- luck and skill (opportunities for this in the design of game)
+- Casual Arcady Kart Racer
+- decent numbers of content (race tracks, characters, modes)
+- fun to play (what is fun?)
+- proof of concept for this type of ecoop
+- multiplayer (online)
+- interconnected experience (multiplayer, website, stats, data tracking)
+- physical installation
+RIT themeing
+- good milemarker/ 1st stone on the "legacy series"
+- establish the brand (what are establishing? how can we measure?)
+- ensure the game is well recieved for target audience
 
 ### Team Goals
 
