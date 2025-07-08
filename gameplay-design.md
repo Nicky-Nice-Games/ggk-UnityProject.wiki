@@ -342,7 +342,7 @@ Here again, we should probably change the silhouette.
 
 - for now for this item, 
   - stub it out as a new level 2 item
-  - but temp func have it play as the oil slick
+  - new temp function allows it to block a puck while maintaining oil slick behavior
 
 ***
 
