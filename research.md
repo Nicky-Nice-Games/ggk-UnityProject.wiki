@@ -128,11 +128,12 @@ Possible Related Games
 
 ## Target Audience
 
-As a reminder from [Target Audience](https://github.com/Nicky-Nice-Games/UnityProject/wiki/summary#target-audience) in our summary section. 
+Reminder of our [Target Audience](https://github.com/Nicky-Nice-Games/UnityProject/wiki/summary#target-audience) as outlined in our summary section. 
 
 ### Primary
 
 Our Primary audience is IGM students who use the IGM lounge located on the second floor of Golisano Hall. The students consist mostly of young adults majoring in Game Design and Development and New Media Interactive Development. Due to their studies, these students have above-average game and design literacy. While they’ll likely be the most critical student group, they will also be considerate of the limitations of student projects, such as the short timeline and limited knowledge that comes with varying years of students. These students are using the lounge area for a place to work between classes, socialize with other students, and hang out during their downtime so ideally any addition to their space should be considerate of that.
+
 Those seeking to do work in this area will need the arcade cabinet to not be too audibly distracting, so its volume shouldn’t be too loud. These students might also want to use the cabinet for a fun break from work, so they will also be attracted to gameplay that is brief, rather than time-consuming. They may choose to play our game with friends or alone, so they will want a positive solo player experience from the game which can be provided by NPC racers that enable single player races to still be fun and competitive. Those seeking to use the lounge for a social setting will also need aspects that provide a positive experience for all parties. This can be done with a visually appealing game, quick competitive gameplay, and a machine that is comfortable for the player and onlookers to view at the same time.
 
 ### Primary Persona
@@ -150,7 +151,9 @@ Those seeking to do work in this area will need the arcade cabinet to not be too
 ### Secondary
 
 Our secondary audience consists of IGM students who don’t regularly use the lounge, as well as the broader community in Golisano and RIT. The students in the communities are less likely to encounter the arcade machine by chance and will typically learn about it through word of mouth, posters, or online promotion. The more a student is disconnected from IGM, the less likely they’ll be aware and reminded of our game and machine, and so the importance of their first impression increases. For this reason, the game must deliver a positive visceral reaction. Aesthetics, game mechanics, and engaging gameplay will be key factors in driving interest and replayability among this group.
+
 IGM faculty and staff also make up an important part of our secondary audience. While some may engage with the game for entertainment, many will view the project as a showcase of student work. Professors will want to see something that reflects well on IGM, both in quality and ambition, and may use the aspects from the game as classroom examples. As such, the game must demonstrate strong creative efforts in design and development and an understanding of principles in design and programming, even within the constraints of a student project.
+
 Beyond these previously mentioned aspects, the audiences will also need aspects that entice continuous gameplay. To do this, the game should promote some skill development or have a reward system. The game should also be easy to access online in terms of navigating to it and considering controller options.
 
 ### Secondary Persona
