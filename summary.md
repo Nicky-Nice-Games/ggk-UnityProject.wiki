@@ -82,7 +82,10 @@ RIT themeing
 - make friends and build connections and professional network
 - coop credit
 - portfolio piece
-- further increase skills (technical and soft)
+- further increase skills (technical and soft and practice utilization of industry expected tools)
+- scalability of anything we make / do
+- respect towards the sub teams and their areas of ownership
+- commitment to process/production/ organisational structure/ etc etc
 
 ### Sub Team Goals
 - fill in later (gets linked to app a)
