@@ -69,8 +69,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, 
 
 ### Personal Goals
 
-Individual personal goals for each member can be found in their personal bios in Appendix A. 
-***[Link to Appendix A.]***
+Individual personal goals for each member can be found in their personal bios in [Appendix A](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-a-team-information).
 
 ## Target Audience
 
