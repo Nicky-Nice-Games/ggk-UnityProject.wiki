@@ -4,6 +4,9 @@
     - [Track Guidelines](#track-guidelines)
     - [Completion Times](#completion-times)
     - [General Rules](#general-rules)
+- [Track Files Repository and Storage Standards](#track-files-repository-and-storage-standards)
+    - [Repository Information](#repository-information)
+    - [Folder Structure and Naming Conventions](#folder-structure-and-naming-conventions)
 - [Steps To Completion](#steps-to-completion)
     - [High Concept](#1-high-concept)
     - [Research](#2-research)
@@ -50,6 +53,35 @@ Each track must contain the following:
 - Turns should be doable on the main track without the need to drift.
 - Skips should only be intentionally placed in order to avoid the possibility of missing checkpoint triggers.
 - In the case of branching paths, work to prevent players from going the wrong way after the paths re-merge.
+
+## Track Files Repository and Storage Standards
+### Repository Information
+All tracks are to be stored in the Track Files repository for the convenience of the entire team. Push any progress to that repo at the end of the work day at the bare minimum. For best practice, push every couple of hours. You never know when a teammate may need a file you have been working on.
+Old versions are stored in this repository for ease of returning to an old version without having to dig through old commits. It is very helpful to copy an old version and start from there when making changes. It is much easier than restarting from scratch or trying to force a finished track into a new shape.
+It is important to perform a **Save As** after completing a major milestone of the track. If something were to go wrong, you can return to a previous version of the track to fix it when it is most efficient. Follow the [naming convention below](#naming-convention).
+
+### Folder Structure and Naming Conventions
+The folders in the repository are listed as follows:
+- A folder for each track
+    -  containing 3 folders called Blender_Files, FBX_Files, and Sketches
+        - each containing the latest version at the base level, and a folder called Old_Versions holding an archive of previous versions.
+- A folder called MiscGreyboxingModels to store models made by the Level Design team for the purpose of greyboxing. It is sorted in folders for Blender Files and FBX Files. It is less important to save each version of these models, as
+    - Any more finalized models should be stored in the Content team's repository.
+- A folder called PrototypeArchives that holds files for tracks that were used to learn track building, but did not get greenlit.
+
+#### Naming Convention
+- For Blender Files:
+    - TrackName_VX.Y_LastCheckpoint.blend
+    - Example: GolisanoCollege_V1.4_BankedCurves.blend
+- For FBX Files:
+    - TrackName_VX.fbx
+    - Example: GolisanoCollege_V1.fbx
+        - There is no need to keep as many versions of FBX files, since they are an export of the completed versions. If you wish to save a different version, call it "-VX.Y.fbx" to differentiate it as newer.
+- For Sketch files:
+    - TrackName_VX.png/jgp/pdf
+    - Example: GolisanoGollege_V1.png
+        - The file type is less important for sketch images, just make sure it is one that Windows and Mac machines can open by default.
+- All naming conventions use underscores to separate components and CamelCase for words to keep names shorter.
 
 
 ## Steps To Completion
@@ -119,10 +151,13 @@ Below are the steps to turn a racetrack from an idea into a usable game piece.
 
 #### Making Curves: Best Practices
 - Do not make a path that goes directly from a straightaway into a curve. Always add another point just before the curve starts. This prevents the curve from inadvertently bending the straightaway segment.
-- Curves should be banked towards the inside. Select the points that make up the curve and use CTRL+T to tilt them. Do not tilt more than +/- 15 degrees to keep the curve easily traversable. (Note: 15 degrees if the old value. We will find a smaller one after 6/26 playtesting.)
+- Curves should be banked towards the inside. Select the points that make up the curve and use CTRL+T to tilt them. Do not tilt more than +/- 7.5 degrees to keep the curve easily traversable and to prevent extreme track steepness.
     - Some curves will bank in the positive direction, others in the negative. The correct direction is always towards the inside, with
     the narrower part of the curve lower than the wider part. (INSERT IMAGE HERE)
     - After banking, the points that were tilted may need to be lifted upwards by a meter or so to stay level with its original position.
+    - Curved track that moves upwards can end up with difficult to fix overlapping sections after banking, as pictured below. The best way to fix this is by banking the points more so that the top and bottom are more level before applying the modifiers. Then, it will be much easier to merge the vertices to ensure a smooth track.
+        - ![The overlap of a banked track that reaches upwards.](media/images/level-design/raised_curve_overlap_before.png)
+        - ![The above picture, but corrected with a counter-bank at specific points.](media/images/level-design/raised_curve_overlap_after.png)
 - After merging, track pieces may intersect each other. The quickest fix is to enter edit mode, select vertices of intersecting faces, press ‘M’ to open merge options, and merge to center. This should smooth the track back out, and the vertices can always be manually adjusted.
     - (INSERT IMAGES OF BEFORE AND AFTER).
 - As mentioned in Track Standards, turns should be doable without needing to drift or leaving the main road.
@@ -147,13 +182,35 @@ Below are the steps to turn a racetrack from an idea into a usable game piece.
     - To unpack the prefab, it must first be added to the hierarchy. Then, right-click and select **Unpack Prefab**. The track can now be reordered, but will no longer update when changes are made to the original prefab.
 - To add the track to the scene, drag it from the Tracks folder into the hierarchy.
     - This way, the track model will be at position (0,0,0) without requiring further action.
+- Begin working on your track in the LD (for Level Design) scene. The GSP scene for implementing gameplay. This way, work can be done in both scenes without causing merge conflicts.
 
 ### 7: Greyboxing
 - Add any notable structures as basic geometry to the track
+    - Give these structures basic Unity colliders if the player is expected to touch them
 - Ensure measurements are appropriately scaled for unity in the tracks import settings
 - Apply dev textures to the road and applicable structures (see [Texturing](#8-texturing) below)
 
 - Greyboxing can be done in either Unity or Blender, whichever works best for you.
+
+#### Greyboxing in Blender
+Blender offers more precision for modeling than Unity due to its measurement tools. Blender is especially helpful for greyboxing indoor spaces on tracks. All greyboxed elements can be exported in the same FBX file as the track, or in their own file(s). Below are some tips and guidelines to use Blender effectively for greyboxing.
+
+##### General
+- To organize assets, parent them to empty objects in Blender. Blender's collections do not transfer over to Unity, but empty objects do. Unorganized assets will be sorted alphabetically in Unity by default.
+- Greybox flooring and/or ground should be approximately 0.2m lower than the track. This prevents the track and floor from clipping through each other. It is safe for the floors to cut through the middle of the extruded track, the colliders will not cause issues in Unity.
+    - For best results, set your Blender view settings so that **Clip Start** is 0.5m. This way, it will be more obvious where the floor and track are clipping through each other.
+- For the sake of your future self and others, use a more explicit naming convention than "Wall 1", "Wall 2", etc. Name an object what it is supposed to represent, and potentially include the name of the material it should have in Unity.
+- In Unity, components inside the prefab imported from Blender will remember their Z-axis as up.
+
+##### Indoor Spaces
+- First off, note how tall the space should be. The kart is about 5.5m tall, and you will want at the bare minimum 2m between the top of the kart and the ceiling. 10m is a safe height, even if the track lifts a few meters off the ground.
+- Flat surfaces like walls, ceilings and floors can be made out of a plane if they can only be seen from one direction. Otherwise, it is best to use a rectangular prism over multiple planes to represent one such surface.
+    - Example: In the Golisano Gridlock track, the ceiling tiles around the open atrium are rectangular prisms because the player can see them from several angles and expects them to have some thickness. But most of the outer walls are planes because the player cannot see them from any other angle.
+    - Note that in Unity, planes can only be seen from one side. For example, if the camera moves into a wall, the player's view will not be obstructed. However, you should ensure the camera does not show only the skybox should this happen.
+        - Also very important to note that mesh colliders on planes tend to be one-sided, so players can pass through the invisible back. It is best to use box colliders to prevent this unwanted behavior.
+- For multi-level tracks, ceiling tiles should be 0.01m lower than the bottom of floor tiles. This distance is small enough that players will not notice, but large enough that Unity will not try to render them on top of each other, resulting in visual glitches.
+    - Since these floors and ceilings are in close proximity, only put colliders on the floors when in Unity. Giving the floor a box collider will allow it to handle the above ceiling's collisions while lowering resource usage.
+
 
 #### Placing Side Bumps
 The red and white **Side Bumps** are used to mark where the main track ends and rough terrain begins. It is most efficient to place them in Unity using the following method, but they can be placed in Blender using the same method as building the track (via **Generate Array** and **Deform: Curve**).
@@ -170,7 +227,12 @@ The red and white **Side Bumps** are used to mark where the main track ends and 
     - X-offset will move the bumps closer or farther from the track.
     - Y-offset will move the bumps above or below the track.
     - Z-offset will move the bumps further along the spline, helpful for getting pieces to line up properly.
-7. Last, add a **Mesh Collider Component** to the spline so the kart can interact with the side bumps.
+7. Lastly, double check around the spline to ensure that the mesh is at the correct height.
+
+#### Placing Guardrails
+Guardrails are used to prevent karts from falling off the track in unintended places. They can be built with a **Spline Instantiate Component** and by following the same process as [placing the side bumps above](#placing-side-bumps).
+- **Important Note** Splines can have multiple **Spline Instantiate Components** if you found it more efficient to place guardrails and sidebumps at the same time. You will not have as much control over either, but you will save time.
+    - Do *NOT* try to add them to the same **Spline Instantiate Component**, as the models will alternate rather than both fully populating the spline.
 
 ### 8: Texturing
 - Final texturing should only be done when you are 100% sure that no more changes will be made to the track or environment.
