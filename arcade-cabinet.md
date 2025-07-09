@@ -15,6 +15,8 @@ The interface is designed to be intuitive and thematically consistent with our i
 
 For the steering wheel and pedal controllers, we decided to use the Logitech G920 set over custom-built controllers. For both durability and performance reasons. 
 
+<img src="media/images/logitechwheel.png" height=250>
+
 Hardware Ideas:
 - Swipe your ID to log in? High scores
 - Camera for a secret hidden cameo of you? 
