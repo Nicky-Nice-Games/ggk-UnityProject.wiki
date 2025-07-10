@@ -140,65 +140,71 @@ Vibe
 
 This is where we have developer documentation on the pipeline of making a character.
 
-I'd ask that you read backyard baseball character design article before brainstorming characters. 
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
 
-[temp link](https://www.theringer.com/2017/10/10/features/backyard-baseball-20-year-anniversary)
+**Level 1 - Studies**
+- super rough pencil sketches
+- trying multiple different expressions/vibes
+- forming ideas of first impressions
 
-grab the other stuff for preserve later
+**Level 2 - Reference Sheet**
+- tighten design
+- label swappable accesory
+- front, side back turnaround
+- height relative to “normal”
+- pronouns, quick bio
 
-[generic kids?](https://backyardsportsleagues.miraheze.org/wiki/Generic_Kids)
+**Level 3 - Final Color Design**
+- color!
+- aim for a palette of 4 colors
+- USE OUR COLOR PALETTE
+- hex codes and palette are in GDrive
+- name the character, final bio
 
-[nat portfolio](https://nataliemurrow.com/backyard-sports)
+**Level 4 - Initial Model**
+- delete camera and light in scene!
+- only their head, nose, and any accessory specific to character (use dev puppets for bodies!)
+- model hair/head/accesories as separate models
+- intersecting geometry is fine
+- use correct size dev_puppet model as a base
+- pivot point should be centered at the feet
+- DO NOT COLOR
+- place model in appropriate folder within ‘Models’
 
-[descriptions ref](https://backyardsports.fandom.com/wiki/List_of_Backyard_Sports_Characters)
+*IF USING BLENDER: to work between maya and blender just go to the blender_plugins branch in our github and install the newest better_fbx ZIP so models rigged/animated in maya will work seamlessly!*
 
-grab some for process
+**Level 5 - Unwrapped Model**
+- topology check !
+- ALL UV UNWRAPS ARE 1024x1024p
+- annotate your UV unwraps with a guide texture! (what unwrap/group of unwraps is what? arm, leg, front chest, back, etc.)
+- unwrap same limbs/meshes the SAME WAY so they can use 1 texture
+- color!
+- **WHEN EXPORTING: HIDE THE UV GUIDELINE LAYER**
+- rig and weight model! 
+
+*Notes:*
+- *Bones should be orientated consistently*
+- *Spine should be facing forward*
+- *Try to retrofit the puppet rig into Jamster (or at least have the same arm/shoulder bones)*
+- *Structure the bone hierarchy similar to the hippo*
+
+**Level 6 - Finished Model**
+- animations! [placeholder](https://www.youtube.com/watch?v=4-UbHw8eDzM)
+- make expressions [placeholder](https://www.youtube.com/watch?v=4-UbHw8eDzM)
+
+*Notes:*
+- *animations for each model (standing)*
+  - *idle (make basic, if adding flairs make it small)*
+- *animations for each model (sitting)*
+  - *idle*
+  - *victory*
+  - *getting hit*
+  - *using item*
+  - *drinking energy drink*
 
 ### Character Guidelines
 
-We take inspiration from Backyard Sports, their key aspects when considering characters were:
-
-***Diversity:*** The game boasts a diverse cast, with 15 boys and 15 girls, representing a wide range of backgrounds and appearances. 
-
-***Fixed Abilities:*** Each character has specific strengths and weaknesses in batting, running, pitching, and fielding, represented by their "stats". 
-
-***Pro Kids:*** The game features child versions of real-life professional baseball players, adding a layer of familiarity and appeal. 
-
-***Iconic Characters:*** Pablo Sanchez is a standout character known for his exceptional skills and memorable design. 
-
-***Unique Traits:*** Some characters possess unique traits, like Billy Jean Blackwood's height and southern accent. 
-
-***Custom Characters:*** Players can even create their own characters with their own stats and appearances. 
-
-Key Aspects of GGK Character Design:
-
-We "steal" and "twist" by interpreting these key aspects through our game's lense.
-
-***Diversity:*** RIT boasts a diverse cast, representing a wide range of backgrounds and appearances. We hope to make characters that we would find on our fictional RIT campus. We should make sure we cover design spaces of representation before "doubling down" and making a character that is represented already.
-
-Examples:
-- don't make a second "white" character if we don't have an Asian character in our game
-- don't make a second "hearing abled" character if we don't have a "hard of hearing" character
-- don't make a second "he/him" character if we don't have a "she/her", "they/them", or a "she/they" yet
-- don't make a second "walking abled" character if we don't have a character in a "wheel chair" yet
-- don't make a second "Italian" character if we don't have a "Greek" character
-- don't make a second "rochester native" character if we don't have a "out of state" character
-- don't make a second character with black hair if we don't have a character with red hair yet
-- don't make a second character with hair if we don't have a bald character yet
-- don't make a second character with pants if we don't have a character with shorts yet
-- etc etc (I think we get the point. Don't let Nick call you out on this. Diversity and representation is important to him and he will make this a hill he or this project dies on)
-
-***Fixed Abilities:*** Our characters don't have game stats, but we can still think about "strengths" and "weaknesses" to help build out their chracter personalities. 
-
-***Pro Kids:*** Just like Backyard Sports features child versions of real-life professional baseball players, adding a layer of familiarity and appeal. We can have "Direct Inspired Characters" such as "President Sanders" and "Ritchie the Tiger". 
-
-***Iconic Characters:*** Each character should be stand out and special in their own way. We can insure this by being aware of the "design space" that each new character occupies. 
-
-***Unique Traits:*** We plan to inspire, steal, and twist this bullet point with "character accessories". Each character should have a unique accessory that ties into their character personality. We hope to also model and program these in a way where they can be swapped in a character customization. This feature can also be used to subvert expectations by letting our players decide to give the "girly pink bow" head accessory to the "big buff male jock" character. 
-
-***Custom Characters:*** We plan to use a web cam accessory to have users take a face photo and slap it onto a custom character model/texture in the game. 
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+![Style Guide](media/images/aesthetic-design/style_guide.png)
 
 ### Character Designs and Profiles
 
@@ -262,6 +268,36 @@ This character is for development purposes. It helps programmers with sense of s
 
 ***
 
+#### Gizmo
+
+![Gizmo](media/images/team/characters/dev/sassy_green_man.png)
+
+**Racer Pronouns:** It/Its
+
+**Racer Bio:** N/A
+
+**Racer Highlights:** N/A
+
+**Racer Size:** Small
+
+**Design Thinking/Racer Reasoning/Why they have a place in our game:** 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
+
+**Concepts:**
+
+* **Level 1:**
+
+* **Level 2:**
+
+* **Level 3:**
+
+  ![gizmo level 3](media/images/aesthetic-design/characters/gizmo/ref_gizmo_final.png)
+
+* **Final:**
+
+***
+
 #### Morgan – the Freshman Skater
 
 ![Morgan – the Freshman Skater](media/images/aesthetic-design/characters/freshman-skater/character_icon_skater.png)
@@ -270,12 +306,6 @@ This character is for development purposes. It helps programmers with sense of s
 
 **Racer Bio:** N/A
 
-**Racer Size:** Medium
-
-**Design Thinking/Racer Reasoning/Why they have a place in our game:** 
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
-
 **Racer Highlights:**
 - Knows a spot
 - Speed Demon
@@ -283,6 +313,12 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ul
 - Baggy clothes
 - Eats hot food to "prove a point"
 - "C's get degrees" (Mantra)
+
+**Racer Size:** Medium
+
+**Design Thinking/Racer Reasoning/Why they have a place in our game:** 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
 
 **Concepts:**
 
@@ -312,12 +348,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ul
 
 **Racer Bio:** N/A
 
-**Racer Size:** Medium
-
-**Design Thinking/Racer Reasoning/Why they have a place in our game:** 
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
-
 **Racer Highlights:**
 - Mans the playlist
 - Gives a lil extra scoop if you are cool
@@ -325,6 +355,12 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ul
 - Has anime pins all over
 - Has 3 other jobs
 - Hanging on with "Monster Energy"
+
+**Racer Size:** Medium
+
+**Design Thinking/Racer Reasoning/Why they have a place in our game:** 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
 
 **Concepts:**
 
@@ -346,6 +382,107 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ul
 
 ***
 
+#### Emma – the Ol' Junior
+
+![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+
+**Racer Pronouns:** She/Her
+
+**Racer Bio:** N/A
+
+**Racer Highlights:**
+- Orientation leader
+- Always wakes up crazy early
+- Has all orientation dances memorized
+- Wants everyone to have fun
+
+**Racer Size:** Medium 
+
+**Design Thinking/Racer Reasoning/Why they have a place in our game:** 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
+
+**Concepts:**
+
+* **Level 1:**
+
+* **Level 2:**
+
+* **Level 3:**
+
+  ![emma level 3](media/images/aesthetic-design/characters/ol-junior/ref_emma_final.png)
+
+* **Final:**
+
+***
+
+#### Kai - the Hockey Senior
+
+![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+
+**Racer Pronouns:** They/Them
+
+**Racer Bio:** N/A
+
+**Racer Highlights:**
+- Hockey team captain
+- very energetic and competitive
+- Often told they get too loud
+- Brags about losing a tooth (not from hockey)
+
+**Racer Size:** Large 
+
+**Design Thinking/Racer Reasoning/Why they have a place in our game:** 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
+
+**Concepts:**
+
+* **Level 1:**
+
+* **Level 2:**
+
+* **Level 3:**
+
+  ![kai level 3](media/images/aesthetic-design/characters/hockey-senior/ref_kai_final.PNG)
+
+* **Final:**
+
+***
+
+#### Jamster - the RGDC Mascot
+
+![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+
+**Racer Pronouns:** They/Them
+
+**Racer Bio:** N/A
+
+**Racer Highlights:**
+- Loves jamming
+- Constantly running in circles
+- Endless energy
+
+**Racer Size:** Small 
+
+**Design Thinking/Racer Reasoning/Why they have a place in our game:** 
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
+
+**Concepts:**
+
+* **Level 1:**
+
+* **Level 2:**
+
+* **Level 3:**
+
+  ![jamster level 3](media/images/aesthetic-design/characters/jamster/ref_jamster_final.png)
+
+* **Final:**
+
+***
+
 **Character Template**
 
 ![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
@@ -353,6 +490,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ul
 **Racer Pronouns:** N/A
 
 **Racer Bio:** N/A
+
+**Racer Highlights:** N/A
 
 **Racer Size:** 
 - Small
@@ -362,8 +501,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ul
 **Design Thinking/Racer Reasoning/Why they have a place in our game:** 
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
-
-**Racer Highlights:** N/A
 
 **Concepts:**
 
