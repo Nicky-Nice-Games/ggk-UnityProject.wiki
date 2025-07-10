@@ -21,6 +21,7 @@ The advisory team consists of:
 | Team Member                       | Title             |
 | --------------------------------- | ----------------- |
 | [Nick Buonarota](#nick-buonarota) | E-Coop Sponsor and Lead Advisor |
+| [Dillon Guscott](#dillon-guscott) | Aesthetic Advisor |
 
 ### Nick Buonarota
 
@@ -63,6 +64,38 @@ Personal Goals:
 * Have an enjoyable summer and not have this project cause too much stress
 * Take some summer vacation time
 * Reserve some time for course development (Some tuesdays and thursdays?)
+
+***
+
+### Dillon Guscott
+
+*Aesthetic Advisor*
+
+<img src="media/images/team/characters/dev/sassy_green_man.png" alt="temp image" width="150">
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur gravida eros eget turpis vulputate, id gravida erat feugiat. Mauris gravida erat eget sem ultricies dignissim. Donec vulputate neque id dignissim fermentum. Nullam in risus dui. Vivamus nec arcu elementum, finibus mi vitae, bibendum tortor.
+
+Contact Info:
+* RIT Email: Lorem ipsum
+* Discord: Lorem ipsum
+* Phone: Lorem ipsum
+* Website: [google.com](http://google.com/)
+
+Responsibilities:
+* Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Things that I value and will help me succeed:
+* Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Things that might cause me conflict:
+* Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+Personal Goals:
+* Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+* Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 ***
 
