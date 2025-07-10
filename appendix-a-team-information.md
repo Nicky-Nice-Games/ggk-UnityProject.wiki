@@ -20,11 +20,11 @@ The advisory team consists of:
 - 
 | Team Member                       | Title             |
 | --------------------------------- | ----------------- |
-| [Nick Buonarota](#nick-buonarota) | Creative Director |
+| [Nick Buonarota](#nick-buonarota) | E-Coop Sponsor and Lead Advisor |
 
 ### Nick Buonarota
 
-*Creative Director*
+*E-Coop Sponsor and Lead Advisor*
 
 <img src="media/images/team/advisory-team/nick_buonarota.png" alt="Nick Buonarota" width="150">
 
