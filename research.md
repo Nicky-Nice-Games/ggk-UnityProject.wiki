@@ -66,11 +66,11 @@ There is also something to be said about a big eye-catching installation. It gra
 
 ### Racing
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+Our game takes inspiration from Mario Kart's style of racing, so to speak it is much closer to racing as a concept rather than a simulation. It's meant to have a low fidelity to realistic racing, with a high focus on speed, drifting, and some luck aspects with our items. This also plays into our theme of being a cartoony low poly game, so we want to show a more gameified and silly version of racing as opposed to emulating the real thing.
 
 ### Cartoony
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+The theme of our game is meant to be cartoony, in that the characters and styles of the game are colorful and unrealistic. Beyond this, we also implement an extent of cartoonish physics, by having our game be fast paced and have drastic or steep turns. We also allow for silly and unrealistic tricks to be done in midair.
 
 ### Miis
 
@@ -242,12 +242,15 @@ Crash Team Racing
 
 ## Competitive Analysis
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+Our primary competition is Mario Kart. The newest game from the series is Mario Kart World, which has sold millions of physical copies. Realistically, our game does not directly compete with anything, since it is intended on being enjoyed by a specific group, and on a specific platform, that being our arcade cabinet.
 
 ## Playtesting
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+Currently, our game is mostly being playtested internally. Though, going forward, we intend on having external playtests through open door integration testing, but also full playtests that will be hosted by our Quality Assurance team.
 
 ## Playtesting Forms
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+[Level Design - 1st Internal Playtest Form](https://docs.google.com/forms/d/e/1FAIpQLScQVWixkimU0LM8Z6yUdvALUMcV88aPm-5rnU4g8QO_nqeHwg/viewform?usp=header)
+[Level Design - 2nd Internal Playtest Form](https://docs.google.com/forms/d/e/1FAIpQLScQVWixkimU0LM8Z6yUdvALUMcV88aPm-5rnU4g8QO_nqeHwg/viewform?usp=header)
+[GSP 07/08/2025 Playtest Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLScQVWixkimU0LM8Z6yUdvALUMcV88aPm-5rnU4g8QO_nqeHwg/viewform?usp=header)
+[GSP 07/10/2025 Playtest Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSdHoGYAgcwu-omPcQoByMfF4dSJi5TPt96lRcAHsFxznrGysg/viewform?usp=header)
