@@ -53,7 +53,7 @@ The general vibe and theme of Golisano Go-Karts is that of the IGM student exper
 
 ## Special and Unique
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+Our game is able to put a special and unique twist on the kart racer genre by implementing upgradable items, and also having twist boost drifting mechanics, which make our game feel a bit more distinguised from the leading competitior in our genre, Mario Kart. Beyond this, our game is made special by our R.I.T. theming, enabling us to prosper within our designated target audience.
 
 ## Deliverable Goals
 
@@ -106,6 +106,6 @@ Students, faculty, and staff who have relations and are associated with IGM, Gol
 
 ## Executive Summary
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+Our project is an arcade-style Kart Racer game that IGME students will be able to play in between their classes. This game will be iconic; that is to say students will be able to identify with the sort of vibe our game gives off. It will be reminiscent of R.I.T. themes, but will put a unique gamified twist on them to really capture the chaos and excitement of a Kart Racing game. This project, if successful, will lay the groundwork for future co-ops to be done in this same style.
 
 ## Moodboard and Vibes
