@@ -19,7 +19,7 @@
 
 ## Theme 
 
-The general vibe and theme of Golisano Go-Karts is that of the IGM student experience. Where would RIT be if it was given an IGM twist, and magically transformed into a kart-racing world? All questions of design should somehow relate to and ask ourselves of, does this thing (mechanic, narrative, aesthetic, technology, etc etc) somehow capture the whimsical IGM essence of the experience of being an RIT student?
+The general vibe and theme of Gizmo Go-Karts is that of the IGM student experience. Where would RIT be if it was given an IGM twist, and magically transformed into a kart-racing world? All questions of design should somehow relate to and ask ourselves of, does this thing (mechanic, narrative, aesthetic, technology, etc etc) somehow capture the whimsical IGM essence of the experience of being an RIT student?
 
 ## Genre
 
@@ -40,7 +40,7 @@ The general vibe and theme of Golisano Go-Karts is that of the IGM student exper
 * A fictional kart world inspired by RIT, Golisano College, and IGM.
 * Tracks will have “imaginated” versions based on iconic RIT and IGM student locations.
     * For example, “The Quarter Mile” can become an inspiration for a location for a cool race track. As students walk up and down it every day.
-    * Another example, a famous “Mario Kart” track is “Rainbow Road” Golisano Go-Karts version of Rainbow Road could be called “Mobius Brick Strip” etc etc.
+    * Another example, a famous “Mario Kart” track is “Rainbow Road” Gizmo Go-Karts version of Rainbow Road could be called “Mobius Brick Strip” etc etc.
 
 ## Game Objective
 

@@ -1,6 +1,6 @@
 # Home Contents
 
-- [Golisano Go-Karts](#golisano-go-karts)
+- [Gizmo Go-Karts](#gizmo-go-karts)
 - [Executive Summary](#executive-summary)
 - [How to Play](#how-to-play)
 - [About the Team](#about-the-team)
@@ -10,11 +10,11 @@
 
 # Home
 
-## Golisano Go-Karts
+## Gizmo Go-Karts
 
 An Interactive Games & Media E CO-OP sponsored by: **Nicky Nice Games**
 
-*It's an IGM themed Mario Kart - TAGLINE*
+*Your Favorite No Credit Courses*
 
 ## Executive Summary
 
