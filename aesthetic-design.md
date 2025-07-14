@@ -76,12 +76,12 @@ If you need, here we list out the hex code values for the palette.
 * Maroon: 881A2E
 * Red: DC3F2B
 * Orange: F77128
-* Gold: FFBA2F
+* Marigold: FFBA2F
 * Yellow: EAF03A
-* Yellow-green: B2F300
+* Chartreuse: B2F300
 * Green: 1FDB6A
 * Cyan: 21E7E7
-* Light blue: 17A6D5
+* Cerulean: 17A6D5
 * Blue: 0077D1
 * Indigo: 393492
 * Purple: 8338B1
@@ -89,9 +89,9 @@ If you need, here we list out the hex code values for the palette.
 
 ##### Neutral Palette
 
-* Off-white: FFFBEE
-* Off-grey: 93959D
-* Off-black: 19121F
+* Ivory: FFFBEE
+* Slate: 93959D
+* Midnight: 19121F
 * Beige: DDAE6D
 * Brown: 926C46
 
