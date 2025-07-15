@@ -105,7 +105,7 @@ July
 
 7. (6/30 - 7/4) Planned Buffer
 8. (7/7 - 7/11) Progress, polish, and publicity
-9. (7/14 - 7/18) TBD
+9. (7/14 - 7/18) Multiplayer pause
 10. (7/21 - 7/25) TBD
 11. (7/28 - 8/1) TBD
 
