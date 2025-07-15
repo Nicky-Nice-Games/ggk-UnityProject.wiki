@@ -14,7 +14,7 @@
 
 ## Advisory Team
  
-The advisory team is here to [XYZ]. 
+The Advisory Team is a group of industry professionals that will be offering us advice or guidance on this project. As a large team of students, having this team allows us to receive excellent advice from those with more experience than us, enabling us to further develop as professionals, and succeed more on this project. 
 
 The advisory team consists of:
 - 
@@ -101,7 +101,7 @@ Personal Goals:
 
 ## Production Team
 
-The production team is here to [XYZ]. 
+The Production Team ensures that the project stays on course, and that we have the proper coordination and unified vision to succeed. Beyond delegating tasks and organizing our team, the production team also handles marketing our game, to get word out there about our project. 
 
 The production team consists of:
 
@@ -211,7 +211,7 @@ Personal Goals:
 
 ## Gameplay and Systems Programming Team
 
-The Gameplay and Systems Programming Team is here to [XYZ]. 
+The Gameplay and Systems Programming Team are the people responsible for the actual development of the Unity game. They program the scripts, design the mechanics, and implement the various different gameplay components that make our project possible.
 
 The Gameplay and Systems Programming Team consists of:
 
@@ -632,7 +632,7 @@ Personal Goals:
 
 ## Web Team
 
-The Web Team is here to [XYZ]. 
+The Web Team is responsible for the creation of our project's official website. They format and articulate all of the relevant and engaging information in a way that is easy to navigate, while also recording and displaying player specific gameplay statistics to bolster a sense of replayability and community.
 
 The Web Team consists of:
 
@@ -867,16 +867,16 @@ Personal Goals:
 
 ## Content Development Team
 
-The Content Development Team is here to [XYZ]. 
+The Content Development Team creates art for our game, in the form of audio, illustrations, and 3D models. They also create original character designs to put into our game, including our mascot, Gizmo.
 
 The Content Development Team consists of:
 
 | Team Member                       | Title                          |
 | ----------------------------------| ------------------------------ |
 | [Yazmin Miller](#yazmin-miller)   | Content Team Lead              |
+| [Joshua Ward](#joshua-ward)       | Assistant Content Team Lead    |
 | [Charlie Besgen](#charlie-besgen) | Lead Sound Designer            |
 | [Jordan Serna](#jordan-serna)     | 2D/3D Content Developer        |
-| [Joshua Ward](#joshua-ward)       | 2D Content Developer           |
 | [Lilly Radon](#lilly-radon)       | 2D/3D Content Developer        |
 | [Machi Dimps](#machi-dimps)       | 2D Content Developer           |
 | [Xinjie Zhou](#xinjie-zhou)       | 2D Content Developer           |
@@ -915,6 +915,42 @@ Personal Goals:
 * Share the knowledge that I have to help guide this project to success
 * Have an enjoyable summer and not have this project cause too much stress!
 * Have a cool project to show for with the biggest dev team I have worked with to date
+
+***
+
+### Joshua Ward
+
+*2D Content Developer*
+
+<img src="media/images/team/JoshuaWard.png" alt="Joshua Ward" width="150">
+
+Howdy! I’m a 3rd year Game Design and Development student at RIT with a background in both programming and design. I’ve collaborated on many games in the past few years and I’m excited to join a new team!
+
+Contact Info:
+* RIT Email: jlw5291@rit.edu (preferred)
+* Discord: jdoubleu.dev
+* Website: https://jdoubleu.dev/
+
+Responsibilities:
+* Creating character concepts like the OL Junior, Hockey Senior, and Gizmo
+* Making 2D textures for characters and environments
+* Developing the visual design and color palette for the game and website
+* Designing the logo of the game
+
+Things that I value and will help me succeed:
+* Good organization and task management
+* Open communication with our team and departments
+* Clear and attainable goals
+
+Things that might cause me conflict:
+* General lack of communication
+* Crunch culture or overbearing workloads
+* Unclear guidelines and instructions
+
+Personal Goals:
+* Create a cohesive brand for a game from the ground up
+* Have a professional project on my résumé
+* Collaborate with other artists in a larger team setting
 
 ***
 
@@ -980,42 +1016,6 @@ Things that might cause me conflict:
 
 Personal Goals:
 * Getting adjusted to a team environment in a job setting, and working with different teams in a project
-
-***
-
-### Joshua Ward
-
-*2D Content Developer*
-
-<img src="media/images/team/JoshuaWard.png" alt="Joshua Ward" width="150">
-
-Howdy! I’m a 3rd year Game Design and Development student at RIT with a background in both programming and design. I’ve collaborated on many games in the past few years and I’m excited to join a new team!
-
-Contact Info:
-* RIT Email: jlw5291@rit.edu (preferred)
-* Discord: jdoubleu.dev
-* Website: https://jdoubleu.dev/
-
-Responsibilities:
-* Creating character concepts like the OL Junior, Hockey Senior, and Gizmo
-* Making 2D textures for characters and environments
-* Developing the visual design and color palette for the game and website
-* Designing the logo of the game
-
-Things that I value and will help me succeed:
-* Good organization and task management
-* Open communication with our team and departments
-* Clear and attainable goals
-
-Things that might cause me conflict:
-* General lack of communication
-* Crunch culture or overbearing workloads
-* Unclear guidelines and instructions
-
-Personal Goals:
-* Create a cohesive brand for a game from the ground up
-* Have a professional project on my résumé
-* Collaborate with other artists in a larger team setting
 
 ***
 
@@ -1159,7 +1159,7 @@ Personal Goals:
 
 ## Level Design Team
 
-The Level Design Team is here to [XYZ]. 
+The Level Design Team is responsible for creating, testing, and implementing received feedback for the race tracks in our game. Each member has one specific race track that they work on, and each track is based off of a familiar R.I.T. location.
 
 The Level Design Team consists of:
 
@@ -1315,7 +1315,7 @@ Personal Goals:
 
 ## Quality Assurance Team
 
-The Quality Assurance Team is here to [XYZ]. 
+The Quality Assurance Team is responsible for making sure that the code and developments made by other teams are well made, and well documented. They playtest our game very often to create bug reports, and also facilitate and report on external playtests as well.
 
 The Quality Assurance Team consists of:
 
@@ -1481,7 +1481,7 @@ Personal Goals:
 
 ## Support Team
 
-The Support Team is here to [XYZ]. 
+The Support Team is responsible for helping out other teams where needed. They seek out tasks that aren't being worked on by other teammates, and try to make sure that any issues we encounter on this project can be resolved without needing to halt production.
 
 The Support Team consists of:
 
@@ -1645,7 +1645,7 @@ Personal Goals:
 
 ## Research and Development Team
 
-The Research and Development Team is here to [XYZ]. 
+The Research and Development Team works on the physical development of the arcade cabinets, and also does rapid prototyping of new game features, so that we know if they're worth implementing or not. Beyond that, they also research new ideas and forward this information to relevant teams when new subjects arise.
 
 The Research and Development Team consists of:
 
