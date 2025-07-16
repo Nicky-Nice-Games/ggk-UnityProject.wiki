@@ -32,11 +32,13 @@ To download a release of the game:
 
 ## About the Team
 
+We have a large team of students on this project, and they are split into eight different teams. We are of varying grade levels, but are all students at RIT, mostly within the school of Interactive Games of Media.
+
 A lot of hard work was done by our team on this project. Need to contact someone? Get to know the team here: [Appendix A: Team Information](https://github.com/Nicky-Nice-Games/UnityProject/wiki/Appendix-A-Team-Information)
 
 ## New to the project? Get Started!
 
-Are you knew to the project? Is this your first day? Wondering how to get started? Check out our onboarding page here: [Onboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-c-onboarding)
+Are you new to the project? Is this your first day? Wondering how to get started? Check out our onboarding page here: [Onboarding](https://github.com/Nicky-Nice-Games/UnityProject/wiki/appendix-c-onboarding)
 
 ## Leaving the project?
 
