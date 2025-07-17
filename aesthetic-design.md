@@ -133,7 +133,7 @@ Skin Tone 7 | 3C1E14
 
 ## Narrative 
 
-> TODO: Josh C.
+> TODO: Josh S.
 
 ## Characters
 
