@@ -294,15 +294,24 @@ Gizmo's design is based on the [now-unused IGM logo](https://cdn.rit.edu/images/
 
 * Level 1:
   
-  [image]
+  ![gizmo level 1a](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1a.png)
+  ![gizmo level 1b](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1b.png)
+  ![gizmo level 1c](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1c.png)
+  ![gizmo level 1d](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1d.png)
+  ![gizmo level 1e](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1e.png)
+  ![gizmo level 1f](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1f.png)
+  ![gizmo level 1g](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1g.png)
+  ![gizmo level 1h](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1h.png)
 
 * Level 2:
   
-  [image]
+  ![gizmo level 2](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl2.png)
+
+  *Note: Gizmo does not have a Level 2 reference at the moment.*
 
 * Level 3:
   
-  ![gizmo level 3](media/images/aesthetic-design/characters/gizmo/ref_gizmo_final.png)
+  ![gizmo level 3](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl3.png)
 
 * Final:
   
@@ -312,7 +321,7 @@ Gizmo's design is based on the [now-unused IGM logo](https://cdn.rit.edu/images/
 
 #### Morgan - the Skater
 
-![Morgan](media/images/aesthetic-design/characters/freshman-skater/character_icon_skater.png)
+![Morgan](media/images/aesthetic-design/characters/morgan/character_icon_skater.png)
 
 **About**
 
@@ -342,15 +351,15 @@ Morgan is based on the character's designer Yazmin during her first year at RIT:
 
 * Level 1:
   
-  [image]
+  ![morgan level 1](media/images/aesthetic-design/characters/morgan/ref_morgan_lvl1.jpg)
 
 * Level 2:
   
-  ![skater level 2](media/images/aesthetic-design/characters/freshman-skater/skater_concept_level_02.png)
+  ![morgan level 2](media/images/aesthetic-design/characters/morgan/ref_morgan_lvl2.png)
 
 * Level 3:
   
-  ![skater level 3](media/images/aesthetic-design/characters/freshman-skater/skater_concept_level_03.png)
+  ![morgan level 3](media/images/aesthetic-design/characters/morgan/ref_morgan_lvl3.png)
 
 * Final:
   
@@ -360,7 +369,7 @@ Morgan is based on the character's designer Yazmin during her first year at RIT:
 
 #### Reese - the Dining Worker
 
-![Reese](media/images/aesthetic-design/characters/sophomore-dining-worker/character_icon_dining.png)
+![Reese](media/images/aesthetic-design/characters/reese/character_icon_dining.png)
 
 **About**
 
@@ -390,15 +399,15 @@ Reese is the only character in the roster who doesn't have visible eyes, which i
 
 * Level 1:
   
-  ![dining level 1](media/images/aesthetic-design/characters/sophomore-dining-worker/dining_concept_level_01_a.png)
+  ![reese level 1](media/images/aesthetic-design/characters/reese/ref_reese_lvl1.png)
 
 * Level 2:
   
-  ![dining level 2](media/images/aesthetic-design/characters/sophomore-dining-worker/dining_concept_level_02.png)
+  ![reese level 2](media/images/aesthetic-design/characters/reese/ref_reese_lvl2.png)
 
 * Level 3:
   
-  ![dining level 3](media/images/aesthetic-design/characters/sophomore-dining-worker/dining_concept_level_03.png)
+  ![reese level 3](media/images/aesthetic-design/characters/reese/ref_reese_lvl3.png)
 
 * Final:
   
@@ -438,15 +447,16 @@ Emma was inspired by an image of a [real RIT orientation leader (pictured on the
 
 * Level 1:
   
-  [image]
+  ![emma level 1](media/images/aesthetic-design/characters/emma/ref_emma_lvl1.png)
 
 * Level 2:
   
-  [image]
+  ![emma level 2a](media/images/aesthetic-design/characters/emma/ref_emma_lvl2a.png)
+  ![emma level 2b](media/images/aesthetic-design/characters/emma/ref_emma_lvl2b.png)
 
 * Level 3:
   
-  ![emma level 3](media/images/aesthetic-design/characters/ol-junior/ref_emma_final.png)
+  ![emma level 3](media/images/aesthetic-design/characters/emma/ref_emma_lvl3.png)
 
 * Final:
   
@@ -486,15 +496,16 @@ Kai's name and personality is based on the character designer Joshua's high scho
 
 * Level 1:
   
-  [image]
+  ![kai level 1](media/images/aesthetic-design/characters/kai/ref_kai_lvl1.png)
 
 * Level 2:
   
-  [image]
+  ![kai level 2a](media/images/aesthetic-design/characters/kai/ref_kai_lvl2a.png)
+  ![kai level 2b](media/images/aesthetic-design/characters/kai/ref_kai_lvl2b.png)
 
 * Level 3:
   
-  ![kai level 3](media/images/aesthetic-design/characters/hockey-senior/ref_kai_final.PNG)
+  ![kai level 3](media/images/aesthetic-design/characters/kai/ref_kai_lvl3.png)
 
 * Final:
   
@@ -530,17 +541,22 @@ Jamster was designed by an RIT alum and former RIT Game Dev Club E-board member 
 
 **Concepts**
 
+* Original:
+  
+  ![jamster original](media/images/aesthetic-design/characters/jamster/ref_jamster_original.png)
+
 * Level 1:
   
-  [image]
+  ![jamster level 1a](media/images/aesthetic-design/characters/jamster/ref_jamster_lvl1a.jpeg)
+  ![jamster level 1b](media/images/aesthetic-design/characters/jamster/ref_jamster_lvl1b.jpeg)
 
 * Level 2:
   
-  [image]
+  ![jamster level 2](media/images/aesthetic-design/characters/jamster/ref_jamster_lvl2.png)
 
 * Level 3:
   
-  ![jamster level 3](media/images/aesthetic-design/characters/jamster/ref_jamster_final.png)
+  ![jamster level 3](media/images/aesthetic-design/characters/jamster/ref_jamster_lvl3.png)
 
 * Final:
   
