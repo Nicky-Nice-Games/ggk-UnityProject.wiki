@@ -214,20 +214,19 @@ Blender offers more precision for modeling than Unity due to its measurement too
 
 #### Placing Side Bumps
 The red and white **Side Bumps** are used to mark where the main track ends and rough terrain begins. It is most efficient to place them in Unity using the following method, but they can be placed in Blender using the same method as building the track (via **Generate Array** and **Deform: Curve**).
-1. Ensure that the **Side Bump Prefab** is present in your version of Unity.
-    - If not, you should update your branch or grab it from the [Ritchie Art Repository](https://github.com/Nicky-Nice-Games/ritchie-art).
+1. Locate the **Arrow Barrier Prefab** in your version of the Unity Project.
+    - It should be in the **Prefabs folder**, under **Greybox Prefabs**
 2. Start by Building a Spline by following [This Tutorial](https://docs.unity3d.com/Packages/com.unity.splines@2.6/manual/create-a-spline.html).
-    - Tip: Do not try to get the **Spline Knots** placed exactly where you want them, the snapping is not precise enough for that. Start with the general shape and adjust them later.
-3. Add a **Spline Instantiate Component** to the spline. Under **Items to Instantiate**, click the '+' and put the **Side Bump Prefab** into the slot.
-    - For best practice, also set the percentage to '100', but since this is the only mesh, Unity will default to 100.
-4. Set the **Instantiate Method** to be **Spline Distance** and set the value to minimize overlap between the meshes.
-    - A larger distance value will increase the distance between meshes.
-5. For the current greybox version of the **Side Bump Prefab**, add a rotation offset of 45 degrees in the Y-axis.
-6. Add position offsets at your own discretion to help the side bumps along with the track.
+    - Tip: Do not try to get the **Spline Knots** placed exactly where you want them, the snapping is not precise enough for that. Start with the general shape and adjust them later. Holding **CTRL** will allow for more precise snapping.
+3. Add a **Spline Instantiate Component** to the spline. Under **Items to Instantiate**, click the '+' and put the **Arrow Barrier Prefab** into the slot.
+    - For best practice, also set the percentage to '100', but since this is the only mesh, Unity will default to 100 instead of the printed value.
+4. Set the **Instantiate Method** to be **Spline Distance** and set the value to 1.
+    - A larger distance value will increase the distance between meshes, but this asset works at 1.
+5. Add position offsets at your own discretion to help the side bumps along with the track.
     - X-offset will move the bumps closer or farther from the track.
-    - Y-offset will move the bumps above or below the track.
+    - Y-offset will move the bumps above or below the track. You may want an offset of 0.1m on some splines.
     - Z-offset will move the bumps further along the spline, helpful for getting pieces to line up properly.
-7. Lastly, double check around the spline to ensure that the mesh is at the correct height.
+6. Lastly, double check around the spline to ensure that there is minimal to no space between the arrow barriers and the track.
 
 #### Placing Guardrails
 Guardrails are used to prevent karts from falling off the track in unintended places. They can be built with a **Spline Instantiate Component** and by following the same process as [placing the side bumps above](#placing-side-bumps).
