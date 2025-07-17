@@ -32,7 +32,7 @@ To download a release of the game:
 
 ## About the Team
 
-We have a large team of students on this project, and they are split into eight different teams. We are of varying grade levels, but are all students at RIT, mostly within the school of Interactive Games of Media.
+We have a large team of students on this project, and they are split into eight different teams. We are of varying grade levels, but are all students at RIT, mostly within the school of Interactive Games of Media. A little more than half of our team is remote, and the rest of us are local and work on campus.
 
 A lot of hard work was done by our team on this project. Need to contact someone? Get to know the team here: [Appendix A: Team Information](https://github.com/Nicky-Nice-Games/UnityProject/wiki/Appendix-A-Team-Information)
 
