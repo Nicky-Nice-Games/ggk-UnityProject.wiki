@@ -17,6 +17,7 @@
   - [Audio Inspiration](#audio-inspiration)
   - [Audio Theming](#audio-theming)
   - [Audio References](#audio-references)
+  - [Audio Content List](#audio-content-list)
 - [Promotonial](#promotional)
   - [Branding](#branding)
   - [Logo](#logo)
