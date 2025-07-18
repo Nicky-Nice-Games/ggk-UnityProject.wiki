@@ -37,7 +37,7 @@ Our game is a whimsical, RIT-themed racing experience focused on the IGM departm
 
 The game captures a playful, nostalgic atmosphere through a low-poly visual style. Environments and characters are rendered in chunky, low-poly 3D models reminiscent of earlier Mario Kart titles with vibrant textures and angular proportions. The color palette is bold and saturated, with strong contrasts to emphasize gameplay elements and track hazards. The UI is clean and similarly inspired by retro racing games; and draws the player to the center, where their racer is located.
 
-**Moodboard for a direction of generic look and feel**
+**Aesthetic Moodboard**
 
 ![gameplay moodboard](media/images/moodboard_gameplay_01.png)
 
@@ -282,9 +282,10 @@ Below is the full list of characters developed for Gizmo Go-Kartz. Each characte
 
 **Bio**
 
-* Lorem ipsum
-* Lorem ipsum
-* Lorem ipsum
+* A curious ghost that lingers in the IGM Open Lab
+* Carved a life-size wooden doll to possess as a physical body
+* Timid but optimistic; believes in a good future for games
+* Has a box of trinkets and knickknacks to share
 
 **Design** 
 
