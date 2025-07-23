@@ -24,7 +24,7 @@ Also, players can throw and use items, which can be upgraded as well. These are 
 
 ## Game Flow
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+We want the flow of our game to be players entering a race, perhaps online with friends, and being able to enjoy a comfortable blend between strategic, competitive gameplay, but also an experience that's intended on being funny and engaging, so nobody would be upset if they lose. Our ideal "flow state" is a player who is focused on the gameplay, whilst still laughing and enjoying the company of their friends.
 
 ## Game Modes
 
@@ -78,16 +78,16 @@ Names of the cups?
 ### Track Roster
 
 Cup 1
-- Outer Loop
-- Inner Loop
-- Golisano
-- Rainbow Road
+- Campus Circuit
+- Dorm Room Derby
+- Tech House Turnpike
+- All-Nighter Expressway
 
-Cup 2
-- ??? (Polisini Center Upper Loop)
-- ??? (Gracie's Woods - Winter Theme)
-- Dorm Room
-- ??? 
+Cup 2 Potential Concepts
+- Quarter Mile
+- Ice Rink
+- The SHED
+- RIT Woods
 
 ## Items and Power-Ups
 
@@ -121,16 +121,16 @@ Items have 4 categories:
   - Red is aggressive
 - Defense: Blue
   - Blue is calming
-- Trap: Yellow
-  - Yellow is often associated with caution and hazard
-  - yield signs
+- Trap: Purple
+  - Purple matches the types of trap items we have. 
+  - Our first trap is an oil slick, which would lean in with a poisonous connotation
 - Speed: Green
   - green means go
   - green has life and energy. things with energy go fast? 
 
 ### Item Design
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque sed placerat dui. Integer ornare feugiat porta. Pellentesque congue sem vel tortor congue, ut dignissim lacus dapibus. Donec pharetra enim sit amet nulla sollicitudin, in blandit ex sollicitudin. Nulla laoreet, odio vel mattis dictum, leo leo imperdiet magna, quis suscipit tellus risus in ligula. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Donec sed est pharetra, tincidunt tortor sit amet, fringilla lacus. Sed pellentesque felis lacus, vel fermentum metus luctus porta. Aenean tempus lorem non nibh volutpat, vitae elementum leo rutrum. Duis a justo nisl. Aenean faucibus iaculis cursus. Nulla sit amet efficitur neque, id facilisis enim. Sed porttitor molestie lectus nec scelerisque. Aenean bibendum urna sed cursus dapibus.
+Our items are split into four categories, which each take up a different purpose within gameplay. We want these items to each be useful enough that the player would have a genuine strategy to consider when thinking about which items to grab- but also, to be able to consider whether it's worth it to use their items to quickly get out of a pinch, or upgrade them for awhile to use them much more effectively in the future.
 
 Why the categories?
 - learnability
@@ -405,4 +405,4 @@ Here again, we should probably change the silhouette.
 
 ## Secrets
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+We do not currently have any secrets implemented in the game. Though, we have a few plans to implement hidden or rare sound effects, or maybe a way to access our green developer stand-in character. Secrets will be implemented if we find enough time around the end of development to add them, and then will be documented further in this section.
