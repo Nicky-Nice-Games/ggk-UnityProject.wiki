@@ -218,7 +218,7 @@ Vibe
 Below is the full list of characters developed for Gizmo Go-Kartz. Each character was categorized based on approval, consideration, and priority.
 
 - Tier 1: Fully designed characters in the final version of the game
-  - [Gizmo](#gizmo---the-ghost-of-igm)
+  - [Gizmo](#gizmo---the-spirit-of-igm)
   - [Morgan](#morgan---the-skater)
   - [Reese](#reese---the-dining-worker)
   - [Emma](#emma---the-orientation-leader)
