@@ -252,5 +252,7 @@ Currently, our game is mostly being playtested internally. Though, going forward
 
 [Level Design - 1st Internal Playtest Form](https://docs.google.com/forms/d/e/1FAIpQLScQVWixkimU0LM8Z6yUdvALUMcV88aPm-5rnU4g8QO_nqeHwg/viewform?usp=header)
 [Level Design - 2nd Internal Playtest Form](https://docs.google.com/forms/d/e/1FAIpQLScQVWixkimU0LM8Z6yUdvALUMcV88aPm-5rnU4g8QO_nqeHwg/viewform?usp=header)
+[Level Design 07/15 Integration Testing Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSc6rQksYYOqkJ7ne373MvHJ-8V5h1dUAOEx5HY_N6a7zwFQLw/viewform?usp=header)
+[Level Design 07/17 Integration Testing Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSfc-wV7bd54-siJ4QFbIPn4yDsmlVWKDhdg2nECPfk65x1x2w/viewform?usp=header)
 [GSP 07/08/2025 Playtest Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLScQVWixkimU0LM8Z6yUdvALUMcV88aPm-5rnU4g8QO_nqeHwg/viewform?usp=header)
 [GSP 07/10/2025 Playtest Feedback Form](https://docs.google.com/forms/d/e/1FAIpQLSdHoGYAgcwu-omPcQoByMfF4dSJi5TPt96lRcAHsFxznrGysg/viewform?usp=header)
