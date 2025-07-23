@@ -265,7 +265,7 @@ Below is the full list of characters developed for Gizmo Go-Kartz. Each characte
 
 ***
 
-#### Gizmo - the Ghost of IGM
+#### Gizmo - the Spirit of IGM
 
 ![Gizmo](media/images/team/characters/dev/sassy_green_man.png)
 
