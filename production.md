@@ -141,16 +141,16 @@ On **Tuesday and Thursdays at 4pm** we have scheduled integration testing. This 
 
 ### Complete Package
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+The complete package for our game is to have four playable maps, six selectable characters, four upgradable items (making 16 items in total), and ultimately being able to play the game on an arcade cabinet stored in the Golisano Atrium at RIT. We want to have Grand Prix, Quick Race, and Time Trial functionality, while having a clean website to effectively convey information about our game, and a backend that will store relevant player statistics for our game as well.
 
 ### Minimum Viable Product 
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+The minimum viable product for our game is to have one selectable character that can drive around a map, with no items. This game would be able to run on PCs, and would likely be distributed through itch.io or public GitHub releases. Player stats would not be recorded, and our website would only convey entry-level information, or just be our itch.io description.
 
 ### Director's Cut
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+Were we to be blessed with more time, we would want to increase our roster to include some characters like Ritchie, or President Sanders. We would ideally have more race tracks as well, and maybe the option to switch vehicles or swap cosmetic items on characters. We would also want to have more items, and be able to advertise our game with more short form content on platforms like TikTok or YouTube shorts.
 
 ### After Publish
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut dictum dolor risus, ut posuere nisl mollis sit amet. Interdum et malesuada fames ac ante ipsum primis in faucibus. Nulla rutrum malesuada odio, eu eleifend lectus porta non. Vestibulum aliquet turpis urna, in volutpat dui facilisis eu. Praesent ut auctor lacus. Proin sed facilisis ex. Curabitur sed molestie ex. Vivamus hendrerit mattis orci, sit amet dictum orci. Nam lectus orci, auctor sed felis ac, pretium pellentesque metus.
+After publishing, we would leave potential for smaller teams to come in and work on essentially "DLC" for our game, adding some new content like more race tracks or characters. This would hopefully keep our game feeling fresh, and provide more opportunities for RIT students to get co-op credit.
