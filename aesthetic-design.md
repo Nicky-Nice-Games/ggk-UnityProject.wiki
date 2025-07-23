@@ -25,9 +25,7 @@
 
 # Aesthetic Design
 
-[Art Repository Link](https://github.com/Nicky-Nice-Games/ritchie-art)
-
-*Note: repo will be renamed soon and link will need to be updated.*
+[Art Repository Link](https://github.com/Nicky-Nice-Games/ggk-ritchie-art)
 
 ## Theming
 
