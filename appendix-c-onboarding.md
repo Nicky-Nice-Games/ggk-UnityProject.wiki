@@ -5,6 +5,8 @@
 
 # Onboarding
 
-## Welcome to Gizmo Go-Karts
+## Welcome to Gizmo Go-Karts!
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer magna nisl, interdum a blandit et, tempor in augue. Nam finibus cursus leo quis aliquet. Nam sem ante, eleifend eu tincidunt et, auctor in arcu. Donec eu metus placerat, scelerisque neque ut, convallis est. Donec ac sapien mattis, molestie orci sed, maximus leo. Nullam ac mollis ex. Maecenas vel nulla tincidunt, rutrum risus ac, maximus ligula. Morbi sit amet dapibus lectus, eu fermentum ipsum. Duis commodo enim sit amet lectus dignissim dapibus. Proin vel luctus felis.
+After perusing the rest of this Wiki, new project members can meet with Joshua Smith to see our vision unifying project pitch presentation. This should prove to be a useful source of information, while also getting new members caught up to speed with where our project currently stands. 
+
+Beyond this, Joshua Smith will show how to use our time off sheet stored in our Gizmo Go-Kartz Google Drive.
