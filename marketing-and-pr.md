@@ -30,7 +30,7 @@ The content that we post will vary each week during development as there will al
 
 We want to do our best to keep our community engaged in the development of our project and the best way to do that is through staying engaged with them. We will do this by responding to messages and comments left on our social media accounts as best as possible and keeping note of which of our posts they like and which they don't. We will monitor the engagment and impressions on each of our posts to determine what content resonates well with our audience and what they prefer to see so we can continue to post more of that kind of content. Additionally, we will track demographics and our followers' most active times so we can ensure we're reaching the RIT community and that we're posting at times of day when our followers are more likely to be active.
 
-### Developing posts
+### Developing Posts
 
 Ideation
 
