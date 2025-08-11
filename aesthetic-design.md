@@ -344,7 +344,7 @@ Gizmo's design is based on the [now-unused IGM logo](https://cdn.rit.edu/images/
 
 **Design** 
 
-Morgan is based on the character's designer Yazmin during her first year at RIT: skating, baggy clothing, cool vibes. She represents a portion of the RIT population that uses alternative transportation to get around campus, as well as drawing influences from RIT Skate Club. Morgan was designed with fast travel in mind, wearing a tight beanie around her head.
+Morgan is based on the character's designer Yazmin (Content Team Lead) during her first year at RIT: skating, baggy clothing, cool vibes. She represents a portion of the RIT population that uses alternative transportation to get around campus, as well as drawing influences from RIT Skate Club. Morgan was designed with fast travel in mind, wearing a tight beanie around her head.
 
 **Concepts**
 
@@ -489,7 +489,7 @@ Emma was inspired by an image of a [real RIT orientation leader (pictured on the
 
 **Design** 
 
-Kai's name and personality is based on the character designer Joshua's high school friends. Their original design was more triangle-shaped with wide pants and slimmer shoulders, but the proportions were modified later to match the other characters. Kai's outfit is based on the RIT hockey team jerseys with a legally-distinct tiger logo on the front.
+Kai's name and personality is based on a high school friend of the character's designer Joshua (Assistant Content Team Lead). Their original design was more triangle-shaped with wide pants and slimmer shoulders, but the proportions were modified later to match the other characters. Kai's outfit is based on the RIT hockey team jerseys with a legally-distinct tiger logo on the front.
 
 **Concepts**
 
