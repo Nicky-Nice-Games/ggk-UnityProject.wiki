@@ -41,7 +41,7 @@ Can the center button be used to use the current item?
 
 ## Location
 
-Uhh where it gonna be?
+Where will the arcade cabinets be?
 
 Two racing arcade cabinets will be located in the IGM student lounge area outside of the IGM main open lab.
 

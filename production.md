@@ -106,8 +106,8 @@ July
 7. (6/30 - 7/4) Planned Buffer
 8. (7/7 - 7/11) Progress, polish, and publicity
 9. (7/14 - 7/18) Multiplayer pause
-10. (7/21 - 7/25) TBD
-11. (7/28 - 8/1) TBD
+10. (7/21 - 7/25) The Final Stretch
+11. (7/28 - 8/1) Testing and Tocuh Ups
 
 August
 
@@ -119,7 +119,7 @@ August
 
 ### Full Team Production Meetings
 
-On **Mondays** we have morning meetings at 10am, 1 hour after the day begins. The production team runs these meetings, introducing the team to the project goals for the week. This meeting helps us all come together after the weekend and refocus ourselves with our tasks at hand.
+On **Mondays** we have morning meetings at 10am, 1 hour after the day begins. The production team runs these meetings, introducing the team to the project goals for the week. This meeting helps us all come together after the weekend and refocus ourselves with our tasks at hand. The team is given the theme and goals for the week to give everyone a good understanding of what they should prioritize.
 
 On **Wednesdays** we have mid-sprint check ins designed to get a sense of how each sub team is doing with their specific work for the week. We go through each sub team, having one or two members discuss their progress, difficulties they've faced, and what they expect to have done by the end of the week. We then open the floor for questions and comments to allow people to give their own critique on how they think the presenting sub team can improve and give their thoughts on things that could be changed or improved upon. Usually the team leads are the ones presenting their sub team's progress ot the team and they have the option to show a slideshow, video, or other media as they give their presentation.
 

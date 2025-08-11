@@ -7,7 +7,7 @@
   - [Track Guidelines](#track-guidelines) 
   - [Track Designs](#track-designs)
   - [Track Roster](#track-roster)
-- [Items and Power-Ups](#items-and-power-ups)
+- [Items](#items)
   - [Item Overview](#item-overview)
   - [Item Categories](#item-categories)
   - [Item Design](#item-design)
@@ -43,8 +43,8 @@ Each track needs the following:
 - 1 shortcut only accessible via a tier one boost item
 - 1 shortcut only accessible via a tier one offensive item
 - 1 very minor and short alternative path
-   - path A is X seconds long (simpliest form is 1 second base) 
-   - path B is 2X seconds long (simpliest form is 2 seconds base) but includes an item pickup
+   - path A is X seconds long (simplest form is 1 second base) 
+   - path B is 2X seconds long (simplest form is 2 seconds base) but includes an item pickup
      - If you have no other place for your "golden brick" this is a good starting default spot.
 
 ### Track Designs
@@ -59,7 +59,7 @@ Each track needs the following:
 - The SHED
 - Global Village
 - Red Barn
-- Dorms Dining and other dormside spaces
+- Dorms Dining and other dorm-side spaces
 - "Tiger Tunnels"
   - Inspired by the tunnels under the dorms
 
@@ -89,7 +89,7 @@ Cup 2 Potential Concepts
 - The SHED
 - RIT Woods
 
-## Items and Power-Ups
+## Items
 
 ### Item Overview
 
@@ -214,7 +214,7 @@ Here, we should probably change the silhouette.
 - we shouldn't rely on a color swap alone.
 - Failure of Mario Kart
   - does not account for red/green color blind in their item design
-  - multiple accessability points
+  - multiple accessibility points
   - change color and silhouette
 - suggestion: Add spikes to the base puck?
   - spike are triangular and pointy, which suggests aggression
@@ -247,7 +247,7 @@ A tier three level offensive projective. Here we hope to copy the design space o
    - or hit multiple different targets  
 
 **Why would I upgrade**
-- More options for playe choice
+- More options for player choice
 
 **Theming:** We hope to play with the theme of RIT hockey for this item.
 
@@ -330,11 +330,11 @@ Here again, we should probably change the silhouette.
 1. [Oil Slick](#oil-slick)
 2. [Cracked Brick Wall](#cracked-brick-wall)
 3. [Confused Ritchie](#confused-ritchie)
-4. [Fake Power Up Block](#fake-power-up-block)
+4. [Fake Item Block](#fake-item-block)
 
 ##### Oil Slick
 
-- acts like a mario kart banana
+- acts like a Mario kart banana
 
 ***
 
@@ -351,15 +351,15 @@ Here again, we should probably change the silhouette.
 - spawn a temp grey cylinder
   - if the player drives through this object
     - reverse controls for 10 seconds
-      - accellerate becomes backwards
+      - accelerate becomes backwards
       - left becomes right
 
 
 ***
 
-##### Fake Power Up Block
+##### Fake Item Block
 
-- acts like a mario kart fake item block
+- acts like a Mario kart fake item block
 
 ***
 
@@ -373,7 +373,7 @@ Here again, we should probably change the silhouette.
 
 ##### Rocket Boost
 
-- acts like a mario kart mushroom
+- acts like a Mario kart mushroom
 - spawn a "rocket" on your kart (center back)
 - increase your speed by 100% for 3 seconds
 

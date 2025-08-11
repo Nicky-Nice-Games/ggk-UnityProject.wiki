@@ -577,9 +577,11 @@ Contact Info:
 * Website: https://people.rit.edu/gnp3602/portfolio/
 
 Responsibilities:
+* Developer tools programmer
 * Lap count/placement
 * NPC behaviors/pathing
 * Basic item/item box functionality
+* Time and leaderboard syncing in multiplayer
 
 Things that I value and will help me succeed:
 * Communication and updates to stay on the same page 
