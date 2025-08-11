@@ -8,7 +8,7 @@
 
 ## Overview
 
-GGK has a companion website. 
+GGK has a website. You can find more information about the game—including leaderboard stats, profile details, insights into the development process, team information, and additional content!
 
 ## Front End
 
