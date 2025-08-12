@@ -180,15 +180,6 @@ Gizmo's design is based on the [now-unused IGM logo](https://cdn.rit.edu/images/
 **Concepts**
 
 * Level 1:
-  
-  <!-- ![gizmo level 1a](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1a.png)
-  ![gizmo level 1b](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1b.png)
-  ![gizmo level 1c](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1c.png)
-  ![gizmo level 1d](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1d.png)
-  ![gizmo level 1e](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1e.png)
-  ![gizmo level 1f](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1f.png)
-  ![gizmo level 1g](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1g.png)
-  ![gizmo level 1h](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1h.png) -->
 
   <img src="media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1a.png" alt="gizmo level 1a" width="400"/>
   <img src="media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl1b.png" alt="gizmo level 1b" width="400"/>
