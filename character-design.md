@@ -16,7 +16,7 @@
 
 [Art Repository Link](https://github.com/Nicky-Nice-Games/ggk-ritchie-art)
 
-## Character Design Thinking
+## Character Design Thinking!
 
 We chose our cast of characters with a few factors in mind: scalability, originality, and level of approval they’d need. As far as scalability goes, we are aiming to give most characters a generic Mii-like body, with their heads being individualized to the given character. This makes it easy to pump out a full cast of characters, with a focus on the heads pulling the weight of a silhouette since the back of a character’s head is most of what the player will see. Originality was very important as well, and this ties into needing approval, as planning for RIT mascots was our immediate thought– but these were not safe bets like general student characters. We still have 2 mascot characters along with the 4 main student characters, but they are more directly tied to IGM and are either original or pre-approved. Gizmo embodies the School of IGM as a whole, while Jamster represents the RIT Game Dev Club.
 
@@ -25,9 +25,9 @@ We chose our cast of characters with a few factors in mind: scalability, origina
 - Soft, rounded, marketable
 - Cartoony, exaggerated proportions
 
-![character moodboard](media/images/moodboard_character_01.png)
+![character moodboard](media/images/moodboard_character_01.png)!
 
-## Character Process
+## Character Process(https://www.canva.com/design/DAGqJs_OuIM/z9mcdJYhVpzbbMK53vqofw/edit)
 
 **Level 1 - Studies**
 - super rough pencil sketches
@@ -99,7 +99,7 @@ We chose our cast of characters with a few factors in mind: scalability, origina
 
 ## Character Guidelines
 
-![style guide](media/images/aesthetic-design/style_guide.png)
+![style guide](<img width="2732" height="2048" alt="style_guide" src="https://github.com/user-attachments/assets/10b4d747-7c60-4a10-8146-00c823da0293" />)
 
 ## Character Designs and Profiles
 
@@ -113,12 +113,12 @@ Below is the full list of characters developed for Gizmo Go-Kartz. Each characte
   - [Kai](#kai---the-hockey-captain)
   - [Jamster](#jamster---the-rgdc-mascot)
 - Tier 2: Stretch goal characters with higher priority
+  - Super Senior
+  - Richard the Big Cat
   - Climber Sophomore
   - Fresh Freshman
   - Comp. Sci. Major
   - Unnamed Graduate
-  - Super Senior
-  - Richard the Big Cat
 - Tier 3: Stretch goal characters with lower priority
   - Engineering Major
   - Physics Major
