@@ -25,7 +25,7 @@ We chose our cast of characters with a few factors in mind: scalability, origina
 - Soft, rounded, marketable
 - Cartoony, exaggerated proportions
 
-![character moodboard](media/images/moodboard_character_01.png)
+![character moodboard](media/images/moodboard_character_01.png)!
 
 ## Character Process(https://www.canva.com/design/DAGqJs_OuIM/z9mcdJYhVpzbbMK53vqofw/edit)
 
@@ -99,7 +99,7 @@ We chose our cast of characters with a few factors in mind: scalability, origina
 
 ## Character Guidelines
 
-![style guide](media/images/aesthetic-design/style_guide.png)
+![style guide](<img width="2732" height="2048" alt="style_guide" src="https://github.com/user-attachments/assets/10b4d747-7c60-4a10-8146-00c823da0293" />)
 
 ## Character Designs and Profiles
 
