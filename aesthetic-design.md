@@ -273,7 +273,7 @@ Below is the full list of characters developed for Gizmo Go-Kartz. Each characte
 
 #### Gizmo - the Spirit of IGM
 
-![Gizmo](media/images/aesthetic-design/characters/gizmo/render_gizmo_bust.png)
+<img src="media/images/aesthetic-design/characters/gizmo/render_gizmo_bust.png" alt="Gizmo" width="400"/>
 
 **About**
 
@@ -321,7 +321,7 @@ Gizmo's design is based on the [now-unused IGM logo](https://cdn.rit.edu/images/
 
 * Final:
   
-  ![gizmo render](media/images/aesthetic-design/characters/gizmo/render_gizmo_small.png)
+  <img src="media/images/aesthetic-design/characters/gizmo/render_gizmo_small.png" alt="gizmo render" width="400"/>
 
 ***
 
