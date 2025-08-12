@@ -156,6 +156,8 @@ https://www.youtube.com/playlist?list=PLp_DT6KaWkXJxpV4EPvYpjTnro--kKjJq
         * Item Pickup
         * Boost
         * Hit/Spin-Out
+        * Shield Whir
+        * Can Open
 
 * Music:
     * Main Menu Theme
