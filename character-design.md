@@ -27,7 +27,7 @@ We chose our cast of characters with a few factors in mind: scalability, origina
 
 ![character moodboard](media/images/moodboard_character_01.png)
 
-## Character Process
+## Character Process(https://www.canva.com/design/DAGqJs_OuIM/z9mcdJYhVpzbbMK53vqofw/edit)
 
 **Level 1 - Studies**
 - super rough pencil sketches
@@ -113,12 +113,12 @@ Below is the full list of characters developed for Gizmo Go-Kartz. Each characte
   - [Kai](#kai---the-hockey-captain)
   - [Jamster](#jamster---the-rgdc-mascot)
 - Tier 2: Stretch goal characters with higher priority
+  - Super Senior
+  - Richard the Big Cat
   - Climber Sophomore
   - Fresh Freshman
   - Comp. Sci. Major
   - Unnamed Graduate
-  - Super Senior
-  - Richard the Big Cat
 - Tier 3: Stretch goal characters with lower priority
   - Engineering Major
   - Physics Major
