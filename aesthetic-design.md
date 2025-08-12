@@ -154,7 +154,6 @@ https://www.youtube.com/playlist?list=PLp_DT6KaWkXJxpV4EPvYpjTnro--kKjJq
         * Accelerating/Engine
         * Drifting
         * Item Pickup
-        * Item Thrown/Used
         * Boost
         * Hit/Spin-Out
 
@@ -176,7 +175,21 @@ https://www.youtube.com/playlist?list=PLp_DT6KaWkXJxpV4EPvYpjTnro--kKjJq
         * Racer passed
         * Get hit
     * Announcer Lines:
-        * Or 
+        * Singleplayer
+        * Multiplayer
+        * Quick Race
+        * Grand Prix
+        * Time Trial
+        * Reese
+        * Morgan
+        * Emma
+        * Kai
+        * Jamster
+        * Gizmo
+        * Campus Circuit
+        * Dorm Room Derby
+        * Tech House Turnpike
+        * All-Nighter Expressway
 
 ## Promotional
 
