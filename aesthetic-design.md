@@ -19,9 +19,9 @@
   - [Audio References](#audio-references)
   - [Audio Content List](#audio-content-list)
 - [Promotonial](#promotional)
-  - [Branding](#branding)
   - [Logo](#logo)
     - [Logo Moodboards](#logo-moodboards)
+  - [Banner](#banner)
 
 # Aesthetic Design
 
@@ -196,22 +196,30 @@ Vibe
 - *Structure the bone hierarchy similar to the hippo*
 
 **Level 6 - Finished Model**
-- animations! [placeholder](https://www.youtube.com/watch?v=4-UbHw8eDzM)
-- make expressions [placeholder](https://www.youtube.com/watch?v=4-UbHw8eDzM)
+- animations
+  - (standing)
+    - idle (make basic, if adding flairs make it small)
+  - (sitting)
+    - idle
+    - victory
+    - getting hit
+    - using item
+    - drinking energy drink
+- expressions
+  - neutral
+  - happy
+  - sad
+  - shock
+  - concentrated
+- renders
+  - pose for website (16:9 ratio)
+  - character select bust (1024x1024)
+  - at least two head-on busts for website profile pictures (1024x1024)
 
-*Notes:*
-- *animations for each model (standing)*
-  - *idle (make basic, if adding flairs make it small)*
-- *animations for each model (sitting)*
-  - *idle*
-  - *victory*
-  - *getting hit*
-  - *using item*
-  - *drinking energy drink*
 
 ### Character Guidelines
 
-![Style Guide](media/images/aesthetic-design/style_guide.png)
+![style guide](media/images/aesthetic-design/style_guide.png)
 
 ### Character Designs and Profiles
 
@@ -265,7 +273,7 @@ Below is the full list of characters developed for Gizmo Go-Kartz. Each characte
 
 #### Gizmo - the Spirit of IGM
 
-![Gizmo](media/images/team/characters/dev/sassy_green_man.png)
+![Gizmo](media/images/aesthetic-design/characters/gizmo/render_gizmo_bust.png)
 
 **About**
 
@@ -304,9 +312,8 @@ Gizmo's design is based on the [now-unused IGM logo](https://cdn.rit.edu/images/
 
 * Level 2:
   
-  ![gizmo level 2](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl2.png)
-
-  *Note: Gizmo does not have a Level 2 reference at the moment.*
+  ![gizmo level 2a](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl2a.png)
+  ![gizmo level 2b](media/images/aesthetic-design/characters/gizmo/ref_gizmo_lvl2b.png)
 
 * Level 3:
   
@@ -314,13 +321,13 @@ Gizmo's design is based on the [now-unused IGM logo](https://cdn.rit.edu/images/
 
 * Final:
   
-  [image]
+  ![gizmo render](media/images/aesthetic-design/characters/gizmo/render_gizmo_small.png)
 
 ***
 
 #### Morgan - the Skater
 
-![Morgan](media/images/aesthetic-design/characters/morgan/character_icon_skater.png)
+![Morgan](media/images/aesthetic-design/characters/morgan/render_morgan_bust.png)
 
 **About**
 
@@ -362,13 +369,13 @@ Morgan is based on the character's designer Yazmin (Content Team Lead) during he
 
 * Final:
   
-  [image]
+  ![morgan render](media/images/aesthetic-design/characters/morgan/render_morgan_small.png)
 
 ***
 
 #### Reese - the Dining Worker
 
-![Reese](media/images/aesthetic-design/characters/reese/character_icon_dining.png)
+![Reese](media/images/aesthetic-design/characters/reese/render_reese_bust.png)
 
 **About**
 
@@ -410,13 +417,13 @@ Reese is the only character in the roster who doesn't have visible eyes, which i
 
 * Final:
   
-  [image]
+  ![reese render](media/images/aesthetic-design/characters/reese/render_reese_small.png)
 
 ***
 
 #### Emma - the Orientation Leader
 
-![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+![Emma](media/images/aesthetic-design/characters/emma/render_emma_bust.png)
 
 **About**
 
@@ -459,13 +466,13 @@ Emma was inspired by an image of a [real RIT orientation leader (pictured on the
 
 * Final:
   
-  [image]
+  ![emma render](media/images/aesthetic-design/characters/emma/render_emma_small.png)
 
 ***
 
 #### Kai - the Hockey Captain
 
-![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+![Kai](media/images/aesthetic-design/characters/kai/render_kai_bust.png)
 
 **About**
 
@@ -508,13 +515,13 @@ Kai's name and personality is based on a high school friend of the character's d
 
 * Final:
   
-  [image]
+  ![kai render](media/images/aesthetic-design/characters/kai/render_kai_small.png)
 
 ***
 
 #### Jamster - the RGDC Mascot
 
-![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+![Jamster](media/images/aesthetic-design/characters/jamster/render_jamster_bust.png)
 
 **About**
 
@@ -559,13 +566,13 @@ Jamster was designed by an RIT alum and former RIT Game Dev Club E-board member 
 
 * Final:
   
-  [image]
+  ![jamster render](media/images/aesthetic-design/characters/jamster/render_jamster_small.png)
 
 ***
 
 #### Character Template
 
-![sassy green man](media/images/team/characters/dev/sassy_green_man.png)
+[image]
 
 **About**
 
@@ -670,16 +677,23 @@ https://www.youtube.com/playlist?list=PLp_DT6KaWkXJxpV4EPvYpjTnro--kKjJq
 
 ## Promotional
 
-### Branding
-
-> TODO: Production
-
 ### Logo
 
 ![logo](media/images/title.png)
+![logo without flag](media/images/aesthetic-design/title_no_flag.png)
 
 The Gizmo Go-Kartz logo is a wordmark in front of a waving checkered flag. The 'M' in Gizmo references the mascot's head shape in a different color to stant out against the other text. The "Go-Kartz" text is made of individual bricks as a nod to RIT's notable brick aesthetic.
 
 #### Logo Moodboards
 
-![logo moodboard](media/images/moodboard_title_01.png)
+![logo moodboard 1](media/images/moodboard_title_01.png)
+![logo moodboard 2](media/images/aesthetic-design/logo_design_final.jpeg)
+![logo moodboard 3](media/images/aesthetic-design/logo_vote.png)
+
+*Note: the title "Ritchie Racers" was originally chosen before Gizmo was created.*
+
+### Banner
+
+![banner](media/images/aesthetic-design/main_menu_title.png)
+
+The Gizmo Go-Kartz banner includes Gizmo, Emma, and Morgan racing on the All-Nighter Expressway track. The characters are framed with a series of bricks as yet another reference to RIT's infamous architecture.
