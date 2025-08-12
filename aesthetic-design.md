@@ -327,7 +327,7 @@ Gizmo's design is based on the [now-unused IGM logo](https://cdn.rit.edu/images/
 
 #### Morgan - the Skater
 
-![Morgan](media/images/aesthetic-design/characters/morgan/render_morgan_bust.png)
+<img src="media/images/aesthetic-design/characters/morgan/render_morgan_bust.png" alt="Morgan" width="400"/>
 
 **About**
 
@@ -369,13 +369,13 @@ Morgan is based on the character's designer Yazmin (Content Team Lead) during he
 
 * Final:
   
-  ![morgan render](media/images/aesthetic-design/characters/morgan/render_morgan_small.png)
+  <img src="media/images/aesthetic-design/characters/morgan/render_morgan_small.png" alt="morgan render" width="400"/>
 
 ***
 
 #### Reese - the Dining Worker
 
-![Reese](media/images/aesthetic-design/characters/reese/render_reese_bust.png)
+<img src="media/images/aesthetic-design/characters/reese/render_reese_bust.png" alt="Reese" width="400"/>
 
 **About**
 
@@ -417,13 +417,13 @@ Reese is the only character in the roster who doesn't have visible eyes, which i
 
 * Final:
   
-  ![reese render](media/images/aesthetic-design/characters/reese/render_reese_small.png)
+  <img src="media/images/aesthetic-design/characters/reese/render_reese_small.png" alt="reese render" width="400"/>
 
 ***
 
 #### Emma - the Orientation Leader
 
-![Emma](media/images/aesthetic-design/characters/emma/render_emma_bust.png)
+<img src="media/images/aesthetic-design/characters/emma/render_emma_bust.png" alt="Emma" width="400"/>
 
 **About**
 
@@ -466,13 +466,13 @@ Emma was inspired by an image of a [real RIT orientation leader (pictured on the
 
 * Final:
   
-  ![emma render](media/images/aesthetic-design/characters/emma/render_emma_small.png)
+  <img src="media/images/aesthetic-design/characters/emma/render_emma_small.png" alt="emma render" width="400"/>
 
 ***
 
 #### Kai - the Hockey Captain
 
-![Kai](media/images/aesthetic-design/characters/kai/render_kai_bust.png)
+<img src="media/images/aesthetic-design/characters/kai/render_kai_bust.png" alt="Kai" width="400"/>
 
 **About**
 
@@ -515,13 +515,13 @@ Kai's name and personality is based on a high school friend of the character's d
 
 * Final:
   
-  ![kai render](media/images/aesthetic-design/characters/kai/render_kai_small.png)
+  <img src="media/images/aesthetic-design/characters/kai/render_kai_small.png" alt="kai render" width="400"/>
 
 ***
 
 #### Jamster - the RGDC Mascot
 
-![Jamster](media/images/aesthetic-design/characters/jamster/render_jamster_bust.png)
+<img src="media/images/aesthetic-design/characters/jamster/render_jamster_bust.png" alt="Jamster" width="400"/>
 
 **About**
 
@@ -566,54 +566,9 @@ Jamster was designed by an RIT alum and former RIT Game Dev Club E-board member 
 
 * Final:
   
-  ![jamster render](media/images/aesthetic-design/characters/jamster/render_jamster_small.png)
+  <img src="media/images/aesthetic-design/characters/jamster/render_jamster_small.png" alt="jamster render" width="400"/>
 
 ***
-
-#### Character Template
-
-[image]
-
-**About**
-
-* Pronouns: 
-* Height: 
-* Year: 
-* Major: 
-
-**Personality**
-
-* Likes: 
-* Dislikes: 
-* Favorite Song: 
-
-**Bio**
-
-* Lorem ipsum
-* Lorem ipsum
-* Lorem ipsum
-
-**Design** 
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum vulputate ultricies tellus, pulvinar tincidunt lectus dignissim vitae. Nunc eu augue a dolor pretium faucibus vitae nec magna. Etiam id arcu tortor. Pellentesque sodales justo blandit diam porttitor, at posuere elit blandit. Proin diam lectus, porttitor sollicitudin ante at, condimentum sagittis felis. Nam venenatis ex non dolor fermentum varius. Maecenas vel sodales eros.
-
-**Concepts**
-
-* Level 1:
-  
-  [image]
-
-* Level 2:
-  
-  [image]
-
-* Level 3:
-  
-  [image]
-
-* Final:
-  
-  [image]
 
 ## Audio
 
@@ -632,8 +587,6 @@ https://www.youtube.com/playlist?list=PLp_DT6KaWkXJxpV4EPvYpjTnro--kKjJq
 
 ### Audio Content List
 
-**Completed Sounds**
-
 * SFX:
     * Menu Clicks:
         * Directions (up/down/left/right)
@@ -644,29 +597,20 @@ https://www.youtube.com/playlist?list=PLp_DT6KaWkXJxpV4EPvYpjTnro--kKjJq
         * Accelerating/Engine
         * Drifting
         * Item Pickup
+        * Item Thrown/Used
         * Boost
         * Hit/Spin-Out
 
 * Music:
     * Main Menu Theme
-    * Map Themes (Dorm, Finals Brick Road)
-    * Race results (Win and Lose)
+    * Map Themes
+    * Race Results (Win and Lose)
 
 * Stingers:
     * Map Intro
     * Race Start Countdown
     * Final Lap
-
-**In Development**
-
-* SFX:
-    * Item Thrown/Used
-
-* Music:
-    * Map Themes (Outer Loop, Quarter Mile)
-
-* Stingers:
-    * Race complete
+    * Race Complete
 
 * Voice Lines:
     * For each character (6 characters min):
@@ -679,8 +623,8 @@ https://www.youtube.com/playlist?list=PLp_DT6KaWkXJxpV4EPvYpjTnro--kKjJq
 
 ### Logo
 
-![logo](media/images/title.png)
-![logo without flag](media/images/aesthetic-design/title_no_flag.png)
+<img src="media/images/title.png" alt="logo" width="400"/>
+<img src="media/images/aesthetic-design/title_no_flag.png" alt="logo without flag" width="400"/>
 
 The Gizmo Go-Kartz logo is a wordmark in front of a waving checkered flag. The 'M' in Gizmo references the mascot's head shape in a different color to stant out against the other text. The "Go-Kartz" text is made of individual bricks as a nod to RIT's notable brick aesthetic.
 
