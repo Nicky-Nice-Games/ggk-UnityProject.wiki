@@ -170,11 +170,13 @@ https://www.youtube.com/playlist?list=PLp_DT6KaWkXJxpV4EPvYpjTnro--kKjJq
     * Race Complete
 
 * Voice Lines:
-    * For each character (6 characters min):
+    * For each character (Reese, Morgan, Emma, Kai, Jamster, Gizmo):
         * Item used
         * Lap made
         * Racer passed
         * Get hit
+    * Announcer Lines:
+        * Or 
 
 ## Promotional
 
