@@ -16,7 +16,7 @@
 
 [Art Repository Link](https://github.com/Nicky-Nice-Games/ggk-ritchie-art)
 
-## Character Design Thinking
+## Character Design Thinking!
 
 We chose our cast of characters with a few factors in mind: scalability, originality, and level of approval they’d need. As far as scalability goes, we are aiming to give most characters a generic Mii-like body, with their heads being individualized to the given character. This makes it easy to pump out a full cast of characters, with a focus on the heads pulling the weight of a silhouette since the back of a character’s head is most of what the player will see. Originality was very important as well, and this ties into needing approval, as planning for RIT mascots was our immediate thought– but these were not safe bets like general student characters. We still have 2 mascot characters along with the 4 main student characters, but they are more directly tied to IGM and are either original or pre-approved. Gizmo embodies the School of IGM as a whole, while Jamster represents the RIT Game Dev Club.
 
