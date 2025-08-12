@@ -3,6 +3,7 @@
 - [Summary](https://github.com/Nicky-Nice-Games/UnityProject/wiki/summary)
 - [Research](https://github.com/Nicky-Nice-Games/UnityProject/wiki/research)
 - [Aesthetic Design](https://github.com/Nicky-Nice-Games/UnityProject/wiki/aesthetic-design)
+- [Character Design](https://github.com/Nicky-Nice-Games/UnityProject/wiki/character-design)
 - [Gameplay Design](https://github.com/Nicky-Nice-Games/UnityProject/wiki/gameplay-design)
 - [Track Design and Construction](https://github.com/Nicky-Nice-Games/UnityProject/wiki/track-design-and-construction)
 - [Arcade Cabinet](https://github.com/Nicky-Nice-Games/UnityProject/wiki/arcade-cabinet)
