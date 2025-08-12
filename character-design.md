@@ -159,6 +159,8 @@ Below is the full list of characters developed for Gizmo Go-Kartz. Each characte
 
 * Pronouns: any/all
 * Height: Short
+* Year: N/A
+* Major: N/A
 
 **Personality**
 
@@ -407,6 +409,8 @@ Kai's name and personality is based on a high school friend of the character's d
 
 * Pronouns: they/them
 * Height: Short
+* Year: N/A
+* Major: N/A
 
 **Personality**
 
