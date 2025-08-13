@@ -81,9 +81,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/boost-1.png" alt="boost tier 1" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+This energy drink is quite familiar to students on campus. It gives the player a 1.25x boost to their speed for three seconds!
 
 **Design** 
 
@@ -95,9 +95,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/boost-2.png" alt="boost tier 2" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+This alternate flavor of TigerClaw gives a LOT more energy... It gives the player a 1.5x boost to their speed for three seconds!
 
 **Design** 
 
@@ -109,9 +109,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/boost-3.png" alt="boost tier 3" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+Do you... even drink them at this point? RocketClaw gives the player a 1.75x boost to their speed for three seconds, but also makes them airborne, allowing for some cool tricks!
 
 **Design** 
 
@@ -123,9 +123,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/boost-4.png" alt="boost tier 4" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+Cracking open a WarpClaw teleports the player quite a distance on the course, and then leaves them with a TigerClaw boost. I wonder how many Dining Dollars these cost?
 
 **Design** 
 
@@ -141,9 +141,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/defense-1.png" alt="defense tier 1" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+This item generates a force field that will protect the user for four seconds.
 
 **Design** 
 
@@ -155,9 +155,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/defense-2.png" alt="defense tier 2" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+This upgraded version of the shield protects the user for six seconds.
 
 **Design** 
 
@@ -169,9 +169,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/defense-3.png" alt="defense tier 3" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+This shield protects the user for eight seconds. Surely it can't get better than that...
 
 **Design** 
 
@@ -183,9 +183,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/defense-4.png" alt="defense tier 4" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+Whoa! This shield protects the user for ten seconds, but also stuns people that the user bumps into. I guess the best defense really IS a good offense...
 
 **Design** 
 
@@ -201,9 +201,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/puck-1.png" alt="offense tier 1" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+A clean, offensive item you can throw in a straight line, to slow down an opponent if it lands. It even bounces off of walls!
 
 **Design** 
 
@@ -215,9 +215,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/puck-2.png" alt="offense tier 2" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+This upgraded version of the puck chases after the next player in front of you. No need to worry about aiming!
 
 **Design** 
 
@@ -229,9 +229,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/puck-3.png" alt="offense tier 3" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+What's better than one homing puck? Three of them! They've even got spikes now for an added OOMPH!
 
 **Design** 
 
@@ -243,9 +243,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/puck-4.png" alt="offense tier 4" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+This puck chases down whichever player is currently in first place, and then swoops down and hits them. That's just cruel...
 
 **Design** 
 
@@ -261,9 +261,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/trap-1.png" alt="hazard tier 1" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+Releases a puddle of oil behind your kart, stunning and causing anyone who runs into it to spin out.
 
 **Design** 
 
@@ -275,9 +275,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/trap-2.png" alt="hazard tier 2" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+This upgraded hazard places a fake item brick behind your kart, which will stun and spin out a player who tries to collect it. How evil!
 
 **Design** 
 
@@ -289,9 +289,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/trap-3.png" alt="hazard tier 3" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+This sizable brick wall is pretty tough for players to avoid. They can crash through it, but it will stun them. They can be destroyed by pucks, though.
 
 **Design** 
 
@@ -303,9 +303,9 @@ Our items are split into four categories based on their purpose within gameplay.
 
 <img src="media/images/gameplay-design/items/trap-4.png" alt="hazard tier 4" width="300"/>
 
-**About**
+**Description**
 
-> TODO
+This spawns a large blizzard on the road, which is very difficult to avoid. Driving through it slows the players down a little bit, but their controls are reversed for awhile after they escape the blizzard.
 
 **Design** 
 
