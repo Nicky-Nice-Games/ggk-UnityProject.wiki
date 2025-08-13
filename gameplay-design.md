@@ -1,408 +1,312 @@
 # Gameplay Design Contents
 
-- [Mechanics](#mechanics)
-- [Game Flow](#game-flow)
+- [Gameplay Overview](#gameplay-overview)
+  - [Single Player Experience](#single-player-experience)
+  - [Multiplayer Experience](#multiplayer-experience)
+- [Gameplay Design Philosophy](#gameplay-design-philosophy)
 - [Game Modes](#game-modes)
-- [Level and Track Design](#level-and-track-design)
-  - [Track Guidelines](#track-guidelines) 
-  - [Track Designs](#track-designs)
-  - [Track Roster](#track-roster)
 - [Items](#items)
-  - [Item Overview](#item-overview)
-  - [Item Categories](#item-categories)
-  - [Item Design](#item-design)
-  - [Item Roster](#item-roster)
-- [Secrets](#secrets)
+  - [Item Overivew](#item-overview)
+  - [Item Design Philosophy](#item-design-philosophy)
+  - [Boost Items](#boost-items)
+  - [Defense Items](#defense-items)
+  - [Offense Items](#offense-items)
+  - [Hazard Items](#hazard-items)
 
 # Gameplay Design
 
-## Mechanics
+## Gameplay Overview
 
-In this game, the player will be driving a kart around the course as fast as possible in a race.
-The kart can drift around corners, which is intended for more competitive players.
-Also, players can throw and use items, which can be upgraded as well. These are intended to help level the playing field so anyone could hypothetically win.
+In this game, the player will be driving a kart around the course as fast as possible in a race. The kart can drift around corners, which is intended for more competitive players. Also, players can throw and use items, which can be upgraded as well. These are intended to help level the playing field so anyone could hypothetically win.
 
-## Game Flow
+### Single Player Experience
+
+> TODO
+
+### Multiplayer Experience
+
+> TODO
+
+## Gameplay Design Philosophy
 
 We want the flow of our game to be players entering a race, perhaps online with friends, and being able to enjoy a comfortable blend between strategic, competitive gameplay, but also an experience that's intended on being funny and engaging, so nobody would be upset if they lose. Our ideal "flow state" is a player who is focused on the gameplay, whilst still laughing and enjoying the company of their friends.
 
 ## Game Modes
 
-- Quick race
-  - The MVP
-- Grand prix
-- Time trial
-
-## Level and Track Design
-
-### Track Guidelines
-
-Requirements
-
-Each track needs the following:
-- 1 shortcut only accessible via a tier one boost item
-- 1 shortcut only accessible via a tier one offensive item
-- 1 very minor and short alternative path
-   - path A is X seconds long (simplest form is 1 second base) 
-   - path B is 2X seconds long (simplest form is 2 seconds base) but includes an item pickup
-     - If you have no other place for your "golden brick" this is a good starting default spot.
-
-### Track Designs
-
-4 tracks
-- Quarter Mile Corridor
-- Outer Campus Loop
-- Golisano 2nd Floor
-- Mobius Brick Strip
-- SAU
-- Gracie’s woods (squirrels)
-- The SHED
-- Global Village
-- Red Barn
-- Dorms Dining and other dorm-side spaces
-- "Tiger Tunnels"
-  - Inspired by the tunnels under the dorms
-
-Have the level design team pitch ideas
-- Polisini center upper loop
-- Tunnels under the dorms
-
-Names of the cups?
-- Undergrad cup
-- grad cup
-- student cup
-- teacher cup
-- IGM cup
-- college cup
-
-### Track Roster
-
-Cup 1
-- Campus Circuit
-- Dorm Room Derby
-- Tech House Turnpike
-- All-Nighter Expressway
-
-Cup 2 Potential Concepts
-- Quarter Mile
-- Ice Rink
-- The SHED
-- RIT Woods
+- Single Race (MVP)
+  - Complete a 3-lap race on a single track with NPC racers and/or online multiplayer.
+- Grand Prix
+  - Complete 3-lap races on 4 tracks in a row depending on the selected cup
+- Time Trial
+  - Complete a 3-lap race on a single track with no other players.
 
 ## Items
 
 ### Item Overview
 
-4 categories leveled up by bricks
+Our items are split into four categories based on their purpose within gameplay. We want these items to each be useful enough that the player would have a genuine strategy to consider when thinking about which items to grab. Also, players should consider whether to use their items immediately to get out of a pinch or gradually upgrade them for a greater reward.
 
-*Golden brick* instant level 4 
+#### Categories
 
-### Item Categories
+* [Boost Items](#boost-items)
+  1. [TigerClaw](#tier-1-tigerclaw)
+  2. [FizzyClaw](#tier-2-fizzyclaw)
+  3. [RocketClaw](#tier-3-rocketclaw)
+  4. [WarpClaw](#tier-4-warpclaw)
+* [Defense Items](#defense-items)
+  1. [Shield](#tier-1-shield)
+  2. [Tough Shield](#tier-2-tough-shield)
+  3. [Tougher Shield](#tier-3-tougher-shield)
+  4. [Toughest Shield](#tier-4-toughest-shield)
+* [Offense Items](#offense-items)
+  1. [Puck](#tier-1-puck)
+  2. [Homing Puck](#tier-2-homing-puck)
+  3. [Spiky Pucks](#tier-3-spiky-pucks)
+  4. [Flying Puck](#tier-4-flying-puck)
+* [Hazard Items](#hazard-items)
+  1. [Oil Spill](#tier-1-oil-spill)
+  2. [Fake Item Brick](#tier-2-fake-item-brick)
+  3. [Cracked Brick Wall](#tier-3-cracked-brick-wall)
+  4. [Blizzard](#tier-4-blizzard)
 
-Items have 4 categories:
-1. Offense
-2. Defense
-3. Trap
-4. Speed
+### Item Design Philosophy
 
-#### Item Category Color Guide
+> TODO
 
-| Item Category | Color Name | Color Code | Color |
-| :------------ | :--------- | :----------| :-----|
-| Offense       | Red        |            | ![red](media/images/red_16x16.png) |
-| Defense       | Blue       |            | ![blue](media/images/blue_16x16.png)|
-| Trap          | Yellow     |            | ![yellow](media/images/yellow_16x16.png)|
-| Speed         | Green      |            | ![green](media/images/green_16x16.png)|
+### Boost Items
 
-#### Design Thinking behind Color Choices:
+![boost icon](media/images/gameplay-design/items/item_icon_boost.png)
 
-- Overall template follows the standard game template of red, blue, yellow, green for 1,2,3,4 ordering.
-- Offense: Red
-  - Red is aggressive
-- Defense: Blue
-  - Blue is calming
-- Trap: Purple
-  - Purple matches the types of trap items we have. 
-  - Our first trap is an oil slick, which would lean in with a poisonous connotation
-- Speed: Green
-  - green means go
-  - green has life and energy. things with energy go fast? 
+#### Tier 1: TigerClaw
 
-### Item Design
+<img src="media/images/gameplay-design/items/boost-1.png" alt="boost tier 1" width="300"/>
 
-Our items are split into four categories, which each take up a different purpose within gameplay. We want these items to each be useful enough that the player would have a genuine strategy to consider when thinking about which items to grab- but also, to be able to consider whether it's worth it to use their items to quickly get out of a pinch, or upgrade them for awhile to use them much more effectively in the future.
+**About**
 
-Why the categories?
-- learnability
-- clear design spaces to occupy and cover
+> TODO
 
-Why the tier system?
-- We hope to give the illusion of interesting player choice within our guided gameplay balance.
+**Design** 
 
-### Item Roster
-
-Again items are organized into four categories:
-
-| |Category|Tier 1||Tier 2||Tier 3||Tier 4||
-| :--------|-|-:|:-|-----:|:-|------:|:-|------:|:-|
-| ![red](media/images/red_16x16.png)|[Offense](#offense-items)|<img src="media/images/gameplay-design/item_offense_tier_01_puck.png" width="64">|[Straight Puck](#straight-puck)|<img src="media/images/gameplay-design/item_red_shell.png" width="64">|[Homing Spikey Puck](#homing-spikey-puck)|<img src="media/images/gameplay-design/item_triple_red_shell.png" width="64">|[Triple Homing Spikey Puck](#triple-homing-spikey-puck)|<img src="media/images/gameplay-design/item_blue_shell.png" width="64">|[Flying First Place Homing Spikey Puck](#flying-first-place-homing-spikey-puck)|
-| ![blue](media/images/blue_16x16.png)|[Defense](#defense-items) ||[4 Second Shield](#4-second-shield)||[6 Second Shield](#6-second-shield)||[8 Second Reflecting Shield](#8-second-reflecting-shield)||[10 Second Reflecting and Bumping Shield](#10-second-reflecting-and-bumping-shield)|
-| ![yellow](media/images/yellow_16x16.png)|[Trap](#trap-items)||[Oil Slick](#oil-slick)||[Cracked Brick Wall](#cracked-brick-wall)||[Confused Ritchie](#confused-ritchie)||[Fake Power Up Block](#fake-power-up-block)|
-| ![green](media/images/green_16x16.png)|[Speed](#boost-items)||[Rocket Boost](#rocket-boost)||[Double Rocket Boost](#double-rocket-boost)||[Flying Rocket Boost](#flying-rocket-boost)||[Warp Boost](#warp-boost)|
-
-#### Offense Items
-1. [Straight Puck](#straight-puck)
-2. [Homing Spikey Puck](#homing-spikey-puck)
-3. [Triple Homing Spikey Puck](#triple-homing-spikey-puck)
-4. [Flying First Place Homing Spikey Puck](#flying-first-place-homing-spikey-puck)
-
-##### Straight Puck
-
-<img src="media/images/gameplay-design/item_offense_tier_01_puck.png" width="250">
-<img src="media/images/gameplay-design/item_green_shell.png" width="250">
-
-A tier one (base) level offensive projective. Here we hope to copy the design space of the "Green Shell" from the Mario Kart franchise. 
-
-**Design Space:** 
-- Quick, easy, simple.
-- Fast
-- Low cost
-- Easy to use, hard to master
-
-**Why would I upgrade**
-- N/A
-
-**Theming:** We hope to play with the theme of RIT hockey for this item.
-
-**Color**
-- maybe keep it black?
-- standard hockey puck color
-
-**Silhouette:**
-- Brainstorm with content concept design.
-- suggestion: 
-  - simple. 
-  - follow a hockey puck almost exactly
+> TODO
 
 ***
 
-##### Homing Spikey Puck
+#### Tier 2: FizzyClaw
 
-<img src="media/images/gameplay-design/item_offense_tier_01_puck.png" width="250">
-<img src="media/images/gameplay-design/item_red_shell.png" width="250">
+<img src="media/images/gameplay-design/items/boost-2.png" alt="boost tier 2" width="300"/>
 
-A tier two level offensive projective. Here we hope to copy the design space of the "Red Shell" from the Mario Kart franchise. 
+**About**
 
-**Design Space:** 
-- Helps with "rubber banding", but focuses on the short term goal.
-- focuses on the kart 1 place in front of user. 
-- easier to use than level one because of the homing feature
+> TODO
 
-**Why would I upgrade**
-- trade the instant time to use with waiting to gain the affordance not to aim, fire and forget, more helpful for less skilled players
+**Design** 
 
-**Theming:** We hope to play with the theme of RIT hockey for this item.
-
-**Color**
-- maybe switch it to red?
-- red is aggressive
-- shows that this item is slightly more aggressive than the tier one version
-
-**Silhouette:**
-Here, we should probably change the silhouette.
-- Brainstorm with content concept design.
-- we shouldn't rely on a color swap alone.
-- Failure of Mario Kart
-  - does not account for red/green color blind in their item design
-  - multiple accessibility points
-  - change color and silhouette
-- suggestion: Add spikes to the base puck?
-  - spike are triangular and pointy, which suggests aggression
-  - shows that this item is slightly more aggressive than the tier one version
-  - this addition in size/volume to the silhouette also suggests that this item is "more" than the tier one version, which it is because we added "homing"
-
-**Other Notes**
-- Maybe it spins as it travels towards its target
-- from a content space, we gain return on investment with this item time wise.
-   - if we make the previous tier item, we don't have much work to do on this item, we only slightly change its silhouette by adding a few spikes, and we do a color swap on our previous texture
-
-**Concept Images:**
-
-<img src="media/images/gameplay-design/item_offense_tier_02_homing_puck_concept_01.png" width="250">
+> TODO
 
 ***
 
-##### Triple Homing Spikey Puck
+#### Tier 3: RocketClaw
 
-<img src="media/images/gameplay-design/item_offense_tier_03_triple_homing_puck.png" width="250">
-<img src="media/images/gameplay-design/item_triple_red_shell.png" width="250">
+<img src="media/images/gameplay-design/items/boost-3.png" alt="boost tier 3" width="300"/>
 
-A tier three level offensive projective. Here we hope to copy the design space of the "Triple Red Shell" from the Mario Kart franchise. 
+**About**
 
-**Design Space:** 
-- Helps with "rubber banding", but focuses on the short/medium term goal.
-- focuses on the kart 1 place in front of user.
-- but more uses
-   - so you can hit a slightly further target a few times to catch up
-   - or hit multiple different targets  
+> TODO
 
-**Why would I upgrade**
-- More options for player choice
+**Design** 
 
-**Theming:** We hope to play with the theme of RIT hockey for this item.
-
-**Color**
-- should keep the same color as tier 2 this item functions the same
-
-**Silhouette:**
-- should keep the same silhouette as tier 2 this item functions the same
-
-**Other Notes**
-- from a content space, we gain return on investment with this item time wise.
-   - if we make the previous tier item, we instantly get this item complete as well
+> TODO
 
 ***
 
-##### Flying First Place Homing Spikey Puck
+#### Tier 4: WarpClaw
 
-<img src="media/images/gameplay-design/item_offense_tier_01_puck.png" width="250">
-<img src="media/images/gameplay-design/item_blue_shell.png" width="250">
+<img src="media/images/gameplay-design/items/boost-4.png" alt="boost tier 4" width="300"/>
 
-A level four (Final/Max) offensive projective. Here we hope to copy the design space of the "Spikey Shell", aka blue shell, from the Mario Kart franchise. 
+**About**
 
-**Design Space:** 
-- Helps with "rubber banding".
+> TODO
 
-**Why would I upgrade**
-- I need to target the player in first, but there are other racers in between me and 1st.
+**Design** 
 
-**Theming:** We hope to play with the theme of RIT hockey for this item.
-
-**Silhouette:**
-Here again, we should probably change the silhouette.
-- Brainstorm with content concept design.
-- suggestion: Add wings to the spikey homing puck?
-  - follows the template from before, but now adds "flying"
-
-**Other Notes**
-- from a content space, we gain return on investment with this item time wise.
-   - if we make the previous tier item, we don't have much work to do on this item, we only slightly change its silhouette by adding a two wings (should we animate flapping on those wings? - maybe not needed on the first pass), and we do a color swap on our previous texture
+> TODO
 
 ***
 
-#### Defense Items
-1. [4 Second Shield](#4-second-shield)
-2. [6 Second Shield](#6-second-shield)
-3. [8 Second Reflecting Shield](#8-second-reflecting-shield)
-4. [10 Second Reflecting and Bumping Shield](#10-second-reflecting-and-bumping-shield)
+### Defense Items
 
-##### 4 Second Shield
+![defense icon](media/images/gameplay-design/items/item_icon_defense.png)
 
-- Become invulnerable for 4 seconds
-- have projectiles that hit you (like a green shell) pop and be destroyed
+#### Tier 1: Shield
 
-***
+<img src="media/images/gameplay-design/items/defense-1.png" alt="defense tier 1" width="300"/>
 
-##### 6 Second Shield
+**About**
 
-- Become invulnerable for 6 seconds
-- have projectiles that hit you (like a green shell) pop and be destroyed
+> TODO
+
+**Design** 
+
+> TODO
 
 ***
 
-##### 8 Second Reflecting Shield
+#### Tier 2: Tough Shield
 
-- Become invulnerable for 8 seconds
-  - also have projectiles that hit you (like a green shell) bounce off you as if you were a wall
+<img src="media/images/gameplay-design/items/defense-2.png" alt="defense tier 2" width="300"/>
 
+**About**
 
-***
+> TODO
 
-##### 10 Second Reflecting and Bumping Shield
+**Design** 
 
-- Become invulnerable for 10 seconds
-- also have projectiles that hit you (like a green shell) bounce off you as if you were a wall
-- if you bump someone or hit someone with this shield, then they spin out as if they were hit by a green shell, banana, etc, etc
+> TODO
 
 ***
 
-#### Trap Items
-1. [Oil Slick](#oil-slick)
-2. [Cracked Brick Wall](#cracked-brick-wall)
-3. [Confused Ritchie](#confused-ritchie)
-4. [Fake Item Block](#fake-item-block)
+#### Tier 3: Tougher Shield
 
-##### Oil Slick
+<img src="media/images/gameplay-design/items/defense-3.png" alt="defense tier 3" width="300"/>
 
-- acts like a Mario kart banana
+**About**
 
-***
+> TODO
 
-##### Cracked Brick Wall
+**Design** 
 
-- for now for this item, 
-  - stub it out as a new level 2 item
-  - new temp function allows it to block a puck while maintaining oil slick behavior
+> TODO
 
 ***
 
-##### Confused Ritchie
+#### Tier 4: Toughest Shield
 
-- spawn a temp grey cylinder
-  - if the player drives through this object
-    - reverse controls for 10 seconds
-      - accelerate becomes backwards
-      - left becomes right
+<img src="media/images/gameplay-design/items/defense-4.png" alt="defense tier 4" width="300"/>
 
+**About**
 
-***
+> TODO
 
-##### Fake Item Block
+**Design** 
 
-- acts like a Mario kart fake item block
+> TODO
 
 ***
 
-#### Boost Items
-1. [Rocket Boost](#rocket-boost)
-2. [Double Rocket Boost](#double-rocket-boost)
-3. [Flying Rocket Boost](#flying-rocket-boost)
-4. [Warp Boost](#warp-boost)
+### Offense Items
 
-![Energy Drink Explosion!](media/images/gameplay-design/items/item_speed_tier_00_energy_drink.png)
+![offense icon](media/images/gameplay-design/items/item_icon_offense.png)
 
-##### Rocket Boost
+#### Tier 1: Puck
 
-- acts like a Mario kart mushroom
-- spawn a "rocket" on your kart (center back)
-- increase your speed by 100% for 3 seconds
+<img src="media/images/gameplay-design/items/puck-1.png" alt="offense tier 1" width="300"/>
 
-***
+**About**
 
-##### Double Rocket Boost
+> TODO
 
-- spawn two "rockets" on your kart (left back and left right)
-- increase your speed by 200% for 3 seconds
+**Design** 
+
+> TODO
 
 ***
 
-##### Flying Rocket Boost
+#### Tier 2: Homing Puck
 
-- lift your kart up in the air (above other karts on the road)
-  - helps you avoid hitting other karts and items
-- spawn two "rockets" on your kart (left back and left right)
-  - rockets are 2 times the size as the two rockets from previous tier
-  - white and blue flames on these rockets? give a sense of even hotter
-- increase your speed by 300% for 3 seconds
+<img src="media/images/gameplay-design/items/puck-2.png" alt="offense tier 2" width="300"/>
 
-***
+**About**
 
-##### Warp Boost
+> TODO
 
-- jump through a warp portal and move your kart up 3 map checkpoints
+**Design** 
+
+> TODO
 
 ***
 
-## Secrets
+#### Tier 3: Spiky Pucks
 
-We do not currently have any secrets implemented in the game. Though, we have a few plans to implement hidden or rare sound effects, or maybe a way to access our green developer stand-in character. Secrets will be implemented if we find enough time around the end of development to add them, and then will be documented further in this section.
+<img src="media/images/gameplay-design/items/puck-3.png" alt="offense tier 3" width="300"/>
+
+**About**
+
+> TODO
+
+**Design** 
+
+> TODO
+
+***
+
+#### Tier 4: Flying Puck
+
+<img src="media/images/gameplay-design/items/puck-4.png" alt="offense tier 4" width="300"/>
+
+**About**
+
+> TODO
+
+**Design** 
+
+> TODO
+
+***
+
+### Hazard Items
+
+![hazard icon](media/images/gameplay-design/items/item_icon_hazard.png)
+
+#### Tier 1: Oil Spill
+
+<img src="media/images/gameplay-design/items/trap-1.png" alt="hazard tier 1" width="300"/>
+
+**About**
+
+> TODO
+
+**Design** 
+
+> TODO
+
+***
+
+#### Tier 2: Fake Item Brick
+
+<img src="media/images/gameplay-design/items/trap-2.png" alt="hazard tier 2" width="300"/>
+
+**About**
+
+> TODO
+
+**Design** 
+
+> TODO
+
+***
+
+#### Tier 3: Cracked Brick Wall
+
+<img src="media/images/gameplay-design/items/trap-3.png" alt="hazard tier 3" width="300"/>
+
+**About**
+
+> TODO
+
+**Design** 
+
+> TODO
+
+***
+
+#### Tier 4: Blizzard
+
+<img src="media/images/gameplay-design/items/trap-4.png" alt="hazard tier 4" width="300"/>
+
+**About**
+
+> TODO
+
+**Design** 
+
+> TODO
