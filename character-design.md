@@ -241,7 +241,7 @@ Morgan is based on the character's designer Yazmin (Content Team Lead) during he
 
 * Level 1:
   
-  ![morgan level 1](media/images/aesthetic-design/characters/morgan/ref_morgan_lvl1.jpg)
+  <img src="media/images/aesthetic-design/characters/morgan/ref_morgan_lvl1.jpg" alt="morgan level 1" width="400"/>
 
 * Level 2:
   
@@ -439,8 +439,8 @@ Jamster was designed by an RIT alum and former RIT Game Dev Club E-board member 
 
 * Level 1:
   
-  ![jamster level 1a](media/images/aesthetic-design/characters/jamster/ref_jamster_lvl1a.jpeg)
-  ![jamster level 1b](media/images/aesthetic-design/characters/jamster/ref_jamster_lvl1b.jpeg)
+  <img src="media/images/aesthetic-design/characters/jamster/ref_jamster_lvl1a.jpeg" alt="jamster level 1a" width="400"/>
+  <img src="media/images/aesthetic-design/characters/jamster/ref_jamster_lvl1b.jpeg" alt="jamster level 1b" width="400"/>
 
 * Level 2:
   
