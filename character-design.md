@@ -337,7 +337,7 @@ Emma was inspired by an image of a [real RIT orientation leader (pictured on the
 
 * Level 1:
   
-  ![emma level 1](media/images/aesthetic-design/characters/emma/ref_emma_lvl1.png)
+  <img src="media/images/aesthetic-design/characters/emma/ref_emma_lvl1.png" alt="emma level 1" width="400"/>
 
 * Level 2:
   
@@ -386,7 +386,7 @@ Kai's name and personality is based on a high school friend of the character's d
 
 * Level 1:
   
-  ![kai level 1](media/images/aesthetic-design/characters/kai/ref_kai_lvl1.png)
+  <img src="media/images/aesthetic-design/characters/kai/ref_kai_lvl1.png" alt="kai level 1" width="400"/>
 
 * Level 2:
   
