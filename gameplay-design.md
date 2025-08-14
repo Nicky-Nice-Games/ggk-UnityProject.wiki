@@ -7,7 +7,6 @@
 - [Game Modes](#game-modes)
 - [Items](#items)
   - [Item Overivew](#item-overview)
-  - [Item Design Philosophy](#item-design-philosophy)
   - [Boost Items](#boost-items)
   - [Defense Items](#defense-items)
   - [Offense Items](#offense-items)
@@ -18,14 +17,6 @@
 ## Gameplay Overview
 
 In this game, the player will be driving a kart around the course as fast as possible in a race. The kart can drift around corners, which is intended for more competitive players. Also, players can throw and use items, which can be upgraded as well. These are intended to help level the playing field so anyone could hypothetically win.
-
-### Single Player Experience
-
-> TODO
-
-### Multiplayer Experience
-
-> TODO
 
 ## Gameplay Design Philosophy
 
@@ -69,10 +60,6 @@ Our items are split into four categories based on their purpose within gameplay.
   * [Tier 3: Cracked Brick Wall](#tier-3-cracked-brick-wall)
   * [Tier 4: Blizzard](#tier-4-blizzard)
 
-### Item Design Philosophy
-
-> TODO
-
 ### Boost Items
 
 ![boost icon](media/images/gameplay-design/items/item_icon_boost.png)
@@ -87,7 +74,7 @@ This energy drink is quite familiar to students on campus. It gives the player a
 
 **Design** 
 
-> TODO
+TigerClaw is a reference to Monster™ energy drinks with a similar claw design on the front of the can, although it uses RIT's signature orange aesthetic instead.
 
 ***
 
@@ -101,7 +88,7 @@ This alternate flavor of TigerClaw gives a LOT more energy... It gives the playe
 
 **Design** 
 
-> TODO
+As an upgraded version of TigerClaw, it felt fitting to give FizzyClaw a radioactive green color to give a more energy-like appearance.
 
 ***
 
@@ -115,7 +102,7 @@ Do you... even drink them at this point? RocketClaw gives the player a 1.75x boo
 
 **Design** 
 
-> TODO
+RocketClaw was designed to retrofit an alternative idea for the boost items into our current energy drink theming. However, this design appears more like a jetpack than a regular rocket since it better matches the item's in-game functionality.
 
 ***
 
@@ -129,7 +116,7 @@ Cracking open a WarpClaw teleports the player quite a distance on the course, an
 
 **Design** 
 
-> TODO
+Originally designed as a singular black hole, WarpClaw fits into the "Claw" brand of energy drinks with a teleporting can.
 
 ***
 
@@ -147,7 +134,7 @@ This item generates a force field that will protect the user for four seconds.
 
 **Design** 
 
-> TODO
+Most games use shields to communicate defense or blocking, so it felt natural to reinforce that here as well.
 
 ***
 
@@ -161,7 +148,7 @@ This upgraded version of the shield protects the user for six seconds.
 
 **Design** 
 
-> TODO
+The Tough Shield is visually upgraded from the original shield with a lightning bolt to symbolize an increase in power.
 
 ***
 
@@ -175,7 +162,7 @@ This shield protects the user for eight seconds. Surely it can't get better than
 
 **Design** 
 
-> TODO
+The Tougher Shield ties into the Tier 4 design with a color change, making it visually distinct from the previous shields.
 
 ***
 
@@ -189,7 +176,7 @@ Whoa! This shield protects the user for ten seconds, but also stuns people that 
 
 **Design** 
 
-> TODO
+The Toughest Shield uses same effects as the previous upgraded shields, but showcases the most powerful elements of each of them.
 
 ***
 
@@ -207,7 +194,7 @@ A clean, offensive item you can throw in a straight line, to slow down an oppone
 
 **Design** 
 
-> TODO
+Our projectiles consist of hockey pucks as a nod to RIT's hockey team and hockey fans in general. The flames give the puck a more impactful look.
 
 ***
 
@@ -221,7 +208,7 @@ This upgraded version of the puck chases after the next player in front of you. 
 
 **Design** 
 
-> TODO
+Both the Homing Puck and Spiky Pucks have a crosshair to indicate their gameplay purpose, as well as a color palette change to show a visual difference.
 
 ***
 
@@ -235,7 +222,7 @@ What's better than one homing puck? Three of them! They've even got spikes now f
 
 **Design** 
 
-> TODO
+The Spiky Pucks share a similar design to the Homing Puck with the addition of spikes to illustrate the upgrade.
 
 ***
 
@@ -249,7 +236,7 @@ This puck chases down whichever player is currently in first place, and then swo
 
 **Design** 
 
-> TODO
+A spiky puck with wings is the most theatening iteration of the pucks with a more vibrant flame trailing behind.
 
 ***
 
@@ -267,7 +254,7 @@ Releases a puddle of oil behind your kart, stunning and causing anyone who runs 
 
 **Design** 
 
-> TODO
+Oil spills have been historically used in kart racing games as an obvious obstacle, and the bubbles coming out of the puddle give a more hazardous look.
 
 ***
 
@@ -281,7 +268,7 @@ This upgraded hazard places a fake item brick behind your kart, which will stun 
 
 **Design** 
 
-> TODO
+The Fake Item Brick is a painted cardboard box resembling regular item brick, although the in-game appearance slightly differs. The golden sheen on the box has a mesmerizing appearance that hopes to trick people into grabbing it.
 
 ***
 
@@ -295,7 +282,7 @@ This sizable brick wall is pretty tough for players to avoid. They can crash thr
 
 **Design** 
 
-> TODO
+The cube shape of the Cracked Brick Wall fits better in the icon display than a full horizontal wall, but both the icon and in-game appearance have visible cracks along its faces.
 
 ***
 
@@ -309,4 +296,4 @@ This spawns a large blizzard on the road, which is very difficult to avoid. Driv
 
 **Design** 
 
-> TODO
+The Blizzard resembles a weather forecast icon with enlarged snowflakes that are easier to see at a glance.
