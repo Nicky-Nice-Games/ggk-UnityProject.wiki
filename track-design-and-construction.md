@@ -161,7 +161,6 @@ Below are the steps to turn a racetrack from an idea into a usable game piece.
 2. Add a plane and modify it to be 40m in the X direction and 5m in the Y direction.
 3. Select the plane, open **Edit Mode** and use the **Loop Cut** tool to make 8 subdivisions. Return to **Object Mode**.
     - Adding subdivisions is important for keeping the track smooth. Without subdivisions, lifting the track results in a blocky shape that functions like a ramp. This sends the kart into the air, preventing any steering or drifting.
-    - (INSERT IMAGE OF SUBDIVIDED PLANE NEXT TO ONE WITHOUT)
 4. Create a **Path**, open its **Data** panel and change the **Twist Method** to **Z-Up**.
     - Scaling the path is optional, it mostly just helps to see it better. If you choose to scale it, make you scale the Z-axis as well. Otherwise, the track will twist in on itself.
     - Setting the **Twist Method** to **Z-Up** prevents the track from bending in unforeseen ways when it lifts off of the base level.
@@ -179,14 +178,15 @@ Below are the steps to turn a racetrack from an idea into a usable game piece.
 - Do not make a path that goes directly from a straightaway into a curve. Always add another point just before the curve starts. This prevents the curve from inadvertently bending the straightaway segment.
 - Curves should be banked towards the inside. Select the points that make up the curve and use CTRL+T to tilt them. Do not tilt more than +/- 7.5 degrees to keep the curve easily traversable and to prevent extreme track steepness.
     - Some curves will bank in the positive direction, others in the negative. The correct direction is always towards the inside, with
-    the narrower part of the curve lower than the wider part. (INSERT IMAGE HERE)
+    the narrower part of the curve lower than the wider part.
     - After banking, the points that were tilted may need to be lifted upwards by a meter or so to stay level with its original position.
     - Curved track that moves upwards can end up with difficult to fix overlapping sections after banking, as pictured below. The best way to fix this is by banking the points more so that the top and bottom are more level before applying the modifiers. Then, it will be much easier to merge the vertices to ensure a smooth track.
         - ![The overlap of a banked track that reaches upwards.](media/images/level-design/raised_curve_overlap_before.png)
         - ![The above picture, but corrected with a counter-bank at specific points.](media/images/level-design/raised_curve_overlap_after.png)
 - After merging, track pieces may intersect each other. The quickest fix is to enter edit mode, select vertices of intersecting faces, press ‘M’ to open merge options, and merge to center. This should smooth the track back out, and the vertices can always be manually adjusted.
-    - To ensure smoothness, all of the faces should be quads following the merges. 
-    - (INSERT IMAGES OF BEFORE AND AFTER).
+    - To ensure smoothness, all of the faces should be quads following the merges. Do not leave any triangular faces, they are not smooth.
+    - ![Before Merging the Points](/UnityProject.wiki/media/images/level-design/merge_points_before.png)
+    - ![After Merging the Points](/UnityProject.wiki/media/images/level-design/merge_points_after.png)
 - As mentioned in Track Standards, turns should be doable without needing to drift or leaving the main road.
 
 ### 6: Export and Import into Unity
