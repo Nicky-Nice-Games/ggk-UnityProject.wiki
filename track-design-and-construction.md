@@ -185,8 +185,8 @@ Below are the steps to turn a racetrack from an idea into a usable game piece.
         - ![The above picture, but corrected with a counter-bank at specific points.](media/images/level-design/raised_curve_overlap_after.png)
 - After merging, track pieces may intersect each other. The quickest fix is to enter edit mode, select vertices of intersecting faces, press ‘M’ to open merge options, and merge to center. This should smooth the track back out, and the vertices can always be manually adjusted.
     - To ensure smoothness, all of the faces should be quads following the merges. Do not leave any triangular faces, they are not smooth.
-    - ![Before Merging the Points](/UnityProject.wiki/media/images/level-design/merge_points_before.png)
-    - ![After Merging the Points](/UnityProject.wiki/media/images/level-design/merge_points_after.png)
+    - ![Before Merging the Points](media/images/level-design/merge_points_before.png)
+    - ![After Merging the Points](media/images/level-design/merge_points_after.png)
 - As mentioned in Track Standards, turns should be doable without needing to drift or leaving the main road.
 
 ### 6: Export and Import into Unity

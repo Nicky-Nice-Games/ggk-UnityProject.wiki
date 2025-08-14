@@ -12,7 +12,7 @@
 # Tech House Turnpike Design Document
 # Overview
 - Track Name: Tech House Turnpike
-![Image of the Tech House Turnpike track](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/track_techhouse.png)
+![Image of the Tech House Turnpike track](media/images/design-doc-tech-House-turnpike/track_techhouse.png)
 - Cup 1-3
 - Difficulty: Unique
 - A rip-roaring multi-floor adventure through a computer lab.
@@ -25,22 +25,22 @@
     - The general layout stayed the same, but the name changed to avoid potential legal issues.
 
 #### Initial Sketches
-![Initial Sketch of first and second floors](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/v1_floor1_floor2.jpg)
-![Initial Sketch of third floor](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/v1_floor3.jpg)
+![Initial Sketch of first and second floors](media/images/design-doc-tech-House-turnpike/v1_floor1_floor2.jpg)
+![Initial Sketch of third floor](media/images/design-doc-tech-House-turnpike/v1_floor3.jpg)
 
 #### Initial Build
-![Initial Build of Tech House Turnpike](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/v1_model.png)
+![Initial Build of Tech House Turnpike](media/images/design-doc-tech-House-turnpike/v1_model.png)
 - Much too large to be used in the game.
 
 ### Major Design Changes
 #### V1.2
 ##### Sketches
-![Sketch of first floor](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/v1.2_floor1.jpg)
-![Sketch of second floor](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/v1.2_floor2.jpg)
-![Sketch of third floor](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/v1.2_floor3.jpg)
+![Sketch of first floor](media/images/design-doc-tech-House-turnpike/v1.2_floor1.jpg)
+![Sketch of second floor](media/images/design-doc-tech-House-turnpike/v1.2_floor2.jpg)
+![Sketch of third floor](media/images/design-doc-tech-House-turnpike/v1.2_floor3.jpg)
 
 ##### Model
-![Model of Tech House Turnpike V1.2](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/v1.2_model.png)
+![Model of Tech House Turnpike V1.2](media/images/design-doc-tech-House-turnpike/v1.2_model.png)
 
 Change Log:
 - Much smaller than the initial version. However, it was a massive overcorrection that ended up being too small.
@@ -48,7 +48,7 @@ Change Log:
 
 #### V2.3
 ##### Model
-![Model of Tech House Turnpike V2.3](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/v2.3_model.png)
+![Model of Tech House Turnpike V2.3](media/images/design-doc-tech-House-turnpike/v2.3_model.png)
 
 Change Log:
 - The height of banked curves was significantly reduced.
@@ -59,7 +59,7 @@ Change Log:
 - Changed the 3rd floor to have a jump over the second floor. Ramps were added in Unity to get the player up there.
 
 #### V3.2
-![Model of Tech House Turnpike V3.2](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/v3.2_model.png)
+![Model of Tech House Turnpike V3.2](media/images/design-doc-tech-House-turnpike/v3.2_model.png)
 
 Change Log:
 - The straight sections of the track were lengthened again to allow for more boosting.
@@ -67,7 +67,7 @@ Change Log:
 - Part of the outside spiral was straightened out to allow for drift boosting.
 
 #### V4.2
-![Model of Tech House Turnpike V4.2](/UnityProject.wiki/media/images/design-doc-tech-House-turnpike/v4.2_model.png)
+![Model of Tech House Turnpike V4.2](media/images/design-doc-tech-House-turnpike/v4.2_model.png)
 
 Change Log:
 - The outside spiral was replaced with a big turn that slopes downward.

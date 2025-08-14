@@ -13,7 +13,7 @@
 ## Overview
 - Track Name: All-Nighter Expressway
 
-![Image of All-Nighter Expressway track](/UnityProject.wiki/media/images/design-doc-allnighter-expressway/allnighter_expressway_track_image.png)
+![Image of All-Nighter Expressway track](media/images/design-doc-allnighter-expressway/allnighter_expressway_track_image.png)
 - Cup 1-4
 - Difficulty: Hard
 - This track takes place in a dream, hence the strange atmosphere and unique design, and has no guardrails to help navigate the course.
