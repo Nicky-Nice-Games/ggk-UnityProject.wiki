@@ -1,12 +1,15 @@
 # Aesthetic Design Contents
 
 - [Theming](#theming)
+- [Narrative](#narrative)
 - [Look and Feel](#look-and-feel)
   - [Color Palette](#color-palette)
     - [Color Palette Design Thinking](#color-palette-design-thinking)
     - [Color Palette Guidelines](#color-palette-guidelines)
     - [Color References and Hex Codes](#color-references-and-hex-codes)
-- [Narrative](#narrative)
+- [UI Design](#ui-design)
+  - [Typography](#typography)
+  - [Menu Mockups](#menu-mockups)
 - [Audio](#audio)
   - [Audio Inspiration](#audio-inspiration)
   - [Audio Theming](#audio-theming)
@@ -25,9 +28,13 @@
 
 Our game is a whimsical, RIT-themed racing experience focused on the IGM department. Drawing visual inspiration from Mario Kart 64, the game leans into a nostalgic, low-poly aesthetic with exaggerated, cartoonish characters environments. Each racer represents a quirky archetype of an IGM student- nerdy tech wizards, tired artists, wired academic weapons– brought to life with bold colors and playful tracks. Tracks are set across imaginative renditions of RIT landmarks like the Global Village, the SHED, the Quarter Mile, and even a freshman dorm, all stylized in a low poly 3D look. The tone is light-hearted and chaotic, celebrating the creativity, diversity, and caffeine-fueled chaos surrounding IGM student life.
 
+## Narrative 
+
+Gizmo, the spirit of IGM, has set up multiple game-style race tracks throughout the RIT campus! Joined by multiple students who have stayed local during the summer and the RGDC mascot Jamster, Gizmo seeks to have a fun time before the summer term comes to an end. But don't worry; he will restore the campus back to it's original state to welcome in students for their fall classes.
+
 ## Look and Feel
 
-The game captures a playful, nostalgic atmosphere through a low-poly visual style. Environments and characters are rendered in chunky, low-poly 3D models reminiscent of earlier Mario Kart titles with vibrant textures and angular proportions. The color palette is bold and saturated, with strong contrasts to emphasize gameplay elements and track hazards. The UI is clean and similarly inspired by retro racing games; and draws the player to the center, where their racer is located.
+The game captures a playful, nostalgic atmosphere through a low-poly visual style. Environments and characters are rendered in chunky, low-poly 3D models reminiscent of earlier Mario Kart titles with vibrant textures and angular proportions. The color palette is bold and saturated, with strong contrasts to emphasize gameplay elements and track hazards.
 
 **Aesthetic Moodboard**
 
@@ -123,9 +130,20 @@ Skin Tone 7 | 3C1E14
 
 *Note: the skin tones are listed in order from lightest (top) to darkest (bottom).*
 
-## Narrative 
+## UI Design
 
-Gizmo, the spirit of IGM, has set up multiple game-style race tracks throughout the RIT campus! Joined by multiple students who have stayed local during the summer and the RGDC mascot Jamster, Gizmo seeks to have a fun time before the summer term comes to an end. But don't worry; he will restore the campus back to it's original state to welcome in students for their fall classes.
+The UI is clean and similarly inspired by retro racing games with a greyscale checkerboard motif. The orange and red gradient on most menus adds a pop of color that draws the player's attention to the most important elements. With a few exceptions, the right half of a menu is for selecting or interacting and the left half is for previewing your selection. The exceptions are the lobby and settings menus that can't be cleanly divided into two sections; these menus omit the gradient stripe and center all the content below the title.
+
+### Typography
+
+Our primary font is [Racing Sans One](https://fonts.google.com/specimen/Racing+Sans+One), a rounded yet energetic font that's used on majority of the game's UI and buttons. Certain stylistic graphics may use the font [Next Bravo](https://www.dafont.com/next-bravo.font), typically accompanied by a thick outline and solid dropshadow. Next Bravo is not as legible as Racing Sans One and should only be used in contexts where legibility is not a priority (i.e. "1st", "2nd", "3rd"). Although not used in the game, [Poppins](https://fonts.google.com/specimen/Poppins) is an acceptable typeface for body text or fine print.
+
+### Menu Mockups
+
+![basic menu](media/images/aesthetic-design/menus/menu_basic.png)
+![character menu](media/images/aesthetic-design/menus/menu_char.png)
+![color menu](media/images/aesthetic-design/menus/menu_color.png)
+![in-game menu](media/images/aesthetic-design/menus/menu_hud.png)
 
 ## Audio
 
