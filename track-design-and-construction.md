@@ -1,4 +1,6 @@
 # Track Design and Construction Contents
+- [Responsibilities](#responsibilities)
+- [Track List and Design Documents](#track-list-and-design-documents)
 - [Track Standards](#track-standards)
     - [Standard Measurements](#standard-measurements)
     - [Track Guidelines](#track-guidelines)
@@ -23,7 +25,28 @@
 
 
 # Track Design and Construction
-This page documents the Level Design team's process and standards for building tracks. If you are a new member of the level design team, make sure to read though the whole page before starting to make a level.
+This page documents the Level Design team's process and standards for building tracks. If you are a new member of the level design team, make sure to read though this entire document before starting to make a level.
+
+## Responsibilities
+As level designers, your overarching responsibility is to make the race tracks for the game. Below is a more detailed list of what that entails.
+- Create proposals and proofs of concent to pitch to the Production team
+- Understand how the game works as you design. You can learn more [on the GSP documentation page](/UnityProject.wiki/gameplay-design.md)
+- Sketch track layouts
+- Model track layouts
+- Greybox the scenery
+- Decorate the scene
+- Implement finished visual and programmed game assets from both the Content and GSP teams
+- Test and refine the tracks over time
+    - QA will be assistting in this area
+- Creating and updating GitHub issues
+    - Since iterating levels tends to have a long list of sub-tasks, it is reccomended to make one issue containing a checklist.
+- Anything else the Production team requires of you
+
+## Track List and Design Documents
+- [1-1 Campus Circuit](/UnityProject.wiki/deign-doc-campus-circuit.md)
+- [1-2 Dorm Room Derby]() Link coming soon
+- [1-3 Tech House Turnpike](/UnityProject.wiki/deign-doc-tech-house-turnpike.md)
+- [1-4 All-Nighter Expressway]() Link coming soon
 
 ## Track Standards
 ### Standard Measurements
@@ -37,10 +60,11 @@ This page documents the Level Design team's process and standards for building t
 Each track must contain the following:
 - 1 shortcut only accessible via a minimum tier 1 boost item.
 - 1 shortcut accessible via a minimum tier 1 offensive item.
+    - There should also be a source of offensive items leading to this shortcut.
 - 1 minor and short alternative path.
- - Path A is X seconds long.
- - Path B is 2X seconds long, but includes item pickups.
-- At least 1 Golden Brick spawn location.
+    - Path A is X seconds long.
+    - Path B is 2X seconds long, but includes item pickups.
+- Alternatively, some of these paths can be substituted for other shortcuts or skips.
 
 ### Completion Times
 | Completion    | With Items | Without Items |
@@ -52,6 +76,7 @@ Each track must contain the following:
 - Gravity faces downwards so no vertical loops or sharp elevation changes.
 - Turns should be doable on the main track without the need to drift.
 - Skips should only be intentionally placed in order to avoid the possibility of missing checkpoint triggers.
+    - By default, a racer can skip up to 10 checkpoints at a time without being locked out of completing a lap.
 - In the case of branching paths, work to prevent players from going the wrong way after the paths re-merge.
 
 ## Track Files Repository and Storage Standards
@@ -82,6 +107,7 @@ The folders in the repository are listed as follows:
     - Example: GolisanoGollege_V1.png
         - The file type is less important for sketch images, just make sure it is one that Windows and Mac machines can open by default.
 - All naming conventions use underscores to separate components and CamelCase for words to keep names shorter.
+- "X" and "Y" are substitutes for version numbers.
 
 
 ## Steps To Completion
@@ -110,7 +136,7 @@ Below are the steps to turn a racetrack from an idea into a usable game piece.
     - Nightmare Kart
 
 ### 3: Level Sketching
-1. Adhere to graph paper if available, otherwise follow a consistent measurement following the Track Standards.
+1. Adhere to graph paper if available, otherwise follow a consistent measurement following the [Track Standards](#track-standards).
     - If using graph paper, note the scale of the squares.
     - Otherwise, mark the distance of each track segment.
 2. At minimum, sketch the top and side views.
@@ -159,6 +185,7 @@ Below are the steps to turn a racetrack from an idea into a usable game piece.
         - ![The overlap of a banked track that reaches upwards.](media/images/level-design/raised_curve_overlap_before.png)
         - ![The above picture, but corrected with a counter-bank at specific points.](media/images/level-design/raised_curve_overlap_after.png)
 - After merging, track pieces may intersect each other. The quickest fix is to enter edit mode, select vertices of intersecting faces, press ‘M’ to open merge options, and merge to center. This should smooth the track back out, and the vertices can always be manually adjusted.
+    - To ensure smoothness, all of the faces should be quads following the merges. 
     - (INSERT IMAGES OF BEFORE AND AFTER).
 - As mentioned in Track Standards, turns should be doable without needing to drift or leaving the main road.
 
@@ -177,39 +204,51 @@ Below are the steps to turn a racetrack from an idea into a usable game piece.
     - In the [Squadaloo tutorial](https://www.youtube.com/watch?v=P8g-LnM3KtY), he recommends changing the scale of the export to 0.01. You can still do this, but Unity does this by default. In Unity, you will have to uncheck the box that says **"Convert to Scene Units"**.
 
 #### Import into Unity
-- Drag and drop the FBX file into the Unity project folder named **Tracks**.
-- The track model will be imported as a **Packed Prefab** containing all of the individual pieces in the FBX file. These pieces cannot be reordered in Unity's hierarchy, but they can still have their own unique Unity components like scripts, materials and colliders.
+1. Drag and drop the FBX file into the Unity project folder named **Tracks**.
+2. The track model will be imported as a **Packed Prefab** containing all of the individual pieces in the FBX file. These pieces cannot be reordered in Unity's hierarchy, but they can still have their own unique Unity components like scripts, materials and colliders.
     - To unpack the prefab, it must first be added to the hierarchy. Then, right-click and select **Unpack Prefab**. The track can now be reordered, but will no longer update when changes are made to the original prefab.
-- To add the track to the scene, drag it from the Tracks folder into the hierarchy.
+3. To add the track to the scene, drag it from the Tracks folder into the hierarchy.
     - This way, the track model will be at position (0,0,0) without requiring further action.
+4. On every piece of road, add a **Nav Mesh Modifier Component**. This is helpful for the GSP team later.
 - Begin working on your track in the LD (for Level Design) scene. The GSP scene for implementing gameplay. This way, work can be done in both scenes without causing merge conflicts.
+
+#### The Two Scenes
+- Each level will have two scenes: LD_TrackName for the level design team to begin building the track, and a GSP scene for implementing gameplay elements.
+- The scenes are split as a precaution to help prevent merge conflicts and to help making builds smoother.
+- The GSP scene should **ALWAYS** be ready to build if you push it to the branch. **NEVER** push this scene until it is ready to play.
+- The LD scene is used to make changes to the track, especially big changes such as importing a new version of the track.
+- To help with managing changes, all components of the track (including the road, decorations, greyboxing, ramps, boost pads, etc) can be saved in a prefab. This prefab can be easily imported into the other scene, and small changes can be applied between scenes by overriding the prefab.
+    - Gameplay elements such as UI, item boxes and checkpoints do not have to be included in this prefab. Only components of the track itself.
 
 ### 7: Greyboxing
 - Add any notable structures as basic geometry to the track
     - Give these structures basic Unity colliders if the player is expected to touch them
 - Ensure measurements are appropriately scaled for unity in the tracks import settings
 - Apply dev textures to the road and applicable structures (see [Texturing](#8-texturing) below)
-
-- Greyboxing can be done in either Unity or Blender, whichever works best for you.
+- Greyboxing can be done in either Unity or Blender, whichever works best for you
+- Note: you are free to use existing assets instead of greybox versions at your own discretion. When this guide was made, this was not an option, and thus the workflow and guide are subject to change.
 
 #### Greyboxing in Blender
 Blender offers more precision for modeling than Unity due to its measurement tools. Blender is especially helpful for greyboxing indoor spaces on tracks. All greyboxed elements can be exported in the same FBX file as the track, or in their own file(s). Below are some tips and guidelines to use Blender effectively for greyboxing.
 
 ##### General
 - To organize assets, parent them to empty objects in Blender. Blender's collections do not transfer over to Unity, but empty objects do. Unorganized assets will be sorted alphabetically in Unity by default.
-- Greybox flooring and/or ground should be approximately 0.2m lower than the track. This prevents the track and floor from clipping through each other. It is safe for the floors to cut through the middle of the extruded track, the colliders will not cause issues in Unity.
+- Greybox flooring and/or ground should be approximately 0.1m lower than the track. This prevents the track and floor from clipping through each other. It is safe for the floors to cut through the middle of the extruded track, the colliders will not cause issues in Unity.
     - For best results, set your Blender view settings so that **Clip Start** is 0.5m. This way, it will be more obvious where the floor and track are clipping through each other.
-- For the sake of your future self and others, use a more explicit naming convention than "Wall 1", "Wall 2", etc. Name an object what it is supposed to represent, and potentially include the name of the material it should have in Unity.
-- In Unity, components inside the prefab imported from Blender will remember their Z-axis as up.
+- For the sake of your future self and others, use a more explicit naming convention than "Wall 1", "Wall 2", etc. Name an object what it is supposed to represent, and ideally include the name of the material it should have in Unity.
+- In Unity, objects inside the prefab imported from Blender will remember their Z-axis as up and down, instead of the Y-axis.
 
 ##### Indoor Spaces
-- First off, note how tall the space should be. The kart is about 5.5m tall, and you will want at the bare minimum 2m between the top of the kart and the ceiling. 10m is a safe height, even if the track lifts a few meters off the ground.
+- First, note how tall the space should be. The kart is about 5.5m tall, and you will want at the bare minimum 3m between the top of the kart and the ceiling. 10m is a safe height, even if the track lifts a few meters off the ground.
 - Flat surfaces like walls, ceilings and floors can be made out of a plane if they can only be seen from one direction. Otherwise, it is best to use a rectangular prism over multiple planes to represent one such surface.
-    - Example: In the Golisano Gridlock track, the ceiling tiles around the open atrium are rectangular prisms because the player can see them from several angles and expects them to have some thickness. But most of the outer walls are planes because the player cannot see them from any other angle.
+    - Example: In the Tech House track, the ceiling tiles around the open atrium are rectangular prisms because the player can see them from several angles and expects them to have some thickness. But most of the outer walls are planes because the player cannot see them from any other angle.
     - Note that in Unity, planes can only be seen from one side. For example, if the camera moves into a wall, the player's view will not be obstructed. However, you should ensure the camera does not show only the skybox should this happen.
         - Also very important to note that mesh colliders on planes tend to be one-sided, so players can pass through the invisible back. It is best to use box colliders to prevent this unwanted behavior.
 - For multi-level tracks, ceiling tiles should be 0.01m lower than the bottom of floor tiles. This distance is small enough that players will not notice, but large enough that Unity will not try to render them on top of each other, resulting in visual glitches.
     - Since these floors and ceilings are in close proximity, only put colliders on the floors when in Unity. Giving the floor a box collider will allow it to handle the above ceiling's collisions while lowering resource usage.
+- It is best for connected floor and ceiling pieces to be large pieces divided by material to achieve proper scaling. The UVs of these pieces also need to be unwrapped at the same scale or the Unity material will appear as different sizes.
+    - Example: in Tech House Turnpike, all of the green tiled floor models are a singular large piece. Originally, they were made of several smaller pieces, but the green tile pattern was a different size on each piece.
+    - Note: it could be possible to have multiple floor pieces and ensure their UVs are the same scale. There was not time in development to test this hypothesis.
 
 
 #### Placing Side Bumps
@@ -230,8 +269,11 @@ The red and white **Side Bumps** are used to mark where the main track ends and 
 
 #### Placing Guardrails
 Guardrails are used to prevent karts from falling off the track in unintended places. They can be built with a **Spline Instantiate Component** and by following the same process as [placing the side bumps above](#placing-side-bumps).
+- There are also end cap prefabs labeled as "left" and "right" in the prefabs folder. These pieces are to be made children of the instantiated spline and positioned manually. It is best to add these last, once the guardrail will no longer need adjustments.
+    - The **Spline Instantiate Component** does not allow for multiple models to be placed in a specific order, but the end caps are used to inform players of where guardrails start and end.
 - **Important Note** Splines can have multiple **Spline Instantiate Components** if you found it more efficient to place guardrails and sidebumps at the same time. You will not have as much control over either, but you will save time.
     - Do *NOT* try to add them to the same **Spline Instantiate Component**, as the models will alternate rather than both fully populating the spline.
+- The prefabs folder contains multiple guardrail prefab variants labeled with the height of their colliders.
 
 ### 8: Texturing
 - Final texturing should only be done when you are 100% sure that no more changes will be made to the track or environment.
