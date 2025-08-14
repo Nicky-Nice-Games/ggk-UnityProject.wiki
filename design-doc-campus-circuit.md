@@ -8,6 +8,7 @@
 - Cup 1-1
 - Difficulty: Beginner
 - A nice and breezy introduction to Gizmo Go-Kartz!
+- [Link to One-Pager](https://www.canva.com/design/DAGpOu8Dotc/WZoa-d0yTLqq1_VD6N4Udg/edit)
 
 ## Design Process
 ### Initial Plan
