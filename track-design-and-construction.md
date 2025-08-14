@@ -44,7 +44,7 @@ As level designers, your overarching responsibility is to make the race tracks f
 
 ## Track List and Design Documents
 - [1-1 Campus Circuit](/UnityProject.wiki/design-doc-campus-circuit.md)
-- [1-2 Dorm Room Derby]() Link coming soon
+- [1-2 Dorm Room Derby](/UnityProject.wiki/design-doc-dorm-room-derby.md)
 - [1-3 Tech House Turnpike](/UnityProject.wiki/design-doc-tech-house-turnpike.md)
 - [1-4 All-Nighter Expressway](/UnityProject.wiki/design-doc-allnighter-expressway.md)
 
