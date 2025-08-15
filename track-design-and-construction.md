@@ -290,14 +290,14 @@ Guardrails are used to prevent karts from falling off the track in unintended pl
 ## Tutorial Master List
 
 ### Blender Tutorials
-[Building a Track in Blender Tutorial](https://www.youtube.com/watch?v=P8g-LnM3KtY) Thank you to Squadaloo for making this video!
-[UV Unwrapping in Blender 4.3](https://www.youtube.com/watch?v=J7iZd6mv7VA)
-[Fixing Blender "Slow Zoom"](https://www.youtube.com/watch?v=gmXEtKW5otQ&t=45s)
+- [Building a Track in Blender Tutorial](https://www.youtube.com/watch?v=P8g-LnM3KtY) Thank you to Squadaloo for making this video!
+- [UV Unwrapping in Blender 4.3](https://www.youtube.com/watch?v=J7iZd6mv7VA)
+- [Fixing Blender "Slow Zoom"](https://www.youtube.com/watch?v=gmXEtKW5otQ&t=45s)
 
 ### Unity Tutorials
-[Unity Draw Spline Tutorial](https://docs.unity3d.com/Packages/com.unity.splines@2.6/manual/create-a-spline.html)
-[Unity Convert Spline to Mesh]()
-[Unity Populate Models Along Spline](https://docs.unity3d.com/Packages/com.unity.splines@2.6/manual/instantiate-component.html)
-[GSP's Tutorial on Track Setup](https://docs.google.com/document/d/1wQtXcFxN9XulKQ0ts0SHugmSvphuwU5Nuyoqr4L7RME/edit?tab=t.0#heading=h.xftmdwpqi7u1)
+- [Unity Draw Spline Tutorial](https://docs.unity3d.com/Packages/com.unity.splines@2.6/manual/create-a-spline.html)
+- [Unity Convert Spline to Mesh]()
+- [Unity Populate Models Along Spline](https://docs.unity3d.com/Packages/com.unity.splines@2.6/manual/instantiate-component.html)
+- [GSP's Tutorial on Track Setup](https://docs.google.com/document/d/1wQtXcFxN9XulKQ0ts0SHugmSvphuwU5Nuyoqr4L7RME/edit?tab=t.0#heading=h.xftmdwpqi7u1)
 
 ### Misc. Tutorials
