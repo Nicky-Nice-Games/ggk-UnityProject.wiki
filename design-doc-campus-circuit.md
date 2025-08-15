@@ -64,6 +64,7 @@
 ### Needs Fixing
 - The alternative path and shortcut need to be remodeled in Blender.
     - Currently, they are planes instantiated on a spline that do not sit flat and bounce the kart around.
+- The checkpoints are facing the wrong direction. When selected with the move tool, the red X-axis arrow should point opposite the flow of the race.
 
 ### Stretch Goals from Summer 2025
 - N/A
