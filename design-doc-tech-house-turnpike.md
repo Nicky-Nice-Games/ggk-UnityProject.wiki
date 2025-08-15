@@ -101,3 +101,4 @@ These are sections of the track that are not broken, but can still be improved.
     - 3rd floor to 1st floor is a little steep towards the inside of the curve.
 - The ramp on the 3rd floor has very sharp edge that sends racers upwards, but not enough to get an air trick boost.
     - This section should either be rounded to avoid sending the player into the air, or sharper to allow for enough time for an air trick.
+- There are a lot of checkpoints, making the Warp Boost weak on this track. Try to reduce the number of checkpoints.
