@@ -22,9 +22,11 @@ If a new team does finish one of these tracks, its information should move into 
     - Additionally, the game began to grow more distant from RIT theming as time went on, so most landmark based courses were shelved.
 
 Image of the current scene in Unity:
+
 ![Image of the current scene in Unity](media/images/unfinished-tracks/quarter_mile_quad_v2.png)
 
-Image of the current state of the redesign in Blender
+Image of the current state of the redesign in Blender:
+
 ![Image of the current state of the redesign in Blender](media/images/unfinished-tracks/quarter_mile_quad_v3.png)
 
 ### Future Work
@@ -41,6 +43,7 @@ Image of the current state of the redesign in Blender
     - Additionally, the game moved away from RIT theming, and most RIT landmark tracks were shelved. This track would likely need new theming, such as a factory owned by Gizmo.
 
 Current State:
+
 ![Current state of the SHED track in Unity](media/images/unfinished-tracks/shed_track.png)
 
 ### Future Work
@@ -57,6 +60,7 @@ Current State:
 - The track was partially integrated into Campus Circuit, but a full nature track is still viable.
 
 Current State:
+
 ![Current state of the Woods track in Unity](media/images/unfinished-tracks/woods_track.png)
 
 ### Future Work
@@ -75,6 +79,7 @@ Current State:
 - This track never made it into Unity, and exists as an example of what not to make.
 
 Blender Model:
+
 ![Global Village Blender model](media/images/unfinished-tracks/gv-track.png)
 
 ### Quarter Mile: Simple
@@ -85,6 +90,7 @@ Blender Model:
 - The track did not leave the prototyping stage.
 
 Blender Model:
+
 ![Quarter Mile: Simple version Blender model](media/images/unfinished-tracks/quarter_mile_simple.png)
 
 ### Quarter Mile: Complex
@@ -92,4 +98,5 @@ Blender Model:
 - This track never left the prototyping stage and was shelved in favor of the Quarter Mile Quadrahedron.
 
 Blender Model:
-![Quarter Mile: Complex version Blender model](media/images/unfinished-tracks/)
+
+![Quarter Mile: Complex version Blender model](media/images/unfinished-tracks/quarter_mile_complex.png)
